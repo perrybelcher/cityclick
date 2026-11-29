@@ -778,16 +778,16 @@
       "retrieved": "2026-10-31"
     },
     "conventionsAndHospitality": {
-      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
       "sourceUrl": "https://conventions.com/cities/phoenix",
-      "retrieved": "2026-11-14",
+      "retrieved": "2026-11-29",
       "spec": {
-        "campusesSummary": "646,500 sq. ft. PCC Exhibit + 1.2M+ sq. ft. Valley Resort Space",
-        "hallLicenseRate": "$0.32\u2013$0.48 / net sq. ft. (50%\u2013100% Subvention Eligible)",
-        "subventionRule": "Visit Phoenix & City of Phoenix waive 50%\u2013100% of PCC hall rental w/ 1,500+ peak room nights + $30/nt promoter rebate on contracted master blocks",
-        "hotelInventorySummary": "6,000+ Walkable Copper Square Rooms \u2022 12.57% Hotel Tax",
-        "hotelTaxSummary": "Sheraton Phoenix Downtown (1,003 rooms, 1 block) + Hyatt Regency (693 rooms, across street) \u2022 $0 resort fees at downtown business hotels",
-        "laborSummary": "Arizona Right-to-Work \u2022 Full Exhibitor Self-Install"
+        "campusesSummary": "PCC Exhibit space totals 646,500 sq. ft., complemented by more than 1.2M sq. ft. of resort space across the Valley",
+        "hallLicenseRate": "Net square footage licensing runs $0.32\u2013$0.48, with subvention eligibility ranging from 50%\u2013100%",
+        "subventionRule": "With 1,500+ peak room nights, Visit Phoenix and the City of Phoenix cover 50%\u2013100% of PCC hall rental, plus a $30/nt promoter rebate applies to contracted master blocks",
+        "hotelInventorySummary": "Over 6,000 rooms within walking distance of Copper Square \u2022 12.57% lodging tax applies",
+        "hotelTaxSummary": "The 1,003-room Sheraton Phoenix Downtown sits one block away, while the 693-room Hyatt Regency stands across the street \u2022 Downtown business hotels charge $0 in resort fees",
+        "laborSummary": "Arizona operates under Right-to-Work law \u2022 Exhibitors may handle their own full installation"
       },
       "venues": [
         {
@@ -901,33 +901,33 @@
         {
           "name": "Sheraton Phoenix Downtown",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-phoenix-downtown.webp",
-          "corridorSpec": "Connected / Adjacent \u2022 1 Block North of PCC North Building (Phoenix Convention Center)",
+          "corridorSpec": "Connected / Adjacent \u2022 Positioned 1 Block North of the PCC North Building (Phoenix Convention Center)",
           "typicalRate": "$339/nt",
-          "summary": "Arizona's largest hotel (1,003 rooms) 120 yards from PCC North registration.",
+          "summary": "With 1,003 rooms, this is Arizona's largest hotel, located just 120 yards from PCC North registration.",
           "gsaPerDiemCap": "$165\u2013$198/nt (Seasonal)"
         },
         {
           "name": "Hyatt Regency Phoenix",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-phoenix.webp",
-          "corridorSpec": "Connected / Adjacent \u2022 Directly Across 2nd St from PCC West (Phoenix Convention Center)",
+          "corridorSpec": "Connected / Adjacent \u2022 Sits Directly Across 2nd St from PCC West (Phoenix Convention Center)",
           "typicalRate": "$325/nt",
-          "summary": "60-second walk across 2nd St to PCC West & Symphony Hall.",
+          "summary": "PCC West and Symphony Hall are reachable in a 60-second stroll across 2nd St.",
           "gsaPerDiemCap": "$165\u2013$198/nt (Seasonal)"
         },
         {
           "name": "Renaissance Phoenix Downtown Hotel",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/renaissance-phoenix-downtown.webp",
-          "corridorSpec": "Connected / Adjacent \u2022 3-Min Walk West on Adams St (Phoenix Convention Center)",
+          "corridorSpec": "Connected / Adjacent \u2022 3-Minute Stroll West Along Adams St (Phoenix Convention Center)",
           "typicalRate": "$335/nt",
-          "summary": "Stylish urban convention hotel with rooftop pool & Dust Cutter saloon buyouts.",
+          "summary": "A polished downtown convention property featuring a rooftop pool and Dust Cutter saloon buyout options.",
           "gsaPerDiemCap": "$165\u2013$198/nt (Seasonal)"
         },
         {
           "name": "Kimpton Hotel Palomar Phoenix (CityScape)",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kimpton-hotel-palomar-phoenix.webp",
-          "corridorSpec": "Luxury Client Hosting \u2022 4-Min Walk + Eden Rooftop Lounge (Phoenix Convention Center)",
+          "corridorSpec": "Luxury Client Hosting \u2022 4-Minute Walk, Home to Eden Rooftop Lounge (Phoenix Convention Center)",
           "typicalRate": "$359/nt",
-          "summary": "Anchors CityScape dining plaza with open-air rooftop lounge.",
+          "summary": "This property anchors the CityScape dining plaza and features an open-air rooftop lounge.",
           "gsaPerDiemCap": "$165\u2013$198/nt (Seasonal)"
         }
       ],
@@ -935,26 +935,26 @@
         {
           "name": "Wren & Wolf",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/wren-and-wolf-phoenix.webp",
-          "cuisineAndProximity": "Modern Wood-Fired Prime Steakhouse & Cocktail Den \u2022 3-min walk from PCC West Building (Phoenix Convention Center)",
+          "cuisineAndProximity": "Contemporary Wood-Fired Prime Steakhouse and Cocktail Lounge \u2022 3 minutes on foot from the PCC West Building (Phoenix Convention Center)",
           "priceTier": "$$$$",
-          "groupSpec": "16\u2013160 Guests (Trophy Room & Buyout) ($5,000 \u2013 $30,000+) \u2014 Downtown Phoenix's hottest executive steakhouse & cocktail den\u2014prime SEMICON West dinner HQ.",
-          "reservationTip": "Book 45\u201375 days pre-show"
+          "groupSpec": "Accommodates 16\u2013160 Guests via the Trophy Room or full buyout ($5,000 \u2013 $30,000+) \u2014 A premier downtown Phoenix executive steakhouse and cocktail destination, ideal as a prime SEMICON West dinner headquarters.",
+          "reservationTip": "Reserve 45\u201375 days ahead of the show"
         },
         {
           "name": "Mancuso's Restaurant (Collier Center)",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/mancusos-restaurant-phoenix.webp",
-          "cuisineAndProximity": "Prime Steaks & Classic Italian \u2022 2-min walk across Washington St (Phoenix Convention Center)",
+          "cuisineAndProximity": "Prime Steaks and Traditional Italian Fare \u2022 2 minutes on foot across Washington St (Phoenix Convention Center)",
           "priceTier": "$$$",
-          "groupSpec": "18\u2013140 Guests ($3,800 \u2013 $20,000+) \u2014 Castle-inspired fine dining steps from PCC South & West lobbies.",
-          "reservationTip": "Book 45\u201375 days pre-show"
+          "groupSpec": "Hosts 18\u2013140 Guests ($3,800 \u2013 $20,000+) \u2014 Castle-styled fine dining only steps from the PCC South and West lobbies.",
+          "reservationTip": "Reserve 45\u201375 days ahead of the show"
         },
         {
           "name": "The Arrogant Butcher (CityScape)",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/arrosta-and-arrogant-butcher-phoenix.webp",
-          "cuisineAndProximity": "Chophouse, Raw Bar & Covered Patio \u2022 3-min walk to CityScape Plaza (Phoenix Convention Center)",
+          "cuisineAndProximity": "Chophouse with Raw Bar and Covered Patio \u2022 3 minutes on foot to CityScape Plaza (Phoenix Convention Center)",
           "priceTier": "$$$",
-          "groupSpec": "25\u2013220 Guests (Indoor/Patio Buyout) ($4,500 \u2013 $24,000+) \u2014 Sam Fox's bustling convention chophouse built for 30\u2013200 person exhibitor receptions.",
-          "reservationTip": "Book 45\u201375 days pre-show"
+          "groupSpec": "Serves 25\u2013220 Guests through indoor or patio buyouts ($4,500 \u2013 $24,000+) \u2014 Sam Fox's lively convention chophouse, designed for exhibitor receptions of 30\u2013200 attendees.",
+          "reservationTip": "Reserve 45\u201375 days ahead of the show"
         }
       ]
     }
@@ -3113,15 +3113,15 @@
       "retrieved": "2026-10-31"
     },
     "conventionsAndHospitality": {
-      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
       "sourceUrl": "https://conventions.com/cities/chandler",
-      "retrieved": "2026-11-28",
+      "retrieved": "2026-11-29",
       "spec": {
-        "campusesSummary": "1+ Major Convention & Resort Campuses in Chandler",
-        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
-        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Chandler + $30/nt Master Block Rebate. Standard municipal hall license rates in Chandler",
-        "hotelTaxSummary": "13.5% Combined Chandler Hotel Occupancy & Tourism Assessment, and con",
-        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+        "campusesSummary": "Chandler is home to 1+ major convention and resort campus",
+        "hallLicenseRate": "Municipal Standard hall licensing runs $0.34\u2013$0.52 per net sq. ft. Promoters who use our 100%",
+        "subventionRule": "Groups generating 1,500+ peak room nights in Chandler qualify for 50%\u2013100% hall license subvention plus a $30/nt master block rebate. Standard municipal hall license rates in Chandler",
+        "hotelTaxSummary": "Chandler applies a 13.5% combined hotel occupancy and tourism assessment, and con",
+        "laborSummary": "GSC floor labor is billed at $118\u2013$177/hr compared with the $31.40/hr BLS wage \u2022 a 3.8\u00d7 markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
       },
       "shows": [
         {
@@ -3136,25 +3136,25 @@
         {
           "name": "Chandler, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-phoenix-downtown.webp",
-          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List",
           "typicalRate": "$237/nt",
-          "summary": "Chandler, AZ Flagship Convention Campus & Exhibition Corridor",
+          "summary": "Chandler, AZ flagship convention campus and exhibition corridor overview",
           "gsaPerDiemCap": "-->"
         },
         {
           "name": "Sheraton Phoenix Downtown",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-phoenix.webp",
-          "corridorSpec": "Arizona's largest hotel (1,003 rooms) 120 yards from PCC North registration.",
+          "corridorSpec": "Arizona's largest hotel (1,003 rooms) located 120 yards from PCC North registration.",
           "typicalRate": "$339/nt",
-          "summary": "Flagship convention headquarters hotel serving Chandler.",
+          "summary": "Headquarters property anchoring convention activity for Chandler visitors.",
           "gsaPerDiemCap": "-->"
         },
         {
           "name": "Hyatt Regency Phoenix",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/renaissance-phoenix-downtown.webp",
-          "corridorSpec": "60-second walk across 2nd St to PCC West & Symphony Hall.",
+          "corridorSpec": "A 60-second walk across 2nd St to PCC West & Symphony Hall.",
           "typicalRate": "$325/nt",
-          "summary": "Flagship convention headquarters hotel serving Chandler.",
+          "summary": "Headquarters property anchoring convention activity for Chandler visitors.",
           "gsaPerDiemCap": "-->"
         },
         {
@@ -3162,7 +3162,7 @@
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kimpton-hotel-palomar-phoenix.webp",
           "corridorSpec": "Stylish urban convention hotel with rooftop pool & Dust Cutter saloon buyouts.",
           "typicalRate": "$335/nt",
-          "summary": "Flagship convention headquarters hotel serving Chandler.",
+          "summary": "Headquarters property anchoring convention activity for Chandler visitors.",
           "gsaPerDiemCap": "-->"
         }
       ],
@@ -3172,24 +3172,24 @@
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/wren-and-wolf-phoenix.webp",
           "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
           "priceTier": "$$$",
-          "groupSpec": "Chandler, AZ Flagship Convention Campus & Exhibition Corridor",
-          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+          "groupSpec": "Chandler, AZ flagship convention campus and exhibition corridor overview",
+          "reservationTip": "Reserve group space 30\u201360 days before show dates"
         },
         {
           "name": "Wren & Wolf",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/mancusos-restaurant-phoenix.webp",
           "cuisineAndProximity": "Best For: 16\u2013160 Guests (Trophy Room & Buyout) ($5,000 \u2013 $30,000+) \u2014 Downtown Phoenix's hottest executive steakhouse & c",
           "priceTier": "$$$$",
-          "groupSpec": "Private dining & executive group buyout rooms available.",
-          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+          "groupSpec": "Executive buyouts and private group dining rooms offered.",
+          "reservationTip": "Reserve group space 30\u201360 days before show dates"
         },
         {
           "name": "Mancuso's Restaurant (Collier Center)",
           "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/arrosta-and-arrogant-butcher-phoenix.webp",
           "cuisineAndProximity": "Best For: 18\u2013140 Guests ($3,800 \u2013 $20,000+) \u2014 Castle-inspired fine dining steps from PCC South & West lobbies.",
           "priceTier": "$$$",
-          "groupSpec": "Private dining & executive group buyout rooms available.",
-          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+          "groupSpec": "Executive buyouts and private group dining rooms offered.",
+          "reservationTip": "Reserve group space 30\u201360 days before show dates"
         }
       ]
     }
