@@ -653,6 +653,137 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/portland",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "8+ Major Convention & Resort Campuses in Portland",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Portland + $30/nt Master Block Rebate. Standard municipal hall license rates in Portland",
+        "hotelInventorySummary": "2,038+ Verified Convention Hotel Keys across 4 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Portland Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "USA Track and Field Annual Meeting 2026 Sports & Fitness \u2022 Athletics Governance",
+          "dates": "Nov 29 \u2013 Dec 7, 2026",
+          "venue": "Oregon Convention Center",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($235\u2013$305/nt)"
+        },
+        {
+          "name": "Northwest Environmental Conference & Tradeshow 2026 Manufacturing & Supply Chain \u2022 Environmental Compliance & ",
+          "dates": "Dec 8\u20139, 2026",
+          "venue": "Portland Marriott Downtown Waterfront",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($215\u2013$295/nt)"
+        },
+        {
+          "name": "GameStorm 28 2027 Software, Cloud & AI \u2022 Gaming & Interactive Media",
+          "dates": "Mar 25\u201328, 2027",
+          "venue": "Doubletree by Hilton Portland",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($230\u2013$320/nt)"
+        },
+        {
+          "name": "NWPPA Engineering & Operations Conference 2027 Manufacturing & Supply Chain \u2022 Energy & Utilities",
+          "dates": "Apr 12\u201315, 2027",
+          "venue": "Portland Marriott Downtown Waterfront",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($250\u2013$350/nt)"
+        },
+        {
+          "name": "Oregon Library Association Annual Conference 2027 Software, Cloud & AI \u2022 Information Science & EdTech",
+          "dates": "Apr 14\u201317, 2027",
+          "venue": "Doubletree by Hilton Portland",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($255\u2013$355/nt)"
+        },
+        {
+          "name": "Northwest Food Show 2027 Food, Beverage & Hospitality \u2022 Restaurant and Foodservice Operations",
+          "dates": "Apr 18\u201319, 2027",
+          "venue": "Hyatt Regency at the Oregon Conv Center",
+          "attendance": "4,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($220\u2013$310/nt)"
+        },
+        {
+          "name": "Northwest Public Power Association Annual Conference & Meeting 2027 Manufacturing & Supply Chain \u2022 Energy & Ut",
+          "dates": "May 16\u201319, 2027",
+          "venue": "Hilton Portland Downtown",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($250\u2013$320/nt)"
+        },
+        {
+          "name": "Pacific Northwest Tax Conference 2027 Finance, FinTech & Banking \u2022 Accounting & Taxation",
+          "dates": "May 17\u201318, 2027",
+          "venue": "Doubletree by Hilton Portland",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($230\u2013$290/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Portland, OR \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-anatole.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Portland, OR Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency at the Oregon Conv Center",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/mgm-grand-hotel-and-casino.webp",
+          "corridorSpec": "Features 39,085 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$299/nt",
+          "summary": "Flagship convention headquarters hotel serving Portland.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hilton Portland Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/gaylord-national-resort-and-convention-ctr.webp",
+          "corridorSpec": "Features 48,536 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$272/nt",
+          "summary": "Flagship convention headquarters hotel serving Portland.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Portland Marriott Downtown Waterfront",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/gaylord-texan-resort-and-convention-center.webp",
+          "corridorSpec": "Features 44,762 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$254/nt",
+          "summary": "Flagship convention headquarters hotel serving Portland.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Portland, OR \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/portland-el-gaucho-portland.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Portland, OR Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "El Gaucho Portland",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/portland-ox-restaurant.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Portland executive dini",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "OX Restaurant",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/portland-ringside-steakhouse.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Portland executive dining",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1251,6 +1382,60 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/eugene",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Eugene",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Eugene + $30/nt Master Block Rebate. Standard municipal hall license rates in Eugene aver",
+        "hotelTaxSummary": "14.2% Combined Eugene Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Gem Faire 2026 Manufacturing & Supply Chain \u2022 Jewelry & Gemstones",
+          "dates": "Nov 6\u20138, 2026",
+          "venue": "Lane Events Center",
+          "attendance": "2,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($195\u2013$265/nt)"
+        },
+        {
+          "name": "Picc-A-Dilly Flea Market Manufacturing & Supply Chain",
+          "dates": "2026-11-08 \u2013 2026-11-08",
+          "venue": "Lane Events Center",
+          "attendance": "2,000+ Trade Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Surge ($185\u2013$240/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Eugene, OR \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/grand-sierra-resort-and-casino.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Eugene, OR Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Eugene",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-cosmopolitan-of-las-vegas.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Eugene.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Eugene",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/showboat-hotel-atlantic-city.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Eugene.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -4721,7 +4906,7 @@
           "fullName": "Oregon Caves National Monument & Preserve",
           "designation": "National Monument & Preserve",
           "distanceMiles": 32.5,
-          "description": "Deep within the Siskiyou Mountains are dark, twisting passages that await your discovery. Eons of acidic water seeping into marble rock created and decorated the wondrous “Marble Halls of Oregon.” Join a tour, get a taste of what caving...",
+          "description": "Deep within the Siskiyou Mountains are dark, twisting passages that await your discovery. Eons of acidic water seeping into marble rock created and decorated the wondrous \u201cMarble Halls of Oregon.\u201d Join a tour, get a taste of what caving...",
           "url": "https://www.nps.gov/orca/index.htm",
           "lat": 42.103191,
           "lng": -123.401859
@@ -8074,7 +8259,7 @@
           "fullName": "Oregon Caves National Monument & Preserve",
           "designation": "National Monument & Preserve",
           "distanceMiles": 23.0,
-          "description": "Deep within the Siskiyou Mountains are dark, twisting passages that await your discovery. Eons of acidic water seeping into marble rock created and decorated the wondrous “Marble Halls of Oregon.” Join a tour, get a taste of what caving...",
+          "description": "Deep within the Siskiyou Mountains are dark, twisting passages that await your discovery. Eons of acidic water seeping into marble rock created and decorated the wondrous \u201cMarble Halls of Oregon.\u201d Join a tour, get a taste of what caving...",
           "url": "https://www.nps.gov/orca/index.htm",
           "lat": 42.103191,
           "lng": -123.401859
@@ -10352,7 +10537,7 @@
           "lng": -122.878368
         },
         {
-          "name": "McDonaldâ€™s - Woodburn",
+          "name": "McDonald\u00e2\u20ac\u2122s - Woodburn",
           "address": "2910 Newberg Highway, Woodburn, OR 97071",
           "network": "Non-Networked",
           "dcFastPorts": 0,

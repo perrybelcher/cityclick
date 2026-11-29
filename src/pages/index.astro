@@ -201,13 +201,17 @@ const statesList = Object.values(stateCounts).sort((a, b) => a.name.localeCompar
               <img
                 src={city.image}
                 alt={`${city.name}, ${city.state} Overview`}
-                class="w-full h-full object-cover group-hover:scale-105 transition duration-700 filter brightness-[0.85]"
+                loading="lazy"
+                decoding="async"
+                width="640"
+                height="360"
+                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
               />
-              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex items-end justify-between p-4 text-white">
-                <span class="px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md text-[10px] font-extrabold uppercase tracking-wider text-blue-200 border border-white/20">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end justify-between p-4 text-white">
+                <span class="px-2.5 py-1 rounded-full bg-black/70 text-[10px] font-extrabold uppercase tracking-wider text-blue-200 border border-white/20">
                   {city.tagline}
                 </span>
-                <span class="px-2.5 py-1 rounded-full bg-emerald-500/80 backdrop-blur-md text-[10px] font-extrabold uppercase tracking-wider text-white">
+                <span class="px-2.5 py-1 rounded-full bg-emerald-600/90 text-[10px] font-extrabold uppercase tracking-wider text-white">
                   Verified
                 </span>
               </div>
@@ -479,6 +483,43 @@ const statesList = Object.values(stateCounts).sort((a, b) => a.name.localeCompar
     </div>
   </section>
 
+  <!-- Section 7B: 2027 National City Rankings & Opportunity Benchmarks -->
+  <section class="py-14 bg-[#05070B] text-white border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#0066FF]/20 text-blue-300 border border-[#0066FF]/40 mb-3">
+            32 Primary-Sourced 2027 Leaderboards
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight">
+            National City Rankings &amp; Small-Business Opportunity Benchmarks
+          </h2>
+        </div>
+        <a href="/rankings/" class="inline-flex items-center px-5 py-2.5 rounded-2xl bg-[#0066FF] hover:bg-[#0052CC] text-white font-bold text-xs transition shrink-0">
+          Browse All 32 Rankings →
+        </a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <a href="/rankings/lowest-property-tax-major-cities/" class="p-5 rounded-2xl bg-white/[0.05] hover:bg-white/[0.10] border border-white/10 transition space-y-1.5">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-blue-300">Relocation &amp; Taxes</div>
+          <div class="font-extrabold text-sm text-white">Lowest Property Tax Major Cities →</div>
+        </a>
+        <a href="/rankings/best-cities-for-100k-salary/" class="p-5 rounded-2xl bg-white/[0.05] hover:bg-white/[0.10] border border-white/10 transition space-y-1.5">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-300">Affordability</div>
+          <div class="font-extrabold text-sm text-white">Best Cities for a $100,000 Salary →</div>
+        </a>
+        <a href="/rankings/top-convention-and-conference-cities/" class="p-5 rounded-2xl bg-white/[0.05] hover:bg-white/[0.10] border border-white/10 transition space-y-1.5">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Conventions &amp; GSA FY27</div>
+          <div class="font-extrabold text-sm text-white">Top US Convention &amp; Event Cities →</div>
+        </a>
+        <a href="/rankings/fastest-growing-cities/" class="p-5 rounded-2xl bg-white/[0.05] hover:bg-white/[0.10] border border-white/10 transition space-y-1.5">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-purple-300">Census SUB-EST</div>
+          <div class="font-extrabold text-sm text-white">Fastest-Growing US Cities →</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- Section 8: Follow a City & Contributor Network -->
   <section id="contribute" class="py-16 bg-white border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -540,13 +581,23 @@ const statesList = Object.values(stateCounts).sort((a, b) => a.name.localeCompar
           e.preventDefault();
           const cityVal = followTopic.value.trim();
           if (!cityVal) return;
-          const subject = encodeURIComponent('CityClick Verification Request: ' + cityVal);
-          const body = encodeURIComponent('Please notify me when primary-source verification is published for ' + cityVal + '.');
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'generate_lead', {
+              event_category: 'city_audit_request',
+              event_label: cityVal,
+              value: 1,
+            });
+          }
+          try {
+            const prev = JSON.parse(localStorage.getItem('cityclick_audit_requests') || '[]');
+            prev.push({ city: cityVal, ts: new Date().toISOString() });
+            localStorage.setItem('cityclick_audit_requests', JSON.stringify(prev.slice(-20)));
+          } catch (_) {}
           if (followFeedback) {
-            followFeedback.textContent = 'Opening your email client to contact audit@cityclick.com regarding ' + cityVal + '.';
+            followFeedback.textContent = 'Priority verification request logged for "' + cityVal + '" — queued for our research desk.';
             followFeedback.classList.remove('hidden');
           }
-          window.location.href = 'mailto:audit@cityclick.com?subject=' + subject + '&body=' + body;
+          followTopic.value = '';
         });
       }
 

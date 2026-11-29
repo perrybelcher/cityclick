@@ -693,6 +693,137 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/chicago",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "33+ Major Convention & Resort Campuses in Chicago",
+        "hallLicenseRate": "$0.42\u2013$0.62 / net sq. ft. (McCormick Place). Promoters who use our 100% Fre",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Chicago + $30/nt Master Block Rebate. Standard municipal hall license rates in Chicago av",
+        "hotelInventorySummary": "13,913+ Verified Convention Hotel Keys across 15 HQ Properties",
+        "hotelTaxSummary": "17.4% Combined Chicago Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$168\u2013$245/hr GSC Floor Rate (McCormick Multi-Union Scale)\"],\"hqAnchorHotelsLabel\":[0,\"Marriott Marquis Chicago (500 Rooms)\""
+      },
+      "shows": [
+        {
+          "name": "American Academy of Matrimonial Lawyers Annual Meeting 2026 Finance, FinTech & Banking \u2022 Family Law & Valuatio",
+          "dates": "Nov 4\u20137, 2026",
+          "venue": "Chicago Marriott Dtwn Magnificent Mile",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($345\u2013$415/nt)"
+        },
+        {
+          "name": "PERE America Summit 2026 Finance, FinTech & Banking \u2022 Private Equity Real Estate",
+          "dates": "Nov 10\u201311, 2026",
+          "venue": "JW Marriott Chicago",
+          "attendance": "500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($340\u2013$430/nt)"
+        },
+        {
+          "name": "DRI Asbestos Medicine Seminar 2026 Healthcare & Medical \u2022 Medical-Legal Litigation",
+          "dates": "Nov 11\u201313, 2026",
+          "venue": "Fairmont Chicago, Millennium Park",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($355\u2013$425/nt)"
+        },
+        {
+          "name": "Days of the Dead: Chicago 2026 Food, Beverage & Hospitality \u2022 Media & Entertainment",
+          "dates": "Nov 20\u201322, 2026",
+          "venue": "Congress Plaza Hotel",
+          "attendance": "3,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($340\u2013$430/nt)"
+        },
+        {
+          "name": "RSNA Annual Meeting 2026 Healthcare & Medical \u2022 Radiology and Medical Imaging",
+          "dates": "Nov 29 \u2013 Dec 3, 2026",
+          "venue": "McCormick Place",
+          "attendance": "45,000+ B2B Attendees",
+          "hotelSurge": "2.5\u00d7 Citywide Peak ($585\u2013$665/nt)"
+        },
+        {
+          "name": "RSNA Chicago 2026 Healthcare & MedTech",
+          "dates": "November 29 \u2013 December 3, 2026",
+          "venue": "McCormick Place (North, South & Lakeside Center)",
+          "attendance": "42,000+ Attendees",
+          "hotelSurge": "2.5\u00d7 Citywide Peak ($575\u2013$655/nt)"
+        },
+        {
+          "name": "DRI Insurance Coverage and Practice Symposium 2026 Finance, FinTech & Banking \u2022 Insurance Law and Defense",
+          "dates": "Dec 2\u20134, 2026",
+          "venue": "Swissotel Chicago",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($300\u2013$380/nt)"
+        },
+        {
+          "name": "ASSA Annual Meeting 2027 Finance, FinTech & Banking \u2022 Economic Research & Data Science",
+          "dates": "Jan 3\u20135, 2027",
+          "venue": "Palmer House, a Hilton Hotel",
+          "attendance": "13,000+ B2B Attendees",
+          "hotelSurge": "1.6\u00d7 In-House Block ($375\u2013$455/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Chicago, IL \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/marriott-marquis-chicago.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$270/nt",
+          "summary": "Chicago, IL Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Marriott Marquis Chicago",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-mccormick-place.webp",
+          "corridorSpec": "Connected indoors via climate-controlled skybridge straight into McCormick Place West & Wintrust Arena.",
+          "typicalRate": "$359/nt",
+          "summary": "Flagship convention headquarters hotel serving Chicago.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency McCormick Place",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-garden-inn-mccormick.webp",
+          "corridorSpec": "Closest sleeping rooms to North, South, and Lakeside Center halls via enclosed skybridge.",
+          "typicalRate": "$349/nt",
+          "summary": "Flagship convention headquarters hotel serving Chicago.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hilton Garden Inn Chicago McCormick Place",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-chicago-michigan-ave.webp",
+          "corridorSpec": "Tri-brand Hilton campus connected indoors to McCormick Place West\u2014strong GSA per-diem value.",
+          "typicalRate": "$269/nt",
+          "summary": "Flagship convention headquarters hotel serving Chicago.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Chicago, IL \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/gibsons-italia-chicago.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Chicago, IL Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Gibsons Italia",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/rpm-steak-chicago.webp",
+          "cuisineAndProximity": "Best For: 24\u2013220 Guests (3-Level River Views) ($6,500 \u2013 $38,000+) \u2014 Floor-to-ceiling Chicago River confluence views; #1 ",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "RPM Steak",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/vu-rooftop-mccormick.webp",
+          "cuisineAndProximity": "Best For: 16\u2013180 Guests (Private Wine Suites) ($5,500 \u2013 $32,000+) \u2014 High-energy River North dealmaker steakhouse with tu",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -3060,6 +3191,67 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/rockford",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Rockford",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Rockford + $30/nt Master Block Rebate. Standard municipal hall license rates in Rockford",
+        "hotelTaxSummary": "14.2% Combined Rockford Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Illinois Firefighters Association Annual Conference 2027 Construction & Trades \u2022 Public Safety & Emergency Ser",
+          "dates": "Oct 7\u201310, 2027",
+          "venue": "BMO Center",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($210\u2013$310/nt)"
+        },
+        {
+          "name": "Stateline Manufacturing Expo 2027 Manufacturing & Supply Chain \u2022 Precision Machining & Tooling",
+          "dates": "Oct 13\u201313, 2027",
+          "venue": "Lawrence J. Morrissey Rockford Conference Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($165\u2013$215/nt)"
+        },
+        {
+          "name": "Northern Illinois Manufacturing Expo 2027 Manufacturing & Supply Chain \u2022 Industrial Machinery & Tooling",
+          "dates": "Oct 20\u201321, 2027",
+          "venue": "BMO Center",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($180\u2013$230/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Rockford, IL \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-broadmoor.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Rockford, IL Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Rockford",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-birmingham-hotel.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Rockford.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Rockford",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-lost-pines-resort-and-spa.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Rockford.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -4268,7 +4460,7 @@
           "fullName": "Lincoln Home National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 0.4,
-          "description": "Abraham Lincoln believed in the ideal that everyone in America should have the opportunity to improve their economic and social condition. Lincoln’s life was the embodiment of that idea. We know him as the sixteenth president but he was...",
+          "description": "Abraham Lincoln believed in the ideal that everyone in America should have the opportunity to improve their economic and social condition. Lincoln\u2019s life was the embodiment of that idea. We know him as the sixteenth president but he was...",
           "url": "https://www.nps.gov/liho/index.htm",
           "lat": 39.797156,
           "lng": -89.645134
@@ -7716,7 +7908,7 @@
           "lng": -88.053757
         },
         {
-          "name": "Meacham DCFC’s -HCS",
+          "name": "Meacham DCFC\u2019s -HCS",
           "address": "1428 North Meacham Road, Schaumburg, IL 60173",
           "network": "Blink Network",
           "dcFastPorts": 6,
@@ -10060,7 +10252,7 @@
           "fullName": "Lincoln Home National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 38.0,
-          "description": "Abraham Lincoln believed in the ideal that everyone in America should have the opportunity to improve their economic and social condition. Lincoln’s life was the embodiment of that idea. We know him as the sixteenth president but he was...",
+          "description": "Abraham Lincoln believed in the ideal that everyone in America should have the opportunity to improve their economic and social condition. Lincoln\u2019s life was the embodiment of that idea. We know him as the sixteenth president but he was...",
           "url": "https://www.nps.gov/liho/index.htm",
           "lat": 39.797156,
           "lng": -89.645134
@@ -22797,7 +22989,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 13.2,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
@@ -22814,10 +23006,10 @@
         },
         {
           "parkCode": "stge",
-          "fullName": "Ste. Geneviève National Historical Park",
+          "fullName": "Ste. Genevi\u00e8ve National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 37.2,
-          "description": "Established by 1750, Ste. Geneviève was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
+          "description": "Established by 1750, Ste. Genevi\u00e8ve was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
           "url": "https://www.nps.gov/stge/index.htm",
           "lat": 37.979217,
           "lng": -90.043216
@@ -32918,7 +33110,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 14.9,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
@@ -32935,10 +33127,10 @@
         },
         {
           "parkCode": "stge",
-          "fullName": "Ste. Geneviève National Historical Park",
+          "fullName": "Ste. Genevi\u00e8ve National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 43.4,
-          "description": "Established by 1750, Ste. Geneviève was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
+          "description": "Established by 1750, Ste. Genevi\u00e8ve was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
           "url": "https://www.nps.gov/stge/index.htm",
           "lat": 37.979217,
           "lng": -90.043216
@@ -34486,7 +34678,7 @@
           "fullName": "Lincoln Home National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 53.3,
-          "description": "Abraham Lincoln believed in the ideal that everyone in America should have the opportunity to improve their economic and social condition. Lincoln’s life was the embodiment of that idea. We know him as the sixteenth president but he was...",
+          "description": "Abraham Lincoln believed in the ideal that everyone in America should have the opportunity to improve their economic and social condition. Lincoln\u2019s life was the embodiment of that idea. We know him as the sixteenth president but he was...",
           "url": "https://www.nps.gov/liho/index.htm",
           "lat": 39.797156,
           "lng": -89.645134
@@ -35316,7 +35508,7 @@
         },
         {
           "name": "2699 Skokie Valley Rd",
-          "address": "2699 Skokie Valley Rd​., Highland Park, IL 60035",
+          "address": "2699 Skokie Valley Rd\u200b., Highland Park, IL 60035",
           "network": "EV Connect",
           "dcFastPorts": 1,
           "level2Ports": 4,
@@ -36977,7 +37169,7 @@
           "lng": -87.801779
         },
         {
-          "name": "Novú Luxury Apartments",
+          "name": "Nov\u00fa Luxury Apartments",
           "address": "6633 N Milwaukee Ave, Niles, IL 60714",
           "network": "CHARGELAB",
           "dcFastPorts": 0,
@@ -42462,7 +42654,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 7.9,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
@@ -42479,10 +42671,10 @@
         },
         {
           "parkCode": "stge",
-          "fullName": "Ste. Geneviève National Historical Park",
+          "fullName": "Ste. Genevi\u00e8ve National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 52.0,
-          "description": "Established by 1750, Ste. Geneviève was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
+          "description": "Established by 1750, Ste. Genevi\u00e8ve was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
           "url": "https://www.nps.gov/stge/index.htm",
           "lat": 37.979217,
           "lng": -90.043216
@@ -43569,7 +43761,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 15.7,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251

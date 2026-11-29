@@ -618,7 +618,7 @@
         },
         {
           "name": "Honolulu, HI - Tesla Supercharger",
-          "address": "2330 Kalākaua Ave, Honolulu, HI 96815",
+          "address": "2330 Kal\u0101kaua Ave, Honolulu, HI 96815",
           "network": "Tesla",
           "dcFastPorts": 8,
           "level2Ports": 0,
@@ -656,6 +656,121 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/honolulu",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "4+ Major Convention & Resort Campuses in Honolulu",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Honolulu + $30/nt Master Block Rebate. Standard municipal hall license rates in Honolulu",
+        "hotelInventorySummary": "4,496+ Verified Convention Hotel Keys across 2 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Honolulu Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "63rd Annual Hawaii Tax Institute 2026 Finance, FinTech & Banking \u2022 Tax Law & Wealth Management",
+          "dates": "Nov 1\u20135, 2026",
+          "venue": "Hilton Hawaiian Village Waikiki Beach Resort",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($290\u2013$350/nt)"
+        },
+        {
+          "name": "Hawaii Build + Property Management Expo 2027 Construction & Trades \u2022 Property Management & Building Maintenanc",
+          "dates": "Jan 20\u201321, 2027",
+          "venue": "Neil S. Blaisdell Exhibition Hall",
+          "attendance": "2,800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($275\u2013$325/nt)"
+        },
+        {
+          "name": "Hawaii Dental Association Convention 2027 Dental & Orthodontics \u2022 Clinical Dentistry and Practice Management",
+          "dates": "Jan 21\u201322, 2027",
+          "venue": "Hawaii Convention Center",
+          "attendance": "2,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($295\u2013$385/nt)"
+        },
+        {
+          "name": "Hawaii Hotel & Restaurant Show 2027 Food, Beverage & Hospitality \u2022 Hotel & Restaurant Operations",
+          "dates": "Mar 24\u201325, 2027",
+          "venue": "Neil S. Blaisdell Exhibition Hall",
+          "attendance": "4,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($285\u2013$345/nt)"
+        },
+        {
+          "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition 2027 Software, Cloud & AI \u2022 Computer Vision and",
+          "dates": "Jun 14\u201318, 2027",
+          "venue": "Hawaii Convention Center",
+          "attendance": "12,000+ B2B Attendees",
+          "hotelSurge": "1.8\u00d7 Campus Ring ($360\u2013$460/nt)"
+        },
+        {
+          "name": "WVC Hawaii Summer Conference 2027 Healthcare & Medical \u2022 Veterinary Medicine",
+          "dates": "Jun 14\u201317, 2027",
+          "venue": "Hilton Hawaiian Village Waikiki Beach Resort",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($290\u2013$350/nt)"
+        },
+        {
+          "name": "Pan-Pacific Dental Conference 2027 Dental & Orthodontics \u2022 General Dentistry",
+          "dates": "Jun 17\u201319, 2027",
+          "venue": "Sheraton Waikiki",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($315\u2013$415/nt)"
+        },
+        {
+          "name": "Build Expo Hawaii 2027 Construction & Trades \u2022 Building, Design and Construction",
+          "dates": "Aug 18\u201319, 2027",
+          "venue": "Hawaii Convention Center",
+          "attendance": "3,000+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($280\u2013$370/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Honolulu, HI \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-hawaiian-village-waikiki-beach-resort-honolulu-hi.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Honolulu, HI Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hilton Hawaiian Village Waikiki Beach Resort",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-summit-at-grand-sierra.webp",
+          "corridorSpec": "Features 150,000 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 57",
+          "typicalRate": "$356/nt",
+          "summary": "Flagship convention headquarters hotel serving Honolulu.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Honolulu, HI \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/honolulu-the-signature-prime-steak-se.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Honolulu, HI Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "The Signature Prime Steak & Seafood",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/honolulu-empire-steak-house-hawaii.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Honolulu executive dini",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Empire Steak House - Hawaii",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/honolulu-the-capital-grille.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Honolulu executive dining",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   }
 ]

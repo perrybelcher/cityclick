@@ -618,6 +618,85 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/wichita",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Wichita",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Wichita + $30/nt Master Block Rebate. Standard municipal hall license rates in Wichita av",
+        "hotelInventorySummary": "305+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Wichita Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Kansas SHRM State Conference 2027 Software, Cloud & AI \u2022 Human Capital Management Technology",
+          "dates": "Sep 15\u201317, 2027",
+          "venue": "Hyatt Regency Wichita",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($205\u2013$275/nt)"
+        },
+        {
+          "name": "Kansas Health Care Association Annual Convention 2027 Healthcare & Medical \u2022 Long-Term Care and Senior Living",
+          "dates": "Sep 27\u201329, 2027",
+          "venue": "Century II Convention and Performing Arts Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($185\u2013$245/nt)"
+        },
+        {
+          "name": "KHCA/KCAL Annual Convention & Expo 2027 Healthcare & Medical \u2022 Long-term Care & Senior Living",
+          "dates": "Sep 27\u201329, 2027",
+          "venue": "Hyatt Regency Wichita",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($175\u2013$235/nt)"
+        },
+        {
+          "name": "Wichita Industrial Trade Show 2027 Manufacturing & Supply Chain \u2022 Aerospace and Industrial Tooling",
+          "dates": "Oct 19\u201321, 2027",
+          "venue": "Century II Convention and Performing Arts Center",
+          "attendance": "4,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($185\u2013$245/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Wichita, KS \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/disney-s-coronado-springs-resort.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Wichita, KS Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Wichita, KS \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/wichita-6s-steakhouse.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Wichita, KS Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "6S Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/wichita-kvh-chophouse.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Wichita executive dinin",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "KVH Chophouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/wichita-scotch-sirloin.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Wichita executive dining ",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1255,6 +1334,94 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/overland-park",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Overland Park",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Overland Park + $30/nt Master Block Rebate. Standard municipal hall license rates in Over",
+        "hotelTaxSummary": "13.5% Combined Overland Park Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Midwest Dental Conference 2027 Dental & Orthodontics \u2022 Professional Dental Education",
+          "dates": "Apr 15\u201318, 2027",
+          "venue": "Overland Park Convention Center",
+          "attendance": "3,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($210\u2013$310/nt)"
+        },
+        {
+          "name": "Kansas City Developer Conference 2027 Software, Cloud & AI \u2022 Software Engineering and Architecture",
+          "dates": "Jun 23\u201325, 2027",
+          "venue": "Overland Park Convention Center",
+          "attendance": "2,200+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($205\u2013$305/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Overland Park, KS \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-kansas-city-at-crown-center.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Overland Park, KS Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Sheraton Kansas City at Crown Center",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-orlando-buena-vista-palace.webp",
+          "corridorSpec": "Features 113,737 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 57",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Overland Park.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Westin Kansas City at Crown Center",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/detroit-marriott-at-the-renaissance-ctr.webp",
+          "corridorSpec": "Features 72,798 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$238/nt",
+          "summary": "Flagship convention headquarters hotel serving Overland Park.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Kansas City Marriott Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/peppermill-resort-spa-casino-reno.webp",
+          "corridorSpec": "Features 67,817 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$218/nt",
+          "summary": "Flagship convention headquarters hotel serving Overland Park.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Overland Park, KS \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/kansas-city-1587-prime.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Overland Park, KS Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "1587 Prime",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/kansas-city-the-majestic.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Kansas City executive d",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "The Majestic",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/kansas-city-stock-hill.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Kansas City executive din",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -2428,6 +2595,67 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/olathe",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Olathe",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Olathe + $30/nt Master Block Rebate. Standard municipal hall license rates in Olathe aver",
+        "hotelTaxSummary": "13.5% Combined Olathe Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Olathe Chamber Business-to-Business Expo 2027 Finance, FinTech & Banking \u2022 Regional Business Development",
+          "dates": "Mar 23\u201323, 2027",
+          "venue": "Ball Event Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($175\u2013$225/nt)"
+        },
+        {
+          "name": "KHCA/KCAL Spring Conference 2027 Healthcare & Medical \u2022 Long-Term Care & Senior Living",
+          "dates": "Apr 13\u201315, 2027",
+          "venue": "Olathe Conference Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($175\u2013$235/nt)"
+        },
+        {
+          "name": "KAIA Kansas Insurance Agent Expo 2027 Finance, FinTech & Banking \u2022 Insurance & Risk Management",
+          "dates": "Sep 21\u201322, 2027",
+          "venue": "Olathe Conference Center",
+          "attendance": "620+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($205\u2013$305/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Olathe, KS \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-nashville-downtown.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Olathe, KS Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Olathe",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/fairmont-austin-hotel.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Olathe.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Olathe",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/austin-proper-hotel.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Olathe.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -3042,6 +3270,53 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/topeka",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Topeka",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Topeka + $30/nt Master Block Rebate. Standard municipal hall license rates in Topeka aver",
+        "hotelTaxSummary": "13.5% Combined Topeka Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Topeka Boat & Outdoor Show 2027 Automotive & Mobility \u2022 Marine and Outdoor Recreation",
+          "dates": "Feb 5\u20137, 2027",
+          "venue": "Stormont Vail Events Center",
+          "attendance": "6,500+ B2B Attendees",
+          "hotelSurge": "1.6\u00d7 Corridor Block ($210\u2013$290/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Topeka, KS \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/fairmont-austin.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Topeka, KS Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Topeka",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/jw-marriott-desert-springs-resort-and-spa.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Topeka.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Topeka",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-westin-bonaventure-hotel-and-suites.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Topeka.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {

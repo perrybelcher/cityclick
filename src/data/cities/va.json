@@ -657,6 +657,93 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/virginia-beach",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Virginia Beach",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Virginia Beach + $30/nt Master Block Rebate. Standard municipal hall license rates in Vir",
+        "hotelTaxSummary": "13.5% Combined Virginia Beach Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Virginia Association of Soil and Water Conservation Districts Annual Meeting 2026 Manufacturing & Supply Chain",
+          "dates": "Dec 6\u20138, 2026",
+          "venue": "The Founders Inn Conference Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($300\u2013$400/nt)"
+        },
+        {
+          "name": "Virginia Dental Association - Virginia Meeting 2027 Dental & Orthodontics \u2022 Professional Dental Association",
+          "dates": "Sep 16\u201318, 2027",
+          "venue": "Virginia Beach Convention Center",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($295\u2013$385/nt)"
+        },
+        {
+          "name": "Virginia Government Finance Officers Association Fall Conference 2027 Finance, FinTech & Banking \u2022 Government ",
+          "dates": "Oct 20\u201322, 2027",
+          "venue": "The Founders Inn Conference Center",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($285\u2013$345/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Virginia Beach, VA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/rosen-plaza.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Virginia Beach, VA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Virginia Beach",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/rosen-shingle-creek.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Virginia Beach.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Virginia Beach",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/tru-hilton-occc.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Virginia Beach.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Virginia Beach, VA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/virginia-beach-steinhilber-s-restaurant.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Virginia Beach, VA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Steinhilber's Restaurant",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/virginia-beach-byrd-baldwin-bros-steakhouse.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Virginia Beach executiv",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Byrd & Baldwin Bros Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/virginia-beach-zoes-steak-seafood.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Virginia Beach executive ",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1284,6 +1371,53 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/chesapeake",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Chesapeake",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Chesapeake + $30/nt Master Block Rebate. Standard municipal hall license rates in Chesape",
+        "hotelTaxSummary": "13.5% Combined Chesapeake Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Rotary District 7600 Annual Conference 2026 Finance, FinTech & Banking \u2022 Community Service & Non-Profit",
+          "dates": "Nov 7\u20138, 2026",
+          "venue": "Chesapeake Conference Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($285\u2013$375/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Chesapeake, VA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/renaissance-montgomery-hotel-and-spa.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Chesapeake, VA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Chesapeake",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/westin-irving-convention-center-hotel.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Chesapeake.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Chesapeake",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/choctaw-casino-and-resort.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Chesapeake.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -1950,6 +2084,122 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/norfolk",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "6+ Major Convention & Resort Campuses in Norfolk",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Norfolk + $30/nt Master Block Rebate. Standard municipal hall license rates in Norfolk av",
+        "hotelInventorySummary": "1,171+ Verified Convention Hotel Keys across 3 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Norfolk Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Hampton Roads State of the City Business Address 2027 Real Estate & PropTech \u2022 Economic Development & Commerci",
+          "dates": "Mar 11\u201311, 2027",
+          "venue": "Chartway Arena",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($245\u2013$315/nt)"
+        },
+        {
+          "name": "Virginia Emergency Management Symposium 2027 Healthcare & Medical \u2022 Emergency Services & Public Safety",
+          "dates": "Mar 22\u201325, 2027",
+          "venue": "Marriott Conference Center",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($215\u2013$295/nt)"
+        },
+        {
+          "name": "Virginia Maritime Association International Trade Symposium 2027 Manufacturing & Supply Chain \u2022 Logistics & In",
+          "dates": "May 12\u201314, 2027",
+          "venue": "Chartway Arena",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($235\u2013$305/nt)"
+        },
+        {
+          "name": "Virginia Association of Health Plans Annual Conference 2027 Healthcare & Medical \u2022 Health Insurance & Managed ",
+          "dates": "May 12\u201314, 2027",
+          "venue": "Hilton Norfolk THE MAIN",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($210\u2013$290/nt)"
+        },
+        {
+          "name": "ASNE Fleet Maintenance & Modernization Symposium (FMMS) 2027 Manufacturing & Supply Chain \u2022 Defense & Naval En",
+          "dates": "Sep 14\u201316, 2027",
+          "venue": "Norfolk Waterside Marriott",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($205\u2013$255/nt)"
+        },
+        {
+          "name": "Virginia Municipal League Annual Conference 2027 Construction & Trades \u2022 Municipal Government & Public Works",
+          "dates": "Oct 3\u20135, 2027",
+          "venue": "Hilton Norfolk THE MAIN",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($235\u2013$305/nt)"
+        },
+        {
+          "name": "Virginia Library Association Annual Conference 2027 Software, Cloud & AI \u2022 Information Science and Digital Arc",
+          "dates": "Oct 20\u201322, 2027",
+          "venue": "Sheraton Norfolk Waterside Hotel",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($230\u2013$290/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Norfolk, VA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/tru-hilton-occc.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Norfolk, VA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Norfolk Waterside Marriott",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/doubletree-seaworld-occc.webp",
+          "corridorSpec": "Features 58,299 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$299/nt",
+          "summary": "Flagship convention headquarters hotel serving Norfolk.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Sheraton Norfolk Waterside Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/south-point-on-site.webp",
+          "corridorSpec": "Features 44,366 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$268/nt",
+          "summary": "Flagship convention headquarters hotel serving Norfolk.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Norfolk, VA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/norfolk-byrd-baldwin-bros-steakhouse.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Norfolk, VA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Byrd & Baldwin Bros Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/norfolk-river-stone-chophouse.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Norfolk executive dinin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "River Stone Chophouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/norfolk-aberdeen-barn-steakhouse.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Norfolk executive dining ",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -2601,7 +2851,7 @@
           "fullName": "Richmond National Battlefield Park",
           "designation": "National Battlefield Park",
           "distanceMiles": 10.6,
-          "description": "The center of Confederate manufacturing fueled a modern war, one of the South’s largest hospitals gave care to the sick and wounded, and armies battled on open fields and in miles of defensive earthworks. From 1861 to 1865, Richmond’s...",
+          "description": "The center of Confederate manufacturing fueled a modern war, one of the South\u2019s largest hospitals gave care to the sick and wounded, and armies battled on open fields and in miles of defensive earthworks. From 1861 to 1865, Richmond\u2019s...",
           "url": "https://www.nps.gov/rich/index.htm",
           "lat": 37.487745,
           "lng": -77.291078
@@ -2640,6 +2890,85 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/richmond",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "3+ Major Convention & Resort Campuses in Richmond",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Richmond + $30/nt Master Block Rebate. Standard municipal hall license rates in Richmond",
+        "hotelInventorySummary": "390+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "16.5% Combined Richmond Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Canadian Provincial Labour Code (Union Stage & Drayage))\"],\"hqAnc"
+      },
+      "shows": [
+        {
+          "name": "BC Library Conference 2027 Software, Cloud & AI \u2022 Information Management & Educational Technology",
+          "dates": "Apr 14\u201316, 2027",
+          "venue": "Sheraton Vancouver Airport Hotel",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($215\u2013$275/nt)"
+        },
+        {
+          "name": "VHCA-VCAL Annual Convention & Trade Show 2027 Healthcare & Medical \u2022 Long-Term Care & Senior Living",
+          "dates": "Sep 13\u201316, 2027",
+          "venue": "Greater Richmond Convention Center",
+          "attendance": "900+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($225\u2013$285/nt)"
+        },
+        {
+          "name": "Virginia Dental Association Virginia Meeting 2027 Dental & Orthodontics \u2022 General Dentistry",
+          "dates": "Sep 16\u201318, 2027",
+          "venue": "Richmond Conference Centre",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($220\u2013$300/nt)"
+        },
+        {
+          "name": "BC Aviation Council Conference & Silver Wings Awards 2027 Automotive & Mobility \u2022 Aviation & Aerospace",
+          "dates": "Oct 20\u201322, 2027",
+          "venue": "Sheraton Vancouver Airport Hotel",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($210\u2013$290/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Richmond, VA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/new-york-marriott-marquis.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Richmond, VA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Richmond, VA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/richmond-bookbinder-s-seafood-steakhouse.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Richmond, VA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Bookbinder's Seafood & Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/richmond-lemaire.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Richmond executive dini",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Lemaire",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/richmond-buckhead-s.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Richmond executive dining",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -3883,7 +4212,7 @@
           "fullName": "Arlington House, The Robert E. Lee Memorial",
           "designation": "National Park System Unit",
           "distanceMiles": 4.4,
-          "description": "Arlington House is the nation’s memorial to Robert E. Lee. It honors him for specific reasons, including his role in promoting peace and reunion after the Civil War. In a larger sense it exists as a place of study and contemplation of...",
+          "description": "Arlington House is the nation\u2019s memorial to Robert E. Lee. It honors him for specific reasons, including his role in promoting peace and reunion after the Civil War. In a larger sense it exists as a place of study and contemplation of...",
           "url": "https://www.nps.gov/arho/index.htm",
           "lat": 38.882202,
           "lng": -77.073479
@@ -3922,6 +4251,45 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/alexandria",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Alexandria",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Alexandria + $30/nt Master Block Rebate. Standard municipal hall license rates in Alexand",
+        "hotelInventorySummary": "428+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Alexandria Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "ASNE Intelligent Ships Symposium 2027 Manufacturing & Supply Chain \u2022 Naval Engineering & Defense Technology",
+          "dates": "May 18\u201320, 2027",
+          "venue": "Hilton Alexandria Mark Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($175\u2013$255/nt)"
+        },
+        {
+          "name": "NDIA Systems and Mission Engineering Conference 2027 Software, Cloud & AI \u2022 Defense Systems Engineering",
+          "dates": "Oct 25\u201328, 2027",
+          "venue": "Hilton Alexandria Mark Center",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($175\u2013$255/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Alexandria, VA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sahara-monorail.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Alexandria, VA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -4556,6 +4924,60 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/hampton",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Hampton",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Hampton + $30/nt Master Block Rebate. Standard municipal hall license rates in Hampton av",
+        "hotelTaxSummary": "13.5% Combined Hampton Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Virginia Fire Rescue Conference 2027 Healthcare & Medical \u2022 Emergency Services & Public Safety",
+          "dates": "Feb 22\u201328, 2027",
+          "venue": "Hampton Roads Convention Center",
+          "attendance": "2,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($310\u2013$380/nt)"
+        },
+        {
+          "name": "Hampton Roads Municipal Leadership Forum 2027 Construction & Trades \u2022 Urban Planning & Public Works",
+          "dates": "Mar 23\u201324, 2027",
+          "venue": "Creech Convention Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($285\u2013$345/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Hampton, VA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/westin-boston-seaport.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Hampton, VA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Hampton",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-boston-seaport.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Hampton.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Hampton",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kimpton-hotel-palomar-phoenix.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Hampton.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -7560,7 +7982,7 @@
           "fullName": "Green Springs",
           "designation": "National Park System Unit",
           "distanceMiles": 46.2,
-          "description": "Green Springs National Historic Landmark District in Virginia’s Piedmont encompasses over 14,000 acres. Its landscapes and structures, privately owned today but viewable from public roads, offer a continuum of rural vernacular...",
+          "description": "Green Springs National Historic Landmark District in Virginia\u2019s Piedmont encompasses over 14,000 acres. Its landscapes and structures, privately owned today but viewable from public roads, offer a continuum of rural vernacular...",
           "url": "https://www.nps.gov/grsp/index.htm",
           "lat": 38.037099,
           "lng": -78.189823
@@ -7570,7 +7992,7 @@
           "fullName": "Cedar Creek & Belle Grove National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 50.0,
-          "description": "Virginia’s Shenandoah Valley has a long and rich heritage that still inspires today. Native Americans first shaped the land, followed by colonists and settlers. The fertile valley became an important wheat-growing region in the 1800s....",
+          "description": "Virginia\u2019s Shenandoah Valley has a long and rich heritage that still inspires today. Native Americans first shaped the land, followed by colonists and settlers. The fertile valley became an important wheat-growing region in the 1800s....",
           "url": "https://www.nps.gov/cebe/index.htm",
           "lat": 39.009358,
           "lng": -78.306189
@@ -9334,7 +9756,7 @@
           "fullName": "Green Springs",
           "designation": "National Park System Unit",
           "distanceMiles": 16.1,
-          "description": "Green Springs National Historic Landmark District in Virginia’s Piedmont encompasses over 14,000 acres. Its landscapes and structures, privately owned today but viewable from public roads, offer a continuum of rural vernacular...",
+          "description": "Green Springs National Historic Landmark District in Virginia\u2019s Piedmont encompasses over 14,000 acres. Its landscapes and structures, privately owned today but viewable from public roads, offer a continuum of rural vernacular...",
           "url": "https://www.nps.gov/grsp/index.htm",
           "lat": 38.037099,
           "lng": -78.189823
@@ -11171,7 +11593,7 @@
           "fullName": "Richmond National Battlefield Park",
           "designation": "National Battlefield Park",
           "distanceMiles": 20.3,
-          "description": "The center of Confederate manufacturing fueled a modern war, one of the South’s largest hospitals gave care to the sick and wounded, and armies battled on open fields and in miles of defensive earthworks. From 1861 to 1865, Richmond’s...",
+          "description": "The center of Confederate manufacturing fueled a modern war, one of the South\u2019s largest hospitals gave care to the sick and wounded, and armies battled on open fields and in miles of defensive earthworks. From 1861 to 1865, Richmond\u2019s...",
           "url": "https://www.nps.gov/rich/index.htm",
           "lat": 37.487745,
           "lng": -77.291078
@@ -12381,7 +12803,7 @@
           "fullName": "Cedar Creek & Belle Grove National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 13.3,
-          "description": "Virginia’s Shenandoah Valley has a long and rich heritage that still inspires today. Native Americans first shaped the land, followed by colonists and settlers. The fertile valley became an important wheat-growing region in the 1800s....",
+          "description": "Virginia\u2019s Shenandoah Valley has a long and rich heritage that still inspires today. Native Americans first shaped the land, followed by colonists and settlers. The fertile valley became an important wheat-growing region in the 1800s....",
           "url": "https://www.nps.gov/cebe/index.htm",
           "lat": 39.009358,
           "lng": -78.306189

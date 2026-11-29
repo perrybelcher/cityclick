@@ -62,22 +62,41 @@ const cleanTitle = title.replace(/&amp;/g, 'and').replace(/&/g, 'and');
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={absoluteImage} />
 
-    <!-- Google Analytics 4 (CityClick.com: G-H801HZJ0T9) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-H801HZJ0T9"></script>
+    <!-- Deferred Analytics & Clarity (0ms pre-LCP main-thread contention) -->
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-H801HZJ0T9');
-    </script>
+      (function () {
+        var loaded = false;
+        function loadTrackers() {
+          if (loaded) return;
+          loaded = true;
+          var ga = document.createElement('script');
+          ga.async = true;
+          ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-H801HZJ0T9';
+          document.head.appendChild(ga);
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function () { window.dataLayer.push(arguments); };
+          window.gtag('js', new Date());
+          window.gtag('config', 'G-H801HZJ0T9');
 
-    <!-- Microsoft Clarity (CityClick.com: z7v31dny47) -->
-    <script is:inline type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "z7v31dny47");
+          (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          })(window, document, "clarity", "script", "z7v31dny47");
+        }
+        ['pointerdown', 'scroll', 'keydown'].forEach(function (ev) {
+          window.addEventListener(ev, loadTrackers, { once: true, passive: true });
+        });
+        if ('requestIdleCallback' in window) {
+          window.addEventListener('load', function () {
+            window.requestIdleCallback(loadTrackers, { timeout: 2200 });
+          }, { once: true });
+        } else {
+          window.addEventListener('load', function () {
+            setTimeout(loadTrackers, 1600);
+          }, { once: true });
+        }
+      })();
     </script>
   </head>
   <body class="min-h-screen flex flex-col bg-[#F8FAFC] text-slate-800">
@@ -86,14 +105,14 @@ const cleanTitle = title.replace(/&amp;/g, 'and').replace(/&/g, 'and');
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         <div class="flex items-center gap-8">
           <a href="/" class="flex items-center gap-2 group py-1">
-            <img src="/images/logo.png" alt="CityClick" class="h-8 sm:h-9 w-auto object-contain transition group-hover:opacity-90" />
+            <img src="/images/logo.png" alt="CityClick" width="144" height="36" class="h-8 sm:h-9 w-auto object-contain transition group-hover:opacity-90" />
           </a>
           <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
-            <a href="/#featured" class="hover:text-[#1D68F2] transition">Cities</a>
-            <a href="/#experience" class="hover:text-[#1D68F2] transition">Visit</a>
-            <a href="/#relocate" class="hover:text-[#1D68F2] transition">Relocate</a>
-            <a href="/tools/lease-calculator/" class="hover:text-[#1D68F2] transition">Underwriting</a>
-            <a href="/compare/tx-austin-vs-tn-nashville/" class="hover:text-[#1D68F2] transition">Compare</a>
+            <a href="/#featured" class="hover:text-[#0066FF] transition">Cities</a>
+            <a href="/rankings/" class="hover:text-[#0066FF] transition">Rankings</a>
+            <a href="/tools/lease-calculator/" class="hover:text-[#0066FF] transition">Underwriting</a>
+            <a href="/compare/tx-austin-vs-tn-nashville/" class="hover:text-[#0066FF] transition">Compare</a>
+            <a href="/developers/" class="hover:text-[#0066FF] transition">API</a>
           </nav>
         </div>
 

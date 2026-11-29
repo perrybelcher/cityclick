@@ -590,7 +590,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 14.3,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -630,7 +630,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 46.8,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -1190,7 +1190,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 13.3,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -1220,7 +1220,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 27.7,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -1230,7 +1230,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 28.5,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -1239,6 +1239,45 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/stamford",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Stamford",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Stamford + $30/nt Master Block Rebate. Standard municipal hall license rates in Stamford",
+        "hotelInventorySummary": "484+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Stamford Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "American Crossword Puzzle Tournament 2027 Software, Cloud & AI \u2022 Logic, Gaming and Digital Media",
+          "dates": "Apr 2\u20134, 2027",
+          "venue": "DoubleTree by Hilton Stamford",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($220\u2013$300/nt)"
+        },
+        {
+          "name": "Furpocalypse 2027 Food, Beverage & Hospitality \u2022 Fan Conventions & Hospitality",
+          "dates": "Oct 28\u201331, 2027",
+          "venue": "Hilton Stamford Executive Meeting Center",
+          "attendance": "1,400+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($230\u2013$320/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Stamford, CT \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/fontainebleau-miami-beach.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Stamford, CT Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -1825,7 +1864,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 27.7,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -2484,7 +2523,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 53.2,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -3114,7 +3153,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 30.0,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -3685,7 +3724,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 11.6,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -3715,7 +3754,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 33.5,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -3725,7 +3764,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 34.3,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -4290,7 +4329,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 9.7,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -4953,7 +4992,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 45.1,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -5519,7 +5558,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 39.5,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -6096,7 +6135,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 39.2,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -6652,7 +6691,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 25.3,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -7197,7 +7236,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 20.4,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -7803,7 +7842,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 45.9,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -8316,7 +8355,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 16.7,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -9892,7 +9931,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 26.2,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525

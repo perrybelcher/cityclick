@@ -617,7 +617,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 5.5,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -666,6 +666,60 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/newark",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Newark",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Newark + $30/nt Master Block Rebate. Standard municipal hall license rates in Newark aver",
+        "hotelTaxSummary": "14.2% Combined Newark Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Voice & AI Conference 2027 Software, Cloud & AI \u2022 Conversational AI and LLMs",
+          "dates": "Sep 14\u201316, 2027",
+          "venue": "Prudential Center",
+          "attendance": "4,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($315\u2013$385/nt)"
+        },
+        {
+          "name": "Propelify Innovation Festival 2027 Software, Cloud & AI \u2022 Venture Capital & Tech Startups",
+          "dates": "Oct 6\u20136, 2027",
+          "venue": "Prudential Center",
+          "attendance": "8,000+ B2B Attendees",
+          "hotelSurge": "1.6\u00d7 Campus Ring ($320\u2013$400/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Newark, NJ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/westin-nashville-sobro.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Newark, NJ Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Newark",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-nashville-downtown.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Newark.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Newark",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/fairmont-austin-hotel.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Newark.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -1302,7 +1356,7 @@
           "fullName": "Federal Hall National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 2.9,
-          "description": "Here at Federal Hall, George Washington took the oath of office as the first President of the United States, marking the beginning of the American constitutional republic. This historic site served as the nation’s first capitol, home to...",
+          "description": "Here at Federal Hall, George Washington took the oath of office as the first President of the United States, marking the beginning of the American constitutional republic. This historic site served as the nation\u2019s first capitol, home to...",
           "url": "https://www.nps.gov/feha/index.htm",
           "lat": 40.707312,
           "lng": -74.010256
@@ -1859,7 +1913,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 9.8,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -1869,7 +1923,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 12.6,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -1879,7 +1933,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 13.0,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -2476,7 +2530,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 8.6,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -2495,6 +2549,45 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/elizabeth",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Elizabeth",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Elizabeth + $30/nt Master Block Rebate. Standard municipal hall license rates in Elizabet",
+        "hotelInventorySummary": "503+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Elizabeth Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Indiana Association of County Commissioners Annual Conference 2026 Construction & Trades \u2022 Government Infrastr",
+          "dates": "Dec 1\u20133, 2026",
+          "venue": "Caesars Southern Indiana",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($240\u2013$310/nt)"
+        },
+        {
+          "name": "Indiana Sheriffs' Association Summer Conference 2027 Healthcare & Medical \u2022 Public Safety & Correctional Healt",
+          "dates": "Jul 12\u201314, 2027",
+          "venue": "Caesars Southern Indiana",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($245\u2013$345/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Elizabeth, IN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/wynn-las-vegas.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Elizabeth, IN Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -3078,7 +3171,7 @@
           "fullName": "Washington-Rochambeau Revolutionary Route National Historic Trail",
           "designation": "National Historic Trail",
           "distanceMiles": 10.1,
-          "description": "This 680-mile-long trail follows the paths taken by George Washington's Continental Army and Jean-Baptiste de Rochambeau's Expédition Particulière during their 1781 march from Newport, Rhode Island, to Yorktown, Virginia. France's...",
+          "description": "This 680-mile-long trail follows the paths taken by George Washington's Continental Army and Jean-Baptiste de Rochambeau's Exp\u00e9dition Particuli\u00e8re during their 1781 march from Newport, Rhode Island, to Yorktown, Virginia. France's...",
           "url": "https://www.nps.gov/waro/index.htm",
           "lat": 40.09582,
           "lng": -74.856352
@@ -3098,7 +3191,7 @@
           "fullName": "New Jersey Pinelands National Reserve",
           "designation": "National Reserve",
           "distanceMiles": 21.0,
-          "description": "This is truly a special place. It's classified as a United States Biosphere Reserve and in 1978 was established by Congress as the country’s first National Reserve. It includes portions of seven southern New Jersey counties, and...",
+          "description": "This is truly a special place. It's classified as a United States Biosphere Reserve and in 1978 was established by Congress as the country\u2019s first National Reserve. It includes portions of seven southern New Jersey counties, and...",
           "url": "https://www.nps.gov/pine/index.htm",
           "lat": 39.9384,
           "lng": -74.625
@@ -3108,7 +3201,7 @@
           "fullName": "Edgar Allan Poe National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 27.3,
-          "description": "Described as horrifying, mystifying, and brilliant, Poe’s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
+          "description": "Described as horrifying, mystifying, and brilliant, Poe\u2019s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
           "url": "https://www.nps.gov/edal/index.htm",
           "lat": 39.961955,
           "lng": -75.150006
@@ -3696,7 +3789,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 6.7,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -3706,7 +3799,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 10.8,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -3716,7 +3809,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 11.5,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -4320,7 +4413,7 @@
           "fullName": "Edgar Allan Poe National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 2.9,
-          "description": "Described as horrifying, mystifying, and brilliant, Poe’s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
+          "description": "Described as horrifying, mystifying, and brilliant, Poe\u2019s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
           "url": "https://www.nps.gov/edal/index.htm",
           "lat": 39.961955,
           "lng": -75.150006
@@ -4330,7 +4423,7 @@
           "fullName": "Washington-Rochambeau Revolutionary Route National Historic Trail",
           "designation": "National Historic Trail",
           "distanceMiles": 17.2,
-          "description": "This 680-mile-long trail follows the paths taken by George Washington's Continental Army and Jean-Baptiste de Rochambeau's Expédition Particulière during their 1781 march from Newport, Rhode Island, to Yorktown, Virginia. France's...",
+          "description": "This 680-mile-long trail follows the paths taken by George Washington's Continental Army and Jean-Baptiste de Rochambeau's Exp\u00e9dition Particuli\u00e8re during their 1781 march from Newport, Rhode Island, to Yorktown, Virginia. France's...",
           "url": "https://www.nps.gov/waro/index.htm",
           "lat": 40.09582,
           "lng": -74.856352
@@ -5491,7 +5584,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 2.0,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -6078,7 +6171,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 7.6,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -6088,7 +6181,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 9.2,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -6098,7 +6191,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 9.8,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -6698,7 +6791,7 @@
           "fullName": "Federal Hall National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 4.3,
-          "description": "Here at Federal Hall, George Washington took the oath of office as the first President of the United States, marking the beginning of the American constitutional republic. This historic site served as the nation’s first capitol, home to...",
+          "description": "Here at Federal Hall, George Washington took the oath of office as the first President of the United States, marking the beginning of the American constitutional republic. This historic site served as the nation\u2019s first capitol, home to...",
           "url": "https://www.nps.gov/feha/index.htm",
           "lat": 40.707312,
           "lng": -74.010256
@@ -7294,7 +7387,7 @@
           "fullName": "Edgar Allan Poe National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 35.3,
-          "description": "Described as horrifying, mystifying, and brilliant, Poe’s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
+          "description": "Described as horrifying, mystifying, and brilliant, Poe\u2019s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
           "url": "https://www.nps.gov/edal/index.htm",
           "lat": 39.961955,
           "lng": -75.150006
@@ -7911,7 +8004,7 @@
           "fullName": "Federal Hall National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 2.8,
-          "description": "Here at Federal Hall, George Washington took the oath of office as the first President of the United States, marking the beginning of the American constitutional republic. This historic site served as the nation’s first capitol, home to...",
+          "description": "Here at Federal Hall, George Washington took the oath of office as the first President of the United States, marking the beginning of the American constitutional republic. This historic site served as the nation\u2019s first capitol, home to...",
           "url": "https://www.nps.gov/feha/index.htm",
           "lat": 40.707312,
           "lng": -74.010256
@@ -8471,7 +8564,7 @@
           "fullName": "Morristown National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 19.8,
-          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army’s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
+          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army\u2019s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
           "url": "https://www.nps.gov/morr/index.htm",
           "lat": 40.765076,
           "lng": -74.534551
@@ -8481,7 +8574,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 23.3,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -9631,7 +9724,7 @@
           "fullName": "Morristown National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 12.1,
-          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army’s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
+          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army\u2019s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
           "url": "https://www.nps.gov/morr/index.htm",
           "lat": 40.765076,
           "lng": -74.534551
@@ -9641,7 +9734,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 15.0,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -10239,7 +10332,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 3.1,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -10269,7 +10362,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 3.9,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -10833,7 +10926,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 6.8,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -10843,7 +10936,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 7.0,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -11787,7 +11880,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 10.9,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -12337,7 +12430,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 2.5,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -12347,7 +12440,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 2.6,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -12918,7 +13011,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 6.4,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -13456,7 +13549,7 @@
           "fullName": "New Jersey Pinelands National Reserve",
           "designation": "National Reserve",
           "distanceMiles": 39.9,
-          "description": "This is truly a special place. It's classified as a United States Biosphere Reserve and in 1978 was established by Congress as the country’s first National Reserve. It includes portions of seven southern New Jersey counties, and...",
+          "description": "This is truly a special place. It's classified as a United States Biosphere Reserve and in 1978 was established by Congress as the country\u2019s first National Reserve. It includes portions of seven southern New Jersey counties, and...",
           "url": "https://www.nps.gov/pine/index.htm",
           "lat": 39.9384,
           "lng": -74.625
@@ -13999,7 +14092,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 11.7,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -14009,7 +14102,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 12.0,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -14019,7 +14112,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 12.2,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -15081,7 +15174,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 8.9,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -15091,7 +15184,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 9.3,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -15101,7 +15194,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 9.4,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -15596,7 +15689,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 10.8,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -15606,7 +15699,7 @@
           "fullName": "Morristown National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 12.7,
-          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army’s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
+          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army\u2019s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
           "url": "https://www.nps.gov/morr/index.htm",
           "lat": 40.765076,
           "lng": -74.534551
@@ -16206,7 +16299,7 @@
           "fullName": "Washington-Rochambeau Revolutionary Route National Historic Trail",
           "designation": "National Historic Trail",
           "distanceMiles": 20.7,
-          "description": "This 680-mile-long trail follows the paths taken by George Washington's Continental Army and Jean-Baptiste de Rochambeau's Expédition Particulière during their 1781 march from Newport, Rhode Island, to Yorktown, Virginia. France's...",
+          "description": "This 680-mile-long trail follows the paths taken by George Washington's Continental Army and Jean-Baptiste de Rochambeau's Exp\u00e9dition Particuli\u00e8re during their 1781 march from Newport, Rhode Island, to Yorktown, Virginia. France's...",
           "url": "https://www.nps.gov/waro/index.htm",
           "lat": 40.09582,
           "lng": -74.856352
@@ -16216,7 +16309,7 @@
           "fullName": "Morristown National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 29.0,
-          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army’s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
+          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army\u2019s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
           "url": "https://www.nps.gov/morr/index.htm",
           "lat": 40.765076,
           "lng": -74.534551
@@ -16226,7 +16319,7 @@
           "fullName": "New Jersey Pinelands National Reserve",
           "designation": "National Reserve",
           "distanceMiles": 29.1,
-          "description": "This is truly a special place. It's classified as a United States Biosphere Reserve and in 1978 was established by Congress as the country’s first National Reserve. It includes portions of seven southern New Jersey counties, and...",
+          "description": "This is truly a special place. It's classified as a United States Biosphere Reserve and in 1978 was established by Congress as the country\u2019s first National Reserve. It includes portions of seven southern New Jersey counties, and...",
           "url": "https://www.nps.gov/pine/index.htm",
           "lat": 39.9384,
           "lng": -74.625
@@ -16236,7 +16329,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 37.1,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -16725,7 +16818,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 12.5,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -17245,7 +17338,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 5.2,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -17255,7 +17348,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 5.4,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -17768,7 +17861,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 7.6,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -17778,7 +17871,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 7.7,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -18321,7 +18414,7 @@
           "fullName": "Edgar Allan Poe National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 39.8,
-          "description": "Described as horrifying, mystifying, and brilliant, Poe’s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
+          "description": "Described as horrifying, mystifying, and brilliant, Poe\u2019s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
           "url": "https://www.nps.gov/edal/index.htm",
           "lat": 39.961955,
           "lng": -75.150006
@@ -19337,7 +19430,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 10.8,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -19347,7 +19440,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 10.9,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -19367,7 +19460,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 14.2,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211

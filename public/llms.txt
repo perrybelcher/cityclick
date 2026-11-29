@@ -1,68 +1,19 @@
-# CityClick (cityclick.com)
-> Primary-Sourced US City Guides for Visiting, Moving, and Starting a Local Business
+# CityClick.com — Primary-Sourced US Municipal Data Directory (2027)
 
-## Project Overview
-CityClick publishes primary-sourced municipal guides for visitors, relocating households, and small-business founders. Every quantitative metric rendered on a certified guide is ingested directly from an official federal or state dataset with recorded source provenance and vintage. If a primary record is unavailable for a field, that UI block is omitted rather than estimated or filled with a placeholder.
+CityClick is an open public municipal data platform covering 1,501 US cities across all 50 states and the District of Columbia. Every quantitative metric traces to named federal, state, or municipal primary datasets (U.S. Census ACS 5-Year, Census SUB-EST, Census ZBP 25-Trade NAICS, State DOR Sales Tax, Open-Meteo ERA5 10-Year Climate, USGS 3DEP Elevation, OurAirports, EPA SDWIS Water, CMS Emergency Hospitals, U.S. Dept. of Education College Scorecard, DOE/NREL EV Infrastructure, National Park Service, Ticketmaster Discovery API v2, and Conventions.com + U.S. GSA FY2027 Per Diem Intelligence).
 
-## Primary-Source City Catalog & Featured Flagship Guides
-CityClick publishes 1,501 primary-source verified US municipal guides across all 50 states and DC (indexed at `https://cityclick.com/{state}/{city}/` and `https://cityclick.com/{state}/`), highlighted by 25 featured flagship editions with curated photography, USGS 3DEP elevation, and granular state/local retail sales-tax schedules:
-- Austin, TX: https://cityclick.com/tx/austin/
-- Nashville, TN: https://cityclick.com/tn/nashville/
-- Hot Springs, AR: https://cityclick.com/ar/hot-springs/
-- Hot Springs Village, AR: https://cityclick.com/ar/hot-springs-village/
-- Boise, ID: https://cityclick.com/id/boise/
-- Tampa, FL: https://cityclick.com/fl/tampa/
-- Scottsdale, AZ: https://cityclick.com/az/scottsdale/
-- Dallas, TX: https://cityclick.com/tx/dallas/
-- Houston, TX: https://cityclick.com/tx/houston/
-- San Antonio, TX: https://cityclick.com/tx/san-antonio/
-- Phoenix, AZ: https://cityclick.com/az/phoenix/
-- Charlotte, NC: https://cityclick.com/nc/charlotte/
-- Raleigh, NC: https://cityclick.com/nc/raleigh/
-- Orlando, FL: https://cityclick.com/fl/orlando/
-- Miami, FL: https://cityclick.com/fl/miami/
-- Jacksonville, FL: https://cityclick.com/fl/jacksonville/
-- Denver, CO: https://cityclick.com/co/denver/
-- Las Vegas, NV: https://cityclick.com/nv/las-vegas/
-- Salt Lake City, UT: https://cityclick.com/ut/salt-lake-city/
-- Atlanta, GA: https://cityclick.com/ga/atlanta/
-- Oklahoma City, OK: https://cityclick.com/ok/oklahoma-city/
-- Little Rock, AR: https://cityclick.com/ar/little-rock/
-- Fayetteville, AR: https://cityclick.com/ar/fayetteville/
-- Bentonville, AR: https://cityclick.com/ar/bentonville/
-- Huntsville, AL: https://cityclick.com/al/huntsville/
-
-## Primary Data Sources & Methodology
-- Demographics, Housing & Effective Property Tax:
-  - U.S. Census Bureau ACS 2023 5-Year Summary File (`B01003`, `B19013`, `B19301`, `B01002`, `B25077`, `B25064`, `B25103`; effective property tax rate = `B25103 / B25077`).
-  - U.S. Census Bureau Population Estimates Program (`SUB-EST2023`, April 1, 2020 estimates base to July 1, 2023) for incorporated places.
-- Small-Business Trade Establishment Density:
-  - U.S. Census Bureau 2022 ZIP Code Business Patterns (`zbp22detail.zip`) paired with ACS 2023 ZCTA population (`860Z200US{zip}`) across USPS city ZIP codes:
-    - `per10kResidents = (E / ZCTA_Pop) * 10000`
-    - `saturationIndex = round((per10kResidents / usAvgPer10k) * 100)`
-    - Classification: `< 80` underserved, `80 - 120` balanced, `> 120` saturated (`100` = US national ZBP benchmark).
-  - CityClick never guesses commercial market lease rates; operators enter their own quoted lease terms in the breakeven calculator.
-- Retail Sales Tax:
-  - Official State Department of Revenue and Comptroller rate schedules (`sources/sales-tax.json`).
-- Terrain Elevation & Climate:
-  - USGS 3D Elevation Program (3DEP Point Query Service) at the Census 2023 Gazetteer municipal internal point.
-  - Open-Meteo Historical Weather API (ERA5 reanalysis, 2015-2024 daily averages for July high, January low, and annual precipitation).
-- Infrastructure & Civic Services:
-  - Drinking Water: U.S. EPA Safe Drinking Water Information System (SDWIS active Community Water Systems).
-  - Commercial Airports: OurAirports (`scheduled_service == "yes"`), straight-line Haversine distance from Census Gazetteer internal point.
-  - Emergency Hospitals: CMS Care Compare (`xubh-q36u`, `emergency_services == "Yes"`, listed objectively without trauma rankings).
-  - Higher Education, EV Charging & Parks: U.S. Dept. of Education College Scorecard, U.S. Dept. of Energy / NREL AFDC public EV stations, and National Park Service (NPS).
-
-## Key URLs & Documentation
-- Homepage: https://cityclick.com/
-- Head-to-Head City Comparison: https://cityclick.com/compare/tx-austin-vs-fl-tampa/
+## Core Hubs & Benchmarks
+- Homepage & 1,501-City Search: https://cityclick.com/
+- 2027 National City Rankings & Small-Business Opportunity Benchmarks (32 Lists): https://cityclick.com/rankings/
+  - Lowest Property Tax Major Cities: https://cityclick.com/rankings/lowest-property-tax-major-cities/
+  - Best Cities for a $100,000 Salary: https://cityclick.com/rankings/best-cities-for-100k-salary/
+  - Fastest-Growing US Cities: https://cityclick.com/rankings/fastest-growing-cities/
+  - Top CityClick Composite Index Cities: https://cityclick.com/rankings/best-overall-cities-to-live-and-build/
+  - Top US Convention & Conference Cities (173 Enriched Metros): https://cityclick.com/rankings/top-convention-and-conference-cities/
+  - Most EV-Ready US Cities: https://cityclick.com/rankings/best-ev-ready-cities/
+- 51 State Municipal Directories: https://cityclick.com/tx/ , https://cityclick.com/fl/ , https://cityclick.com/ca/ , https://cityclick.com/wa/ , https://cityclick.com/nc/
+- Head-to-Head City Comparison Engine (150 Indexed Showdowns): https://cityclick.com/compare/tx-austin-vs-tn-nashville/
 - Commercial Lease & Breakeven Calculator: https://cityclick.com/tools/lease-calculator/
+- Open Public REST API v1: https://cityclick.com/developers/
 - Data Methodology & Provenance: https://cityclick.com/methodology/
-- About CityClick: https://cityclick.com/about/
-- Developer REST API Documentation: https://cityclick.com/developers/
-- Full Technical Reference for LLMs: https://cityclick.com/llms-full.txt
-- OpenAPI 3.1 Specification: https://cityclick.com/openapi.json
-
-## Public REST API
-- `GET https://cityclick.com/api/v1/cities/{state}/{city}`
-  Open public read endpoint (no API key required) returning Census demographics, housing and effective property tax rate, combined retail sales tax, `certified` verification status, time zone, and underserved ZBP trade categories.
+- Full XML Sitemap (1,740+ URLs): https://cityclick.com/sitemap.xml

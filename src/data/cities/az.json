@@ -1635,6 +1635,123 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/tucson",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "5+ Major Convention & Resort Campuses in Tucson",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Tucson + $30/nt Master Block Rebate. Standard municipal hall license rates in Tucson aver",
+        "hotelInventorySummary": "1,923+ Verified Convention Hotel Keys across 4 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Tucson Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "AGTA GemFair Tucson 2027 Manufacturing & Supply Chain \u2022 Jewelry Manufacturing and Gemstone Wholesale",
+          "dates": "Feb 2\u20137, 2027",
+          "venue": "Tucson Convention Center",
+          "attendance": "8,000+ B2B Attendees",
+          "hotelSurge": "1.6\u00d7 Campus Ring ($200\u2013$250/nt)"
+        },
+        {
+          "name": "Arizona Construction & Trades Expo 2027 Construction & Trades \u2022 Commercial Construction & Infrastructure",
+          "dates": "Apr 14\u201315, 2027",
+          "venue": "Tucson Expo Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($170\u2013$250/nt)"
+        },
+        {
+          "name": "Arizona Medical Association Annual Meeting 2027 Healthcare & Medical \u2022 Physician Leadership & Policy",
+          "dates": "Apr 30\u2013May 2, 2027",
+          "venue": "JW Marriott Tucson Starr Pass Resort",
+          "attendance": "500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($190\u2013$280/nt)"
+        },
+        {
+          "name": "Arizona Builders Alliance Annual Convention 2027 Construction & Trades \u2022 Commercial Construction & Contracting",
+          "dates": "Jun 10\u201312, 2027",
+          "venue": "The Westin La Paloma Resort & Spa",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($195\u2013$265/nt)"
+        },
+        {
+          "name": "State Bar of Arizona Convention 2027 Real Estate & PropTech \u2022 Legal & Professional Services",
+          "dates": "Jun 16\u201318, 2027",
+          "venue": "JW Marriott Tucson Starr Pass Resort",
+          "attendance": "1,600+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($165\u2013$215/nt)"
+        },
+        {
+          "name": "State Bar of Arizona Annual Convention 2027 Finance, FinTech & Banking \u2022 Legal Services & Compliance",
+          "dates": "Jun 16\u201318, 2027",
+          "venue": "Loews Ventana Canyon Resort",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($165\u2013$245/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Tucson, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/el-conquistador-tucson-a-hilton-resort-tucson-az.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Tucson, AZ Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "El Conquistador Tucson, A Hilton Resort",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/westin-boston-seaport.webp",
+          "corridorSpec": "Features 100,000 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 57",
+          "typicalRate": "$274/nt",
+          "summary": "Flagship convention headquarters hotel serving Tucson.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Westin La Paloma Resort & Spa",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-boston-seaport.webp",
+          "corridorSpec": "Features 73,084 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$241/nt",
+          "summary": "Flagship convention headquarters hotel serving Tucson.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Loews Ventana Canyon Resort",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kimpton-hotel-palomar-phoenix.webp",
+          "corridorSpec": "Features 45,112 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$218/nt",
+          "summary": "Flagship convention headquarters hotel serving Tucson.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Tucson, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/tucson-the-cork-tucson.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Tucson, AZ Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "The Cork Tucson",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/tucson-charro-steak-del-rey.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Tucson executive dining",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Charro Steak & Del Rey",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/tucson-fleming-s-prime-steakhouse-wine-bar.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Tucson executive dining &",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -2283,6 +2400,87 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/mesa",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Mesa",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Mesa + $30/nt Master Block Rebate. Standard municipal hall license rates in Mesa average",
+        "hotelTaxSummary": "13.5% Combined Mesa Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Women's Day Out Expo 2026 Healthcare & Medical \u2022 Wellness & Lifestyle",
+          "dates": "Nov 7\u20137, 2026",
+          "venue": "Mesa Convention Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($255\u2013$305/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Mesa, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-phoenix-downtown.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Mesa, AZ Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Sheraton Phoenix Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-phoenix.webp",
+          "corridorSpec": "Arizona's largest hotel (1,003 rooms) 120 yards from PCC North registration.",
+          "typicalRate": "$339/nt",
+          "summary": "Flagship convention headquarters hotel serving Mesa.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency Phoenix",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/renaissance-phoenix-downtown.webp",
+          "corridorSpec": "60-second walk across 2nd St to PCC West & Symphony Hall.",
+          "typicalRate": "$325/nt",
+          "summary": "Flagship convention headquarters hotel serving Mesa.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Renaissance Phoenix Downtown Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kimpton-hotel-palomar-phoenix.webp",
+          "corridorSpec": "Stylish urban convention hotel with rooftop pool & Dust Cutter saloon buyouts.",
+          "typicalRate": "$335/nt",
+          "summary": "Flagship convention headquarters hotel serving Mesa.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Mesa, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/wren-and-wolf-phoenix.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Mesa, AZ Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Wren & Wolf",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/mancusos-restaurant-phoenix.webp",
+          "cuisineAndProximity": "Best For: 16\u2013160 Guests (Trophy Room & Buyout) ($5,000 \u2013 $30,000+) \u2014 Downtown Phoenix's hottest executive steakhouse & c",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Mancuso's Restaurant (Collier Center)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/arrosta-and-arrogant-butcher-phoenix.webp",
+          "cuisineAndProximity": "Best For: 18\u2013140 Guests ($3,800 \u2013 $20,000+) \u2014 Castle-inspired fine dining steps from PCC South & West lobbies.",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -2913,6 +3111,87 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/chandler",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Chandler",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Chandler + $30/nt Master Block Rebate. Standard municipal hall license rates in Chandler",
+        "hotelTaxSummary": "13.5% Combined Chandler Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Arizona Construction Career Days 2026 Construction & Trades \u2022 Heavy Equipment & Workforce Development",
+          "dates": "Nov 5\u20136, 2026",
+          "venue": "Rawhide Event Center",
+          "attendance": "3,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($305\u2013$375/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Chandler, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-phoenix-downtown.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Chandler, AZ Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Sheraton Phoenix Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-phoenix.webp",
+          "corridorSpec": "Arizona's largest hotel (1,003 rooms) 120 yards from PCC North registration.",
+          "typicalRate": "$339/nt",
+          "summary": "Flagship convention headquarters hotel serving Chandler.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency Phoenix",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/renaissance-phoenix-downtown.webp",
+          "corridorSpec": "60-second walk across 2nd St to PCC West & Symphony Hall.",
+          "typicalRate": "$325/nt",
+          "summary": "Flagship convention headquarters hotel serving Chandler.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Renaissance Phoenix Downtown Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kimpton-hotel-palomar-phoenix.webp",
+          "corridorSpec": "Stylish urban convention hotel with rooftop pool & Dust Cutter saloon buyouts.",
+          "typicalRate": "$335/nt",
+          "summary": "Flagship convention headquarters hotel serving Chandler.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Chandler, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/wren-and-wolf-phoenix.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Chandler, AZ Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Wren & Wolf",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/mancusos-restaurant-phoenix.webp",
+          "cuisineAndProximity": "Best For: 16\u2013160 Guests (Trophy Room & Buyout) ($5,000 \u2013 $30,000+) \u2014 Downtown Phoenix's hottest executive steakhouse & c",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Mancuso's Restaurant (Collier Center)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/arrosta-and-arrogant-butcher-phoenix.webp",
+          "cuisineAndProximity": "Best For: 18\u2013140 Guests ($3,800 \u2013 $20,000+) \u2014 Castle-inspired fine dining steps from PCC South & West lobbies.",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -4094,6 +4373,137 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/glendale",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "5+ Major Convention & Resort Campuses in Glendale",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Glendale + $30/nt Master Block Rebate. Standard municipal hall license rates in Glendale",
+        "hotelInventorySummary": "1,424+ Verified Convention Hotel Keys across 2 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Glendale Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Arizona Construction Career Days 2026 Construction & Trades \u2022 Heavy Equipment & Workforce Development",
+          "dates": "Nov 5\u20136, 2026",
+          "venue": "Desert Diamond Arena",
+          "attendance": "4,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($280\u2013$360/nt)"
+        },
+        {
+          "name": "Front Row Card Show 2026 Retail & Consumer Goods \u2022 Collectibles and Memorabilia",
+          "dates": "Dec 12\u201313, 2026",
+          "venue": "State Farm Stadium",
+          "attendance": "2,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($280\u2013$360/nt)"
+        },
+        {
+          "name": "ACMA Winter Conference 2027 Construction & Trades \u2022 Municipal Management & Urban Planning",
+          "dates": "Jan 27\u201329, 2027",
+          "venue": "Glendale Convention Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($300\u2013$400/nt)"
+        },
+        {
+          "name": "AASBO Spring Conference 2027 Finance, FinTech & Banking \u2022 Education Administration & Finance",
+          "dates": "Apr 7\u20139, 2027",
+          "venue": "Renaissance Phoenix Glendale Hotel",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($270\u2013$320/nt)"
+        },
+        {
+          "name": "The Experience Conference & Exhibition 2027 Manufacturing & Supply Chain \u2022 Cleaning & Restoration",
+          "dates": "Apr 12\u201314, 2027",
+          "venue": "VAI Resort",
+          "attendance": "3,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($270\u2013$320/nt)"
+        },
+        {
+          "name": "Arizona Society of Professional Land Surveyors Conference 2027 Construction & Trades \u2022 Geospatial & Land Surve",
+          "dates": "Apr 15\u201317, 2027",
+          "venue": "Glendale Convention Center",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($320\u2013$420/nt)"
+        },
+        {
+          "name": "Arizona Governor's Conference on Tourism 2027 Food, Beverage & Hospitality \u2022 Travel & Tourism Policy",
+          "dates": "Jul 12\u201314, 2027",
+          "venue": "VAI Resort",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($280\u2013$370/nt)"
+        },
+        {
+          "name": "AZSHRM State Conference 2027 Software, Cloud & AI \u2022 Human Resources & Payroll Technology",
+          "dates": "Aug 31\u2013Sep 3, 2027",
+          "venue": "Renaissance Phoenix Glendale Hotel",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($290\u2013$350/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Glendale, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-phoenix-downtown.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Glendale, AZ Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Sheraton Phoenix Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-phoenix.webp",
+          "corridorSpec": "Arizona's largest hotel (1,003 rooms) 120 yards from PCC North registration.",
+          "typicalRate": "$339/nt",
+          "summary": "Flagship convention headquarters hotel serving Glendale.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency Phoenix",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/renaissance-phoenix-downtown.webp",
+          "corridorSpec": "60-second walk across 2nd St to PCC West & Symphony Hall.",
+          "typicalRate": "$325/nt",
+          "summary": "Flagship convention headquarters hotel serving Glendale.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Renaissance Phoenix Downtown Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kimpton-hotel-palomar-phoenix.webp",
+          "corridorSpec": "Stylish urban convention hotel with rooftop pool & Dust Cutter saloon buyouts.",
+          "typicalRate": "$335/nt",
+          "summary": "Flagship convention headquarters hotel serving Glendale.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Glendale, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/wren-and-wolf-phoenix.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Glendale, AZ Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Wren & Wolf",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/mancusos-restaurant-phoenix.webp",
+          "cuisineAndProximity": "Best For: 16\u2013160 Guests (Trophy Room & Buyout) ($5,000 \u2013 $30,000+) \u2014 Downtown Phoenix's hottest executive steakhouse & c",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Mancuso's Restaurant (Collier Center)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/arrosta-and-arrogant-butcher-phoenix.webp",
+          "cuisineAndProximity": "Best For: 18\u2013140 Guests ($3,800 \u2013 $20,000+) \u2014 Castle-inspired fine dining steps from PCC South & West lobbies.",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -5600,6 +6010,81 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/peoria",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "4+ Major Convention & Resort Campuses in Peoria",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Peoria + $30/nt Master Block Rebate. Standard municipal hall license rates in Peoria aver",
+        "hotelInventorySummary": "549+ Verified Convention Hotel Keys across 2 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Peoria Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "CSG Peoria Challenge 2026 Retail, Apparel & Wholesale Merchandise \u2022 Athletic Apparel & Event Production",
+          "dates": "Nov 7\u20137, 2026",
+          "venue": "Peoria Civic Center",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($200\u2013$270/nt)"
+        },
+        {
+          "name": "Illinois Valley Green Industry Conference 2027 Construction & Trades \u2022 Professional Landscaping & Horticulture",
+          "dates": "Jan 14\u201314, 2027",
+          "venue": "Exposition Gardens",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($170\u2013$250/nt)"
+        },
+        {
+          "name": "Illinois Association of Drainage Districts Annual Conference 2027 Construction & Trades \u2022 Agricultural Infrast",
+          "dates": "Jan 21\u201322, 2027",
+          "venue": "Four Points by Sheraton Peoria",
+          "attendance": "525+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($195\u2013$285/nt)"
+        },
+        {
+          "name": "Illinois Music Education Conference 2027 Manufacturing & Supply Chain \u2022 Musical Instruments & Educational Publ",
+          "dates": "Jan 27\u201330, 2027",
+          "venue": "Exposition Hall",
+          "attendance": "12,000+ B2B Attendees",
+          "hotelSurge": "1.8\u00d7 Campus Ring ($235\u2013$335/nt)"
+        },
+        {
+          "name": "IPLSA Annual Conference 2027 Construction & Trades \u2022 Land Surveying & Geomatics",
+          "dates": "Feb 10\u201312, 2027",
+          "venue": "Peoria Civic Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($180\u2013$270/nt)"
+        },
+        {
+          "name": "Illinois State Black Chamber of Commerce Annual Convention 2027 Finance, FinTech & Banking \u2022 Business Developm",
+          "dates": "Aug 11\u201313, 2027",
+          "venue": "Four Points by Sheraton Peoria",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($195\u2013$265/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Peoria, IL \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/marriott-dallas-hotel-and-conference-center.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Peoria, IL Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Embassy Suites by Hilton East Peoria Riverfront Hotel & Conference Center",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/westgate.webp",
+          "corridorSpec": "Features 50,000 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$267/nt",
+          "summary": "Flagship convention headquarters hotel serving Peoria.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -6289,6 +6774,123 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/tempe",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "4+ Major Convention & Resort Campuses in Tempe",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Tempe + $30/nt Master Block Rebate. Standard municipal hall license rates in Tempe averag",
+        "hotelInventorySummary": "1,256+ Verified Convention Hotel Keys across 4 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Tempe Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "ASCPA Annual Tax Conference 2026 Finance, FinTech & Banking \u2022 Accounting & Taxation",
+          "dates": "Nov 12\u201313, 2026",
+          "venue": "DoubleTree by Hilton Hotel Phoenix - Tempe",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($270\u2013$320/nt)"
+        },
+        {
+          "name": "Arizona Water Association Symposium 2027 Construction & Trades \u2022 Water & Wastewater Management",
+          "dates": "Jan 20\u201321, 2027",
+          "venue": "DoubleTree by Hilton Hotel Phoenix - Tempe",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($300\u2013$370/nt)"
+        },
+        {
+          "name": "AzTA/ADOT Statewide Transit Conference 2027 Automotive & Mobility \u2022 Public Transportation & Infrastructure",
+          "dates": "Apr 12\u201314, 2027",
+          "venue": "Tempe Mission Palms Hotel",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($280\u2013$370/nt)"
+        },
+        {
+          "name": "ASCPA Annual Convention 2027 Finance, FinTech & Banking \u2022 Accounting & Audit",
+          "dates": "May 17\u201318, 2027",
+          "venue": "Marriott Phoenix Resort Tempe at The Buttes",
+          "attendance": "525+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($260\u2013$340/nt)"
+        },
+        {
+          "name": "AAPPD Annual Conference 2027 Healthcare & Medical \u2022 Disability Services & Managed Care",
+          "dates": "May 20\u201321, 2027",
+          "venue": "Tempe Mission Palms Hotel",
+          "attendance": "500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($315\u2013$385/nt)"
+        },
+        {
+          "name": "Arizona Technology Council Cybersecurity Summit 2027 Software, Cloud & AI \u2022 Cybersecurity and Network Defense",
+          "dates": "Oct 20\u201320, 2027",
+          "venue": "Omni Tempe Hotel at ASU",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($265\u2013$345/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Tempe, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-phoenix-downtown.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Tempe, AZ Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Sheraton Phoenix Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-phoenix.webp",
+          "corridorSpec": "Arizona's largest hotel (1,003 rooms) 120 yards from PCC North registration.",
+          "typicalRate": "$339/nt",
+          "summary": "Flagship convention headquarters hotel serving Tempe.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency Phoenix",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/renaissance-phoenix-downtown.webp",
+          "corridorSpec": "60-second walk across 2nd St to PCC West & Symphony Hall.",
+          "typicalRate": "$325/nt",
+          "summary": "Flagship convention headquarters hotel serving Tempe.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Renaissance Phoenix Downtown Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kimpton-hotel-palomar-phoenix.webp",
+          "corridorSpec": "Stylish urban convention hotel with rooftop pool & Dust Cutter saloon buyouts.",
+          "typicalRate": "$335/nt",
+          "summary": "Flagship convention headquarters hotel serving Tempe.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Tempe, AZ \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/wren-and-wolf-phoenix.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Tempe, AZ Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Wren & Wolf",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/mancusos-restaurant-phoenix.webp",
+          "cuisineAndProximity": "Best For: 16\u2013160 Guests (Trophy Room & Buyout) ($5,000 \u2013 $30,000+) \u2014 Downtown Phoenix's hottest executive steakhouse & c",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Mancuso's Restaurant (Collier Center)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/arrosta-and-arrogant-butcher-phoenix.webp",
+          "cuisineAndProximity": "Best For: 18\u2013140 Guests ($3,800 \u2013 $20,000+) \u2014 Castle-inspired fine dining steps from PCC South & West lobbies.",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {

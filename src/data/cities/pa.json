@@ -674,7 +674,7 @@
           "fullName": "Edgar Allan Poe National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 3.4,
-          "description": "Described as horrifying, mystifying, and brilliant, Poe’s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
+          "description": "Described as horrifying, mystifying, and brilliant, Poe\u2019s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
           "url": "https://www.nps.gov/edal/index.htm",
           "lat": 39.961955,
           "lng": -75.150006
@@ -714,7 +714,7 @@
           "fullName": "Washington-Rochambeau Revolutionary Route National Historic Trail",
           "designation": "National Historic Trail",
           "distanceMiles": 15.8,
-          "description": "This 680-mile-long trail follows the paths taken by George Washington's Continental Army and Jean-Baptiste de Rochambeau's Expédition Particulière during their 1781 march from Newport, Rhode Island, to Yorktown, Virginia. France's...",
+          "description": "This 680-mile-long trail follows the paths taken by George Washington's Continental Army and Jean-Baptiste de Rochambeau's Exp\u00e9dition Particuli\u00e8re during their 1781 march from Newport, Rhode Island, to Yorktown, Virginia. France's...",
           "url": "https://www.nps.gov/waro/index.htm",
           "lat": 40.09582,
           "lng": -74.856352
@@ -723,6 +723,122 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/philadelphia",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "4+ Major Convention & Resort Campuses in Philadelphia",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Philadelphia + $30/nt Master Block Rebate. Standard municipal hall license rates in Phila",
+        "hotelInventorySummary": "2,748+ Verified Convention Hotel Keys across 3 HQ Properties",
+        "hotelTaxSummary": "16.25% Combined Philadelphia Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Strict Union Jurisdiction (Stagehands IATSE 8 / Carpenters))\"],\"hqAnc"
+      },
+      "shows": [
+        {
+          "name": "NASPA Strategies Conferences 2027 Healthcare & Medical \u2022 Student Wellness and Mental Health",
+          "dates": "Jan 14\u201316, 2027",
+          "venue": "Philadelphia Marriott Downtown",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($290\u2013$380/nt)"
+        },
+        {
+          "name": "Biophysical Society 71st Annual Meeting 2027 Healthcare & Medical \u2022 Biophysics & Life Sciences",
+          "dates": "Feb 20\u201324, 2027",
+          "venue": "Pennsylvania Convention Center",
+          "attendance": "5,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($265\u2013$345/nt)"
+        },
+        {
+          "name": "Eastern Psychological Association Annual Meeting 2027 Healthcare & Medical \u2022 Psychology & Behavioral Health",
+          "dates": "Mar 4\u20136, 2027",
+          "venue": "Sheraton Philadelphia Downtown",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($280\u2013$360/nt)"
+        },
+        {
+          "name": "Northeast Modern Language Association Annual Convention 2027 Software, Cloud & AI \u2022 Academic Publishing & Huma",
+          "dates": "Mar 11\u201314, 2027",
+          "venue": "Sheraton Philadelphia Downtown",
+          "attendance": "1,800+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($295\u2013$385/nt)"
+        },
+        {
+          "name": "Pennsylvania Academy of Family Physicians Annual CME Conference 2027 Healthcare & Medical \u2022 Primary Care & Fam",
+          "dates": "Mar 12\u201314, 2027",
+          "venue": "Loews Philadelphia Hotel",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($300\u2013$360/nt)"
+        },
+        {
+          "name": "SIAM Annual Meeting 2027 Software, Cloud & AI \u2022 Computational Science and Applied Mathematics",
+          "dates": "Jul 12\u201316, 2027",
+          "venue": "Philadelphia Marriott Downtown",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($280\u2013$340/nt)"
+        },
+        {
+          "name": "Philadelphia Bar Association Bench-Bar & Annual Conference 2027 Finance, FinTech & Banking \u2022 Legal & Professio",
+          "dates": "Sep 16\u201317, 2027",
+          "venue": "Loews Philadelphia Hotel",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($305\u2013$375/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Philadelphia, PA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/philadelphia-marriott-downtown.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$240/nt",
+          "summary": "Philadelphia, PA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Philadelphia Marriott Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/jw-marriott-indianapolis.webp",
+          "corridorSpec": "Features 92,223 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$362/nt",
+          "summary": "Flagship convention headquarters hotel serving Philadelphia.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Sheraton Philadelphia Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/renaissance-montgomery-hotel-and-spa.webp",
+          "corridorSpec": "Features 50,608 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$326/nt",
+          "summary": "Flagship convention headquarters hotel serving Philadelphia.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Philadelphia, PA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/philadelphia-barclay-prime.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Philadelphia, PA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Barclay Prime",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/philadelphia-butcher-and-singer.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Philadelphia executive ",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Butcher and Singer",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/philadelphia-steak-48.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Philadelphia executive di",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1407,6 +1523,100 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/pittsburgh",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "3+ Major Convention & Resort Campuses in Pittsburgh",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Pittsburgh + $30/nt Master Block Rebate. Standard municipal hall license rates in Pittsbu",
+        "hotelInventorySummary": "1,314+ Verified Convention Hotel Keys across 2 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Pittsburgh Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "AVS 72nd International Symposium & Exhibition 2026 Manufacturing & Supply Chain \u2022 Vacuum Science and Nanotechn",
+          "dates": "Nov 7\u201313, 2026",
+          "venue": "David L. Lawrence Convention Center",
+          "attendance": "2,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($215\u2013$295/nt)"
+        },
+        {
+          "name": "National Society of Black Engineers - 2026 Fall Regional II Conference 2026 Software, Cloud & AI \u2022 Engineering",
+          "dates": "Nov 7\u20138, 2026",
+          "venue": "David L. Lawrence Convention Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($200\u2013$250/nt)"
+        },
+        {
+          "name": "Pennsylvania Bar Association Annual Meeting 2027 Finance, FinTech & Banking \u2022 Legal & Professional Services",
+          "dates": "May 12\u201314, 2027",
+          "venue": "Omni William Penn Hotel",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($255\u2013$355/nt)"
+        },
+        {
+          "name": "Pennsylvania Library Association Annual Conference 2027 Software, Cloud & AI \u2022 Information Management & Digita",
+          "dates": "Oct 17\u201320, 2027",
+          "venue": "Omni William Penn Hotel",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($245\u2013$345/nt)"
+        },
+        {
+          "name": "University of Pittsburgh Biomedical Research & Industry Showcase 2027 Healthcare & Medical \u2022 Biotechnology & L",
+          "dates": "Oct 20\u201321, 2027",
+          "venue": "Gardner Steel Conference Center",
+          "attendance": "500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($220\u2013$310/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Pittsburgh, PA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/seaport-hotel-boston.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Pittsburgh, PA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Omni William Penn Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/marriott-marquis-washington-dc.webp",
+          "corridorSpec": "Features 52,000 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$301/nt",
+          "summary": "Flagship convention headquarters hotel serving Pittsburgh.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Pittsburgh, PA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/pittsburgh-hyde-park-prime-steakhouse.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Pittsburgh, PA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Hyde Park Prime Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/pittsburgh-eddie-merlot-s.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Pittsburgh executive di",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Eddie Merlot's",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/pittsburgh-ritual-house.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Pittsburgh executive dini",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -2052,7 +2262,7 @@
           "fullName": "Edgar Allan Poe National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 47.0,
-          "description": "Described as horrifying, mystifying, and brilliant, Poe’s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
+          "description": "Described as horrifying, mystifying, and brilliant, Poe\u2019s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
           "url": "https://www.nps.gov/edal/index.htm",
           "lat": 39.961955,
           "lng": -75.150006
@@ -2061,6 +2271,53 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/allentown",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Allentown",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Allentown + $30/nt Master Block Rebate. Standard municipal hall license rates in Allentow",
+        "hotelTaxSummary": "14.2% Combined Allentown Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Lehigh Valley Business-to-Business Expo 2027 Finance, FinTech & Banking \u2022 Professional Services & Corporate So",
+          "dates": "Jun 8\u20138, 2027",
+          "venue": "Ed Charles Exhibition Hall",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($285\u2013$375/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Allentown, PA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/embassy-suites-houston-downtown.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Allentown, PA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Allentown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-denver-downtown.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Allentown.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Allentown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-austin-downtown.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Allentown.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -2710,7 +2967,7 @@
           "fullName": "Edgar Allan Poe National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 48.6,
-          "description": "Described as horrifying, mystifying, and brilliant, Poe’s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
+          "description": "Described as horrifying, mystifying, and brilliant, Poe\u2019s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
           "url": "https://www.nps.gov/edal/index.htm",
           "lat": 39.961955,
           "lng": -75.150006
@@ -3977,7 +4234,7 @@
           "fullName": "Morristown National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 44.7,
-          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army’s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
+          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army\u2019s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
           "url": "https://www.nps.gov/morr/index.htm",
           "lat": 40.765076,
           "lng": -74.534551
@@ -8971,7 +9228,7 @@
           "fullName": "Edgar Allan Poe National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 14.9,
-          "description": "Described as horrifying, mystifying, and brilliant, Poe’s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
+          "description": "Described as horrifying, mystifying, and brilliant, Poe\u2019s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
           "url": "https://www.nps.gov/edal/index.htm",
           "lat": 39.961955,
           "lng": -75.150006
@@ -9544,7 +9801,7 @@
           "fullName": "Edgar Allan Poe National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 14.2,
-          "description": "Described as horrifying, mystifying, and brilliant, Poe’s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
+          "description": "Described as horrifying, mystifying, and brilliant, Poe\u2019s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
           "url": "https://www.nps.gov/edal/index.htm",
           "lat": 39.961955,
           "lng": -75.150006
@@ -11263,7 +11520,7 @@
           "fullName": "Morristown National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 36.2,
-          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army’s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
+          "description": "Morristown National Historical Park commemorates the sites of General Washington and the Continental Army\u2019s winter encampment from December 1779 to June 1780, where soldiers survived the coldest winter on record. The park also maintains...",
           "url": "https://www.nps.gov/morr/index.htm",
           "lat": 40.765076,
           "lng": -74.534551

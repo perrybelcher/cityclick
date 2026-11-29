@@ -1,12 +1,13 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import manifest from '../../data/index-manifest.json';
+import { ALL_CITIES } from '../../data/catalog';
 import { CERTIFIED_FLAGSHIP_SET } from '../../config/flagships';
+import { computeCityIndex } from '../../lib/city-index';
 
 export async function getStaticPaths() {
-  const statesMap: Record<string, { stateCode: string; stateName: string; cities: any[] }> = {};
+  const statesMap: Record<string, { stateCode: string; stateName: string; cities: typeof ALL_CITIES }> = {};
 
-  manifest.forEach((city) => {
+  ALL_CITIES.forEach((city) => {
     const code = city.stateCode.toLowerCase();
     if (!statesMap[code]) {
       statesMap[code] = {
@@ -27,21 +28,40 @@ export async function getStaticPaths() {
         const aCert = CERTIFIED_FLAGSHIP_SET.has(a.slug) ? 1 : 0;
         const bCert = CERTIFIED_FLAGSHIP_SET.has(b.slug) ? 1 : 0;
         if (aCert !== bCert) return bCert - aCert;
-        return (b.population || 0) - (a.population || 0);
+        return (b.demographics.population || 0) - (a.demographics.population || 0);
       }),
     },
   }));
 }
 
 const { stateCode, stateName, cities } = Astro.props;
-const flagshipCount = cities.filter((c: any) => CERTIFIED_FLAGSHIP_SET.has(c.slug)).length;
+const flagshipCount = cities.filter((c) => CERTIFIED_FLAGSHIP_SET.has(c.slug)).length;
+const scoredCities = cities.map((c) => ({ city: c, scores: computeCityIndex(c) }));
+const topByScore = [...scoredCities].sort((a, b) => b.scores.composite - a.scores.composite).slice(0, 10);
+const lowestTax = [...scoredCities]
+  .filter((x) => x.city.housingAndTaxes?.effectivePropertyTaxRatePct != null)
+  .sort((a, b) => (a.city.housingAndTaxes!.effectivePropertyTaxRatePct! - b.city.housingAndTaxes!.effectivePropertyTaxRatePct!))[0];
+const stateJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: `${stateName} Municipal City Guides (2027 Verified Data)`,
+  url: `https://cityclick.com/${stateCode}/`,
+  numberOfItems: cities.length,
+  itemListElement: cities.slice(0, 20).map((c, idx) => ({
+    '@type': 'ListItem',
+    position: idx + 1,
+    name: `${c.name}, ${stateCode.toUpperCase()}`,
+    url: `https://cityclick.com/${c.slug}/`,
+  })),
+};
 ---
 
 <Layout
-  title={`${stateName} City Directory — CityClick`}
-  description={`Browse ${cities.length} primary-sourced municipal guides in ${stateName} covering Census demographics, housing and property tax rates, climate, hospitals, and small-business trade density.`}
+  title={`${stateName} City Guides: ${cities.length} Cities [2027 Data]`.slice(0, 58)}
+  description={`Compare ${cities.length} primary-sourced cities in ${stateName} across Census housing, property tax rates, climate, hospitals, and CityClick Composite Scores.`}
   robots="index, follow"
 >
+  <script type="application/ld+json" set:html={JSON.stringify(stateJsonLd)} />
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
     <!-- Breadcrumbs -->
     <nav class="flex items-center gap-2 text-xs font-semibold text-slate-400 mb-6 tracking-wide uppercase">
@@ -84,6 +104,65 @@ const flagshipCount = cities.filter((c: any) => CERTIFIED_FLAGSHIP_SET.has(c.slu
       </div>
     </div>
 
+    <!-- State Top-10 Verified Leaderboard -->
+    <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden mb-10">
+      <div class="p-6 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-black text-[#152438]">Top {Math.min(10, topByScore.length)} {stateName} Cities by CityClick Composite Index</h2>
+          <p class="text-xs text-slate-500 mt-1">
+            {lowestTax
+              ? `Lowest verified effective property tax in ${stateName}: ${lowestTax.city.name} (${lowestTax.city.housingAndTaxes?.effectivePropertyTaxRatePct}%).`
+              : `Ranked deterministically from U.S. Census ACS, ZBP, OurAirports, CMS, and NREL data.`}
+          </p>
+        </div>
+        <a href="/rankings/" class="inline-flex items-center px-4 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-xs font-bold text-[#0066FF] transition shrink-0">
+          Explore National Rankings →
+        </a>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-[#F5F5F7] text-[11px] font-extrabold uppercase tracking-wider text-slate-500 border-b border-slate-200">
+              <th class="py-3 px-4">Rank</th>
+              <th class="py-3 px-4">City</th>
+              <th class="py-3 px-4">CityClick Score</th>
+              <th class="py-3 px-4">Median Home</th>
+              <th class="py-3 px-4">Median Rent</th>
+              <th class="py-3 px-4">Eff. Prop. Tax</th>
+              <th class="py-3 px-4">Median Income</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100 text-sm">
+            {topByScore.map((item, idx) => (
+              <tr class="hover:bg-blue-50/40 transition">
+                <td class="py-3 px-4 font-black text-slate-400 tabular-nums">#{idx + 1}</td>
+                <td class="py-3 px-4 font-extrabold text-[#152438]">
+                  <a href={`/${item.city.slug}/`} class="hover:text-[#0066FF] transition">{item.city.name}</a>
+                </td>
+                <td class="py-3 px-4">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-emerald-50 text-emerald-700 border border-emerald-200 tabular-nums">
+                    {item.scores.composite}/100 ({item.scores.grade})
+                  </span>
+                </td>
+                <td class="py-3 px-4 text-slate-700 font-semibold tabular-nums">
+                  {item.city.housingAndTaxes?.medianHomeValue ? `$${item.city.housingAndTaxes.medianHomeValue.toLocaleString('en-US')}` : '—'}
+                </td>
+                <td class="py-3 px-4 text-slate-700 tabular-nums">
+                  {item.city.housingAndTaxes?.medianGrossRent ? `$${item.city.housingAndTaxes.medianGrossRent.toLocaleString('en-US')}/mo` : '—'}
+                </td>
+                <td class="py-3 px-4 text-slate-700 tabular-nums">
+                  {item.city.housingAndTaxes?.effectivePropertyTaxRatePct != null ? `${item.city.housingAndTaxes.effectivePropertyTaxRatePct}%` : '—'}
+                </td>
+                <td class="py-3 px-4 text-slate-700 tabular-nums">
+                  ${item.city.demographics.medianHouseholdIncome.toLocaleString('en-US')}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
     <!-- Filter input -->
     <div class="mb-8">
       <div class="relative max-w-md">
@@ -101,7 +180,7 @@ const flagshipCount = cities.filter((c: any) => CERTIFIED_FLAGSHIP_SET.has(c.slu
 
     <!-- Cities Grid -->
     <div id="state-cities-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-      {cities.map((city) => {
+      {scoredCities.map(({ city, scores }) => {
         const isFlagship = CERTIFIED_FLAGSHIP_SET.has(city.slug);
         return (
           <a
@@ -116,38 +195,34 @@ const flagshipCount = cities.filter((c: any) => CERTIFIED_FLAGSHIP_SET.has(c.slu
           >
             <div>
               <div class="flex items-start justify-between gap-2">
-                <h2 class="text-base font-black text-[#152438] group-hover:text-[#1D68F2] transition">
+                <h2 class="text-base font-black text-[#152438] group-hover:text-[#0066FF] transition">
                   {city.name}
                 </h2>
-                {isFlagship ? (
-                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 shrink-0">
-                    Featured
-                  </span>
-                ) : (
-                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-[#1D68F2] border border-blue-200/80 shrink-0">
-                    Sourced
-                  </span>
-                )}
+                <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 shrink-0 tabular-nums">
+                  {scores.composite} · {scores.grade}
+                </span>
               </div>
 
               <div class="mt-3 space-y-1 text-xs text-slate-500">
-                {city.population ? (
+                <div class="flex justify-between">
+                  <span>Population:</span>
+                  <span class="font-bold text-slate-700 tabular-nums">{city.demographics.population.toLocaleString('en-US')}</span>
+                </div>
+                <div class="flex justify-between">
+                  <span>Median Income:</span>
+                  <span class="font-bold text-slate-700 tabular-nums">${city.demographics.medianHouseholdIncome.toLocaleString('en-US')}</span>
+                </div>
+                {city.housingAndTaxes?.medianHomeValue ? (
                   <div class="flex justify-between">
-                    <span>Population:</span>
-                    <span class="font-bold text-slate-700">{city.population.toLocaleString()}</span>
-                  </div>
-                ) : null}
-                {city.medianHouseholdIncome ? (
-                  <div class="flex justify-between">
-                    <span>Median Income:</span>
-                    <span class="font-bold text-slate-700">${city.medianHouseholdIncome.toLocaleString()}</span>
+                    <span>Median Home:</span>
+                    <span class="font-bold text-slate-700 tabular-nums">${city.housingAndTaxes.medianHomeValue.toLocaleString('en-US')}</span>
                   </div>
                 ) : null}
               </div>
             </div>
 
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-[#1D68F2]">
-              <span>{isFlagship ? 'Open Featured Guide' : 'Open City Guide'}</span>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-bold text-[#0066FF]">
+              <span>{isFlagship ? 'Open Flagship Guide' : 'Open City Guide'}</span>
               <span class="group-hover:translate-x-1 transition">→</span>
             </div>
           </a>

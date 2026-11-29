@@ -636,6 +636,114 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/milwaukee",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "4+ Major Convention & Resort Campuses in Milwaukee",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Milwaukee + $30/nt Master Block Rebate. Standard municipal hall license rates in Milwauke",
+        "hotelInventorySummary": "981+ Verified Convention Hotel Keys across 2 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Milwaukee Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Wisconsin Society of Association Executives Innovation Summit 2026 Software, Cloud & AI \u2022 Association Manageme",
+          "dates": "Nov 4\u20135, 2026",
+          "venue": "Zoofari Conference Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($220\u2013$270/nt)"
+        },
+        {
+          "name": "Wisconsin Dental Association Annual Session 2026 Dental & Orthodontics \u2022 Clinical Dentistry & Practice Managem",
+          "dates": "Nov 5\u20137, 2026",
+          "venue": "Hyatt Regency Milwaukee",
+          "attendance": "2,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($205\u2013$255/nt)"
+        },
+        {
+          "name": "Midwest Food Processors Association Annual Convention 2026 Manufacturing & Supply Chain \u2022 Food Processing & In",
+          "dates": "Dec 1\u20133, 2026",
+          "venue": "Hyatt Regency Milwaukee",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($245\u2013$315/nt)"
+        },
+        {
+          "name": "Wisconsin Indian Gaming Association Conference & Expo 2027 Food, Beverage & Hospitality \u2022 Gaming & Casino Oper",
+          "dates": "Feb 8\u201311, 2027",
+          "venue": "Potawatomi Hotel & Casino",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($250\u2013$350/nt)"
+        },
+        {
+          "name": "WHCA/WiCAL Spring Conference 2027 Healthcare & Medical \u2022 Long-Term Care & Assisted Living",
+          "dates": "Apr 13\u201315, 2027",
+          "venue": "Potawatomi Hotel & Casino",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($215\u2013$275/nt)"
+        },
+        {
+          "name": "Milwaukee Business Journal Small Business Expo 2027 Finance, FinTech & Banking \u2022 Small Business Services & Ent",
+          "dates": "May 12\u201312, 2027",
+          "venue": "Zoofari Conference Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($235\u2013$295/nt)"
+        },
+        {
+          "name": "National Association for Gifted Children Annual Convention Software, Cloud & AI",
+          "dates": "2026-11-05 \u2013 2026-11-08",
+          "venue": "Wisconsin Center",
+          "attendance": "2,500+ Trade Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Surge ($215\u2013$260/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Milwaukee, WI \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-birmingham-hotel.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Milwaukee, WI Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency Milwaukee",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-lost-pines-resort-and-spa.webp",
+          "corridorSpec": "Features 30,306 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$300/nt",
+          "summary": "Flagship convention headquarters hotel serving Milwaukee.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Milwaukee, WI \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/milwaukee-carnevor-milwaukee-s-premier.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Milwaukee, WI Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Carnevor | Milwaukee\u2019s Premier Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/milwaukee-mo-s-a-place-for-steaks.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Milwaukee executive din",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Mo\u2019s...A Place for Steaks",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/milwaukee-the-conroy-modern-supper-clu.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Milwaukee executive dinin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1257,6 +1365,107 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/madison",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "3+ Major Convention & Resort Campuses in Madison",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Madison + $30/nt Master Block Rebate. Standard municipal hall license rates in Madison av",
+        "hotelTaxSummary": "13.5% Combined Madison Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Midwest SAS Users Group Conference 2026 Software, Cloud & AI \u2022 Data Analytics & Statistics",
+          "dates": "Nov 15\u201317, 2026",
+          "venue": "Monona Terrace",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($180\u2013$230/nt)"
+        },
+        {
+          "name": "Wisconsin Governor's Conference on Tourism 2027 Food, Beverage & Hospitality \u2022 Tourism & Destination Marketing",
+          "dates": "Mar 7\u20139, 2027",
+          "venue": "Exhibition Hall",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($165\u2013$215/nt)"
+        },
+        {
+          "name": "Canoecopia 2027 Manufacturing & Supply Chain \u2022 Paddlesports & Outdoor Recreation",
+          "dates": "Mar 12\u201314, 2027",
+          "venue": "Alliant Energy Center",
+          "attendance": "20,000+ B2B Attendees",
+          "hotelSurge": "2.0\u00d7 Citywide Peak ($270\u2013$350/nt)"
+        },
+        {
+          "name": "Wisconsin State Bar Annual Meeting & Conference 2027 Finance, FinTech & Banking \u2022 Legal Services & Jurispruden",
+          "dates": "Jun 16\u201318, 2027",
+          "venue": "Exhibition Hall",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($195\u2013$295/nt)"
+        },
+        {
+          "name": "World Dairy Expo 2027 Food, Beverage & Hospitality \u2022 Dairy Farming & Technology",
+          "dates": "Oct 3\u20138, 2027",
+          "venue": "Alliant Energy Center",
+          "attendance": "60,000+ B2B Attendees",
+          "hotelSurge": "2.2\u00d7 Citywide Peak ($275\u2013$325/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Madison, WI \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-palazzo.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Madison, WI Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Madison",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-broadmoor.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Madison.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Madison",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-birmingham-hotel.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Madison.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Madison, WI \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/madison-the-harvey-house.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Madison, WI Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "The Harvey House",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/madison-one-prime-steakhouse.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Madison executive dinin",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "One Prime Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/madison-johnny-delmonico-s-steakhouse.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Madison executive dining ",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {

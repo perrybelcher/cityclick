@@ -607,7 +607,7 @@
           "fullName": "Alaska Public Lands",
           "designation": "National Park System Unit",
           "distanceMiles": 20.5,
-          "description": "Alaska’s parks, forests, and refuges are rich and varied. The Alaska Public Lands Information Centers help visitors and residents to have meaningful, safe, enjoyable experiences on public lands, and encourages them to sustain the...",
+          "description": "Alaska\u2019s parks, forests, and refuges are rich and varied. The Alaska Public Lands Information Centers help visitors and residents to have meaningful, safe, enjoyable experiences on public lands, and encourages them to sustain the...",
           "url": "https://www.nps.gov/anch/index.htm",
           "lat": 61.2188,
           "lng": -149.894536
@@ -616,6 +616,93 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/anchorage",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Anchorage",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Anchorage + $30/nt Master Block Rebate. Standard municipal hall license rates in Anchorag",
+        "hotelTaxSummary": "14.2% Combined Anchorage Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Alaska Miners Association Annual Convention 2026 Manufacturing & Supply Chain \u2022 Mining & Natural Resources",
+          "dates": "Nov 2\u20136, 2026",
+          "venue": "Dena'ina Civic and Convention Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($210\u2013$310/nt)"
+        },
+        {
+          "name": "Alaska Municipal League Annual Local Government Conference 2026 Finance, FinTech & Banking \u2022 Public Sector Fin",
+          "dates": "Nov 16\u201320, 2026",
+          "venue": "William A. Egan Civic & Convention Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($180\u2013$270/nt)"
+        },
+        {
+          "name": "Alaska Federation of Natives Annual Convention 2027 Manufacturing & Supply Chain \u2022 Native Corporations & Gover",
+          "dates": "Oct 14\u201316, 2027",
+          "venue": "Dena'ina Civic and Convention Center",
+          "attendance": "5,000+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($195\u2013$295/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Anchorage, AK \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-summit-at-grand-sierra.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Anchorage, AK Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Anchorage",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/grand-sierra-resort-and-casino.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Anchorage.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Anchorage",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-cosmopolitan-of-las-vegas.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Anchorage.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Anchorage, AK \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/anchorage-crow-s-nest.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Anchorage, AK Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Crow's Nest",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/anchorage-orso.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Anchorage executive din",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Orso",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/anchorage-sullivan-s-steakhouse.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Anchorage executive dinin",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {

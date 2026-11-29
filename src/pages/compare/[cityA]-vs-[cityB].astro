@@ -4,6 +4,9 @@ export const prerender = false;
 import Layout from '../../layouts/Layout.astro';
 import manifest from '../../data/index-manifest.json';
 import { CERTIFIED_FLAGSHIP_SET, CERTIFIED_FLAGSHIP_SLUGS } from '../../config/flagships';
+import { TOP_COMPARE_PAIR_SET } from '../../config/compare-pairs';
+import { getCityBySlug } from '../../data/catalog';
+import { computeCityIndex } from '../../lib/city-index';
 
 Astro.response.headers.set('Cache-Control', 'public, s-maxage=86400, stale-while-revalidate=604800');
 
@@ -140,27 +143,85 @@ if (recordA.timeZone && recordB.timeZone) {
   });
 }
 
+const fullA = getCityBySlug(recordA.slug);
+const fullB = getCityBySlug(recordB.slug);
+const scoreA = fullA ? computeCityIndex(fullA) : null;
+const scoreB = fullB ? computeCityIndex(fullB) : null;
+
+if (scoreA && scoreB) {
+  rows.unshift({
+    label: 'CityClick Composite Index (0–100)',
+    valA: `${scoreA.composite}/100 (${scoreA.grade})`,
+    valB: `${scoreB.composite}/100 (${scoreB.grade})`,
+  });
+  rows.push({
+    label: 'Affordability / Business / Infrastructure',
+    valA: `${scoreA.affordability} / ${scoreA.businessHeadroom} / ${scoreA.infrastructure}`,
+    valB: `${scoreB.affordability} / ${scoreB.businessHeadroom} / ${scoreB.infrastructure}`,
+  });
+}
+if (fullA?.climateNormals && fullB?.climateNormals) {
+  rows.push({
+    label: 'Avg July High / Jan Low',
+    valA: `${fullA.climateNormals.peakSummerHighF}°F / ${fullA.climateNormals.winterLowF}°F`,
+    valB: `${fullB.climateNormals.peakSummerHighF}°F / ${fullB.climateNormals.winterLowF}°F`,
+  });
+}
+const airA = fullA?.executiveTravel?.primaryAirport;
+const airB = fullB?.executiveTravel?.primaryAirport;
+if (airA && airB) {
+  rows.push({
+    label: 'Primary Commercial Airport',
+    valA: `${airA.iata || airA.name} (${airA.distanceMiles} mi)`,
+    valB: `${airB.iata || airB.name} (${airB.distanceMiles} mi)`,
+  });
+}
+
 const popChangeOmittedNote =
   recordA.popChange2020to2023Pct == null || recordB.popChange2020to2023Pct == null;
 
-const compareRobots =
-  INDEXABLE_SET.has(recordA.slug) && INDEXABLE_SET.has(recordB.slug) && recordA.slug !== recordB.slug
-    ? 'index, follow, max-image-preview:large'
-    : 'noindex, follow';
+const pairKey = `${recordA.slug.replace('/', '-')}-vs-${recordB.slug.replace('/', '-')}`;
+const isIndexablePair =
+  recordA.slug !== recordB.slug &&
+  (TOP_COMPARE_PAIR_SET.has(pairKey) || (INDEXABLE_SET.has(recordA.slug) && INDEXABLE_SET.has(recordB.slug)));
+
+const compareRobots = isIndexablePair ? 'index, follow, max-image-preview:large' : 'noindex, follow';
+const pageTitle = `${recordA.name}, ${recordA.stateCode.toUpperCase()} vs ${recordB.name}, ${recordB.stateCode.toUpperCase()} [2027 Data]`;
+const pageDesc = `Compare ${recordA.name} and ${recordB.name} side-by-side on CityClick Scores, Census housing costs, effective property tax, climate, and local sales tax.`;
+const canonicalUrl = `https://cityclick.com/compare/${pairKey}/`;
+const compareJsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      name: pageTitle,
+      url: canonicalUrl,
+      description: pageDesc,
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: `Is ${recordA.name} or ${recordB.name} more affordable to live in?`,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: verdictLines.slice(0, 3).join(' ') || pageDesc,
+          },
+        },
+      ],
+    },
+  ],
+};
 ---
 
 <Layout
-  title={`${recordA.name}, ${recordA.stateCode.toUpperCase()} vs ${recordB.name}, ${recordB.stateCode.toUpperCase()} Comparison — CityClick`}
-  description={`Compare ${recordA.name} and ${recordB.name} side-by-side on Census demographics, housing costs, effective property tax, and combined sales tax.`}
+  title={pageTitle}
+  description={pageDesc}
+  canonical={canonicalUrl}
   robots={compareRobots}
 >
-  <script type="application/ld+json" set:html={JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": pageTitle,
-    "url": canonicalUrl,
-    "description": pageDesc
-  })} />
+  <script type="application/ld+json" set:html={JSON.stringify(compareJsonLd)} />
   <section class="bg-gradient-to-b from-[#EDF4FC] to-white py-12 border-b border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
       <div>

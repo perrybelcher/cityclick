@@ -673,7 +673,7 @@
           "fullName": "Federal Hall National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 4.9,
-          "description": "Here at Federal Hall, George Washington took the oath of office as the first President of the United States, marking the beginning of the American constitutional republic. This historic site served as the nation’s first capitol, home to...",
+          "description": "Here at Federal Hall, George Washington took the oath of office as the first President of the United States, marking the beginning of the American constitutional republic. This historic site served as the nation\u2019s first capitol, home to...",
           "url": "https://www.nps.gov/feha/index.htm",
           "lat": 40.707312,
           "lng": -74.010256
@@ -702,6 +702,137 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/new-york",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "18+ Major Convention & Resort Campuses in New York",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in New York + $30/nt Master Block Rebate. Standard municipal hall license rates in New York",
+        "hotelInventorySummary": "7,781+ Verified Convention Hotel Keys across 7 HQ Properties",
+        "hotelTaxSummary": "14.75% Combined New York Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Strict Three-Union Jurisdiction (Javits Carpenters / Teamsters 807 / IBEW 3))&q"
+      },
+      "shows": [
+        {
+          "name": "The Deal Economy: Predictions & Perspectives 2026 Finance, FinTech & Banking \u2022 M&A and Private Equity",
+          "dates": "Nov 18\u201319, 2026",
+          "venue": "Lotte New York Palace",
+          "attendance": "500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($375\u2013$455/nt)"
+        },
+        {
+          "name": "Greater New York Dental Meeting - Specialty Seminars & International Program 2026 Dental & Orthodontics \u2022 Gene",
+          "dates": "Nov 27 \u2013 Dec 2, 2026",
+          "venue": "Sheraton New York Times Square Hotel",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($420\u2013$480/nt)"
+        },
+        {
+          "name": "Adweek NexTech 2026 Software, Cloud & AI \u2022 Marketing Technology & Enterprise AI",
+          "dates": "Dec 8\u20139, 2026",
+          "venue": "The Glasshouse",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($420\u2013$480/nt)"
+        },
+        {
+          "name": "The New York Produce Show: Global Trade Symposium 2026 Food, Beverage & Hospitality \u2022 Agriculture & Produce",
+          "dates": "Dec 8\u20138, 2026",
+          "venue": "Sheraton New York Times Square Hotel",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($435\u2013$535/nt)"
+        },
+        {
+          "name": "The New York Course: Annual GI Endoscopy and Liver Disease Update 2026 Healthcare & Medical \u2022 Gastroenterology",
+          "dates": "Dec 17\u201318, 2026",
+          "venue": "Sheraton New York Times Square Hotel",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($380\u2013$430/nt)"
+        },
+        {
+          "name": "NRF Retail's Big Show 2027 Apparel, Retail & Fashion",
+          "dates": "January 10\u201312, 2027",
+          "venue": "Jacob K. Javits Convention Center (Levels 1, 3 & North Expansion)",
+          "attendance": "40,000+ Attendees",
+          "hotelSurge": "2.2\u00d7 Citywide Peak ($630\u2013$680/nt)"
+        },
+        {
+          "name": "New York State Bar Association Annual Meeting 2027 Finance, FinTech & Banking \u2022 Legal & Corporate Compliance",
+          "dates": "Jan 18\u201322, 2027",
+          "venue": "Hyatt Grand Central New York",
+          "attendance": "5,000+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($450\u2013$520/nt)"
+        },
+        {
+          "name": "New York State Bar Association Annual Meeting - Section Summits 2027 Finance, FinTech & Banking \u2022 Legal Servic",
+          "dates": "Jan 18\u201322, 2027",
+          "venue": "Hyatt Regency Times Square",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($410\u2013$470/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "New York, NY \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/equinox-hotel-hudson-yards.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$334/nt",
+          "summary": "New York, NY Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Equinox Hotel New York (Hudson Yards)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/courtyard-manhattan-midtown-west.webp",
+          "corridorSpec": "Ultra-luxury Hudson Yards flagship steps from Javits\u2014prime C-suite base for NRF & Auto Show.",
+          "typicalRate": "$649/nt",
+          "summary": "Flagship convention headquarters hotel serving New York.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard New York Manhattan/Midtown West",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/new-york-marriott-marquis.webp",
+          "corridorSpec": "Newest Marriott select-service tower directly behind Hudson Yards, 2 blocks from Javits.",
+          "typicalRate": "$389/nt",
+          "summary": "Flagship convention headquarters hotel serving New York.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "New York Marriott Marquis",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/new-york-hilton-midtown.webp",
+          "corridorSpec": "Times Square convention mega-hotel with huge group blocks & 7-train express access.",
+          "typicalRate": "$429/nt",
+          "summary": "Flagship convention headquarters hotel serving New York.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "New York, NY \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/peak-with-priceless-nyc.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "New York, NY Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Peak NYC (101st Floor Hudson Yards)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/keens-steakhouse-nyc.webp",
+          "cuisineAndProximity": "Best For: 20\u2013300 Guests (101st-Floor Buyout) ($12,000 \u2013 $65,000+) \u2014 101 stories above Javits Center with 360-degree Manh",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Keens Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/zou-zou-manhattan-west.webp",
+          "cuisineAndProximity": "Best For: 14\u2013110 Guests (Upstairs Bull Moose Salons) ($5,500 \u2013 $28,000+) \u2014 Iconic clay-pipe ceiling Manhattan steakhouse",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1337,6 +1468,92 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/buffalo",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "3+ Major Convention & Resort Campuses in Buffalo",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Buffalo + $30/nt Master Block Rebate. Standard municipal hall license rates in Buffalo av",
+        "hotelInventorySummary": "486+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Buffalo Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "NYS Association of Towns Annual Training School 2027 Finance, FinTech & Banking \u2022 Municipal Governance & Finan",
+          "dates": "Feb 14\u201317, 2027",
+          "venue": "Buffalo Niagara Convention Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($205\u2013$285/nt)"
+        },
+        {
+          "name": "Texas Deer Association Regional Meeting & Expo 2027 Real Estate & PropTech \u2022 Land Management & Wildlife Breedi",
+          "dates": "Mar 12\u201313, 2027",
+          "venue": "Leon County Expo Center",
+          "attendance": "700+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($205\u2013$255/nt)"
+        },
+        {
+          "name": "NYS Association of Magistrates Court Clerks Annual Conference 2027 Construction & Trades \u2022 Municipal & Governm",
+          "dates": "Sep 26\u201329, 2027",
+          "venue": "Ramada by Wyndham Buffalo Downtown",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($200\u2013$250/nt)"
+        },
+        {
+          "name": "Leon County Beef Cattle Symposium 2027 Food, Beverage & Hospitality \u2022 Beef Production & Agriculture",
+          "dates": "Oct 7\u20137, 2027",
+          "venue": "Leon County Expo Center",
+          "attendance": "525+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($205\u2013$255/nt)"
+        },
+        {
+          "name": "New York State School Boards Association Convention 2027 Finance, FinTech & Banking \u2022 Education Administration",
+          "dates": "Oct 21\u201323, 2027",
+          "venue": "Buffalo Niagara Convention Center",
+          "attendance": "3,000+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($220\u2013$270/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Buffalo, NY \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-omni-grove-park-inn-and-spa.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Buffalo, NY Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Buffalo, NY \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/buffalo-buffalo-chophouse.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Buffalo, NY Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Buffalo Chophouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/buffalo-reserve-steakhouse-by-chef-darian.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Buffalo executive dinin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Reserve Steakhouse by Chef Darian",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/buffalo-oliver-s-restaurant.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Buffalo executive dining ",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1930,7 +2147,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 9.8,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -1940,7 +2157,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 10.4,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -2604,7 +2821,7 @@
           "fullName": "Women's Rights National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 44.3,
-          "description": "Women’s Rights National Historical Park tells the story of the first Women’s Rights Convention, held in Seneca Falls, New York on July 19-20, 1848. It is a story of struggles for civil rights, human rights, and equality, global...",
+          "description": "Women\u2019s Rights National Historical Park tells the story of the first Women\u2019s Rights Convention, held in Seneca Falls, New York on July 19-20, 1848. It is a story of struggles for civil rights, human rights, and equality, global...",
           "url": "https://www.nps.gov/wori/index.htm",
           "lat": 42.908171,
           "lng": -76.816556
@@ -2613,6 +2830,53 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/rochester",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Rochester",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Rochester + $30/nt Master Block Rebate. Standard municipal hall license rates in Rocheste",
+        "hotelTaxSummary": "14.2% Combined Rochester Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "FEAST! Local Foods Marketplace 2026 Food, Beverage & Hospitality \u2022 Local Agriculture & Specialty Foods",
+          "dates": "Nov 7\u20137, 2026",
+          "venue": "Mayo Civic Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($190\u2013$280/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Rochester, MN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/galt-house-hotel-a-trademark-coll-hotel.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Rochester, MN Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Rochester",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-greenbrier.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Rochester.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Rochester",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-westin-peachtree-plaza-atlanta.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Rochester.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -3249,7 +3513,7 @@
           "fullName": "Women's Rights National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 35.2,
-          "description": "Women’s Rights National Historical Park tells the story of the first Women’s Rights Convention, held in Seneca Falls, New York on July 19-20, 1848. It is a story of struggles for civil rights, human rights, and equality, global...",
+          "description": "Women\u2019s Rights National Historical Park tells the story of the first Women\u2019s Rights Convention, held in Seneca Falls, New York on July 19-20, 1848. It is a story of struggles for civil rights, human rights, and equality, global...",
           "url": "https://www.nps.gov/wori/index.htm",
           "lat": 42.908171,
           "lng": -76.816556
@@ -3268,6 +3532,99 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/syracuse",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "3+ Major Convention & Resort Campuses in Syracuse",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Syracuse + $30/nt Master Block Rebate. Standard municipal hall license rates in Syracuse",
+        "hotelInventorySummary": "315+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Syracuse Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "CNY Real Estate Conference 2026 Finance, FinTech & Banking \u2022 Real Estate & Brokerage",
+          "dates": "Nov 13\u201313, 2026",
+          "venue": "Oncenter",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($165\u2013$215/nt)"
+        },
+        {
+          "name": "Empire State Producers Expo 2027 Food, Beverage & Hospitality \u2022 Agriculture & Farming",
+          "dates": "Jan 19\u201321, 2027",
+          "venue": "Nicholas J. Pirro Convention Center",
+          "attendance": "900+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($175\u2013$225/nt)"
+        },
+        {
+          "name": "NOFA-NY Winter Conference 2027 Food, Beverage & Hospitality \u2022 Organic Agriculture & Sustainable Farming",
+          "dates": "Jan 22\u201324, 2027",
+          "venue": "Marriott Syracuse Downtown",
+          "attendance": "950+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($160\u2013$210/nt)"
+        },
+        {
+          "name": "Northeast Hardscape Expo 2027 Construction & Trades \u2022 Landscaping & Hardscaping",
+          "dates": "Mar 17\u201318, 2027",
+          "venue": "Nicholas J. Pirro Convention Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($195\u2013$285/nt)"
+        },
+        {
+          "name": "NYSCHP Annual Assembly 2027 Healthcare & Medical \u2022 Pharmacy & Pharmaceutical Sciences",
+          "dates": "Apr 15\u201318, 2027",
+          "venue": "Marriott Syracuse Downtown",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($175\u2013$255/nt)"
+        },
+        {
+          "name": "NYS Highway & Public Works Expo 2027 Construction & Trades \u2022 Public Works & Infrastructure",
+          "dates": "Oct 20\u201320, 2027",
+          "venue": "Oncenter",
+          "attendance": "2,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($170\u2013$250/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Syracuse, NY \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-kansas-city-at-crown-center.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Syracuse, NY Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Syracuse, NY \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/syracuse-daniella-s-steakhouse.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Syracuse, NY Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Daniella's Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/syracuse-noble-cellar.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Syracuse executive dini",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Noble Cellar",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/syracuse-eden.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Syracuse executive dining",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -4477,7 +4834,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 11.4,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -4487,7 +4844,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 12.3,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -5092,7 +5449,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 9.0,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -5102,7 +5459,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 9.8,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -6953,7 +7310,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 17.5,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -6963,7 +7320,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 18.3,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -6973,7 +7330,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 22.4,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -7644,7 +8001,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 19.0,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -11742,7 +12099,7 @@
           "fullName": "Federal Hall National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 19.9,
-          "description": "Here at Federal Hall, George Washington took the oath of office as the first President of the United States, marking the beginning of the American constitutional republic. This historic site served as the nation’s first capitol, home to...",
+          "description": "Here at Federal Hall, George Washington took the oath of office as the first President of the United States, marking the beginning of the American constitutional republic. This historic site served as the nation\u2019s first capitol, home to...",
           "url": "https://www.nps.gov/feha/index.htm",
           "lat": 40.707312,
           "lng": -74.010256
@@ -12336,7 +12693,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 21.1,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -12346,7 +12703,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 21.3,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -12356,7 +12713,7 @@
           "fullName": "Thomas Edison National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 24.8,
-          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison’s home and laboratory, when...",
+          "description": "Today, the brick buildings on Main Street in West Orange, NJ seem quiet, betraying little evidence of the research, development, and innovation of their heyday. Visitors can step back in time to Thomas Edison\u2019s home and laboratory, when...",
           "url": "https://www.nps.gov/edis/index.htm",
           "lat": 40.785499,
           "lng": -74.238211
@@ -12931,7 +13288,7 @@
           "fullName": "Women's Rights National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 35.8,
-          "description": "Women’s Rights National Historical Park tells the story of the first Women’s Rights Convention, held in Seneca Falls, New York on July 19-20, 1848. It is a story of struggles for civil rights, human rights, and equality, global...",
+          "description": "Women\u2019s Rights National Historical Park tells the story of the first Women\u2019s Rights Convention, held in Seneca Falls, New York on July 19-20, 1848. It is a story of struggles for civil rights, human rights, and equality, global...",
           "url": "https://www.nps.gov/wori/index.htm",
           "lat": 42.908171,
           "lng": -76.816556
@@ -13555,7 +13912,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 38.6,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -14461,7 +14818,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 18.5,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -14471,7 +14828,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 19.3,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -14481,7 +14838,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 21.3,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -15049,7 +15406,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 19.5,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -15059,7 +15416,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 20.3,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -15069,7 +15426,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 20.8,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -17292,7 +17649,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 33.8,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -18338,7 +18695,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 16.5,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -18348,7 +18705,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 17.4,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315
@@ -18962,7 +19319,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 31.6,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -19547,7 +19904,7 @@
           "fullName": "Weir Farm National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 22.8,
-          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you’ll soon see...",
+          "description": "Visit the home and studio of America's most beloved Impressionist, J. Alden Weir, and walk in the footsteps of generations of world-class artists. Set amidst more than 60 acres of painterly woods, fields, and waterways, you\u2019ll soon see...",
           "url": "https://www.nps.gov/wefa/index.htm",
           "lat": 41.258863,
           "lng": -73.454525
@@ -19567,7 +19924,7 @@
           "fullName": "Hamilton Grange National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 23.5,
-          "description": "Merchant’s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton’s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
+          "description": "Merchant\u2019s clerk, Revolutionary War soldier, first Secretary Treasury of the United States: Alexander Hamilton\u2019s life is memorialized at The Grange, the home he built on a country estate in uptown Manhattan. A faithful testament to...",
           "url": "https://www.nps.gov/hagr/index.htm",
           "lat": 40.818716,
           "lng": -73.948785
@@ -19577,7 +19934,7 @@
           "fullName": "General Grant National Memorial",
           "designation": "National Memorial",
           "distanceMiles": 24.0,
-          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people’s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
+          "description": "The final resting place of President Ulysses S. Grant and his wife, Julia, is the largest mausoleum in North America. It testifies to a people\u2019s gratitude for the man who ended the bloodiest conflict in American history as Commanding...",
           "url": "https://www.nps.gov/gegr/index.htm",
           "lat": 40.813328,
           "lng": -73.963315

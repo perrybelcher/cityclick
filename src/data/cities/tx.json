@@ -4635,6 +4635,123 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/fort-worth",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "4+ Major Convention & Resort Campuses in Fort Worth",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Fort Worth + $30/nt Master Block Rebate. Standard municipal hall license rates in Fort Wo",
+        "hotelInventorySummary": "1,122+ Verified Convention Hotel Keys across 2 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Fort Worth Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Texas Water Conference 2027 Construction & Trades \u2022 Water and Wastewater Management",
+          "dates": "Apr 13\u201316, 2027",
+          "venue": "Will Rogers Memorial Center",
+          "attendance": "5,000+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($305\u2013$375/nt)"
+        },
+        {
+          "name": "Texas Library Association Annual Conference 2027 Software, Cloud & AI \u2022 Library Management and Educational Tec",
+          "dates": "Apr 19\u201322, 2027",
+          "venue": "Fort Worth Convention Center",
+          "attendance": "5,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($295\u2013$355/nt)"
+        },
+        {
+          "name": "Southwest Fuel & Convenience Expo 2027 Food, Beverage & Hospitality \u2022 Convenience Retail and Fuel Distribution",
+          "dates": "Jun 14\u201316, 2027",
+          "venue": "Omni Fort Worth Hotel",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($280\u2013$370/nt)"
+        },
+        {
+          "name": "TLTA Annual Conference 2027 Finance, FinTech & Banking \u2022 Real Estate Title and Insurance",
+          "dates": "Jun 14\u201316, 2027",
+          "venue": "The Worthington Renaissance Fort Worth",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($315\u2013$415/nt)"
+        },
+        {
+          "name": "THSCA Coaching School and Convention 2027 Manufacturing & Supply Chain \u2022 Athletic Equipment and Sports Technol",
+          "dates": "Jul 18\u201320, 2027",
+          "venue": "Fort Worth Convention Center",
+          "attendance": "14,000+ B2B Attendees",
+          "hotelSurge": "1.8\u00d7 Campus Ring ($370\u2013$440/nt)"
+        },
+        {
+          "name": "Texas Society of Professional Surveyors Annual Convention & Tech Expo 2027 Construction & Trades \u2022 Land Survey",
+          "dates": "Oct 13\u201316, 2027",
+          "venue": "Omni Fort Worth Hotel",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($300\u2013$400/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Fort Worth, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-dallas-hotel.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Fort Worth, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Omni Dallas Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/aloft-dallas-downtown.webp",
+          "corridorSpec": "Connected directly to KBHCCD via enclosed skybridge with 9 on-site restaurants on Lamar St.",
+          "typicalRate": "$319/nt",
+          "summary": "Flagship convention headquarters hotel serving Fort Worth.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Aloft Dallas Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/adolphus-hotel-dallas.webp",
+          "corridorSpec": "Steps from KBHCCD C/D lobbies\u2014top GSA per-diem & exhibitor crew value in Downtown Dallas.",
+          "typicalRate": "$209/nt",
+          "summary": "Flagship convention headquarters hotel serving Fort Worth.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Adolphus, Autograph Collection",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-dallas-hotel.webp",
+          "corridorSpec": "Historic luxury boutique headquarters for executive deal suites and VIP dinners.",
+          "typicalRate": "$339/nt",
+          "summary": "Flagship convention headquarters hotel serving Fort Worth.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Fort Worth, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/bobs-steak-chop-omni-dallas.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Fort Worth, TX Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Bob's Steak & Chop House (Omni Dallas)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/town-hearth-dallas.webp",
+          "cuisineAndProximity": "Best For: 16\u2013130 Guests (Private Rooms) ($4,500 \u2013 $24,000+) \u2014 Flagship Texas prime beef right on the KBHCCD skybridge\u2014ze",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Town Hearth (Design District)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/nick-and-sams-dallas.webp",
+          "cuisineAndProximity": "Best For: 20\u2013250 Guests (Chandelier Dining Room) ($6,500 \u2013 $38,000+) \u2014 64 crystal chandeliers, vintage Ducati & submarin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -5307,6 +5424,99 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/el-paso",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "5+ Major Convention & Resort Campuses in El Paso",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in El Paso + $30/nt Master Block Rebate. Standard municipal hall license rates in El Paso av",
+        "hotelInventorySummary": "351+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined El Paso Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Borderland Manufacturing & Technology Expo 2027 Manufacturing & Supply Chain \u2022 Industrial Automation & Maquila",
+          "dates": "Mar 10\u201311, 2027",
+          "venue": "Judson F. Williams Convention Center",
+          "attendance": "1,400+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($170\u2013$250/nt)"
+        },
+        {
+          "name": "Border Security Expo 2027 Software, Cloud & AI \u2022 Public Safety & Surveillance Technology",
+          "dates": "May 11\u201313, 2027",
+          "venue": "Hotel Paso del Norte, Autograph Collecti",
+          "attendance": "1,800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($180\u2013$260/nt)"
+        },
+        {
+          "name": "El Paso Solar & Energy Expo 2027 Construction & Trades \u2022 Renewable Energy and Commercial Solar",
+          "dates": "May 12\u201313, 2027",
+          "venue": "El Paso Convention Center",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($180\u2013$270/nt)"
+        },
+        {
+          "name": "Southwest International Expo 2027 Manufacturing & Supply Chain \u2022 Logistics and International Trade",
+          "dates": "Sep 22\u201323, 2027",
+          "venue": "Williams Convention Center",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($180\u2013$240/nt)"
+        },
+        {
+          "name": "Texas Society of Professional Surveyors Convention 2027 Construction & Trades \u2022 Land Surveying and Geospatial ",
+          "dates": "Oct 6\u20139, 2027",
+          "venue": "El Paso Convention Center",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($195\u2013$285/nt)"
+        },
+        {
+          "name": "El Paso Industrial & Construction Expo 2027 Construction & Trades \u2022 Heavy Equipment & Infrastructure",
+          "dates": "Oct 13\u201314, 2027",
+          "venue": "El Paso County Coliseum",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($165\u2013$245/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "El Paso, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kalahari-resort-and-convention-center.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "El Paso, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "El Paso, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/el-paso-weso-steakhouse.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "El Paso, TX Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Weso Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/el-paso-1700-steakhouse.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified El Paso executive dinin",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "1700\u00b0 Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/el-paso-entrec-te-co.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified El Paso executive dining ",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -5928,6 +6138,137 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/arlington",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "8+ Major Convention & Resort Campuses in Arlington",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Arlington + $30/nt Master Block Rebate. Standard municipal hall license rates in Arlingto",
+        "hotelInventorySummary": "3,714+ Verified Convention Hotel Keys across 6 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Arlington Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "NCMA Government Contract Management Symposium 2026 Finance, FinTech & Banking \u2022 Government Procurement & Contr",
+          "dates": "Dec 7\u20139, 2026",
+          "venue": "Hilton Arlington National Landing",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($280\u2013$360/nt)"
+        },
+        {
+          "name": "Defense Geospatial Intelligence Conference 2027 Software, Cloud & AI \u2022 Defense & Geospatial Technology",
+          "dates": "Jan 18\u201320, 2027",
+          "venue": "DoubleTree by Hilton Hotel Washington DC - Crystal City",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($260\u2013$340/nt)"
+        },
+        {
+          "name": "ASNE Technology, Systems & Ships 2027 Manufacturing & Supply Chain \u2022 Naval Engineering & Shipbuilding",
+          "dates": "Jan 25\u201327, 2027",
+          "venue": "Crystal Gateway Marriott",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($315\u2013$385/nt)"
+        },
+        {
+          "name": "VHC Health Annual Cardiovascular Symposium 2027 Healthcare & Medical \u2022 Cardiology & Vascular Surgery",
+          "dates": "Feb 20\u201320, 2027",
+          "venue": "John T. Hazel, MD Conference Center",
+          "attendance": "500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($310\u2013$410/nt)"
+        },
+        {
+          "name": "NDIA Tactical Wheeled Vehicles Conference 2027 Automotive & Mobility \u2022 Defense & Military Vehicles",
+          "dates": "Feb 22\u201324, 2027",
+          "venue": "Crystal Gateway Marriott",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($310\u2013$410/nt)"
+        },
+        {
+          "name": "IAFF Legislative Conference 2027 Finance, FinTech & Banking \u2022 Government & Public Service",
+          "dates": "Mar 7\u201310, 2027",
+          "venue": "Hyatt Regency Crystal City at DCA Arpt",
+          "attendance": "950+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($295\u2013$385/nt)"
+        },
+        {
+          "name": "Southwest Fuel & Convenience Expo 2027 Food, Beverage & Hospitality \u2022 Retail & Convenience Stores",
+          "dates": "Jun 9\u201310, 2027",
+          "venue": "Arlington Convention Center/Live! by Loews",
+          "attendance": "1,800+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($305\u2013$375/nt)"
+        },
+        {
+          "name": "AUSA Institute of Land Warfare (ILW) Professional Development Forums 2027 Manufacturing & Supply Chain \u2022 Defen",
+          "dates": "Jun 14\u201315, 2027",
+          "venue": "Sheraton Pentagon City Hotel",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($295\u2013$355/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Arlington, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-dallas-hotel.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Arlington, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Omni Dallas Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/aloft-dallas-downtown.webp",
+          "corridorSpec": "Connected directly to KBHCCD via enclosed skybridge with 9 on-site restaurants on Lamar St.",
+          "typicalRate": "$319/nt",
+          "summary": "Flagship convention headquarters hotel serving Arlington.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Aloft Dallas Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/adolphus-hotel-dallas.webp",
+          "corridorSpec": "Steps from KBHCCD C/D lobbies\u2014top GSA per-diem & exhibitor crew value in Downtown Dallas.",
+          "typicalRate": "$209/nt",
+          "summary": "Flagship convention headquarters hotel serving Arlington.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Adolphus, Autograph Collection",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-dallas-hotel.webp",
+          "corridorSpec": "Historic luxury boutique headquarters for executive deal suites and VIP dinners.",
+          "typicalRate": "$339/nt",
+          "summary": "Flagship convention headquarters hotel serving Arlington.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Arlington, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/bobs-steak-chop-omni-dallas.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Arlington, TX Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Bob's Steak & Chop House (Omni Dallas)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/town-hearth-dallas.webp",
+          "cuisineAndProximity": "Best For: 16\u2013130 Guests (Private Rooms) ($4,500 \u2013 $24,000+) \u2014 Flagship Texas prime beef right on the KBHCCD skybridge\u2014ze",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Town Hearth (Design District)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/nick-and-sams-dallas.webp",
+          "cuisineAndProximity": "Best For: 20\u2013250 Guests (Chandelier Dining Room) ($6,500 \u2013 $38,000+) \u2014 64 crystal chandeliers, vintage Ducati & submarin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -6551,6 +6892,100 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/corpus-christi",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "3+ Major Convention & Resort Campuses in Corpus Christi",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Corpus Christi + $30/nt Master Block Rebate. Standard municipal hall license rates in Cor",
+        "hotelTaxSummary": "13.5% Combined Corpus Christi Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "State of the Port Corpus Christi 2026 Manufacturing & Supply Chain \u2022 Maritime, Logistics, and Energy Infrastru",
+          "dates": "Dec 3\u20133, 2026",
+          "venue": "Congressman Solomon P. Ortiz International Conference Center",
+          "attendance": "950+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($180\u2013$230/nt)"
+        },
+        {
+          "name": "CCREDC Annual Meeting & Economic Outlook 2027 Finance, FinTech & Banking \u2022 Economic Development and Regional I",
+          "dates": "Mar 25\u201325, 2027",
+          "venue": "Congressman Solomon P. Ortiz International Conference Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($205\u2013$305/nt)"
+        },
+        {
+          "name": "Texas Water 2027 Manufacturing & Supply Chain \u2022 Water and Wastewater Infrastructure",
+          "dates": "Apr 13\u201316, 2027",
+          "venue": "American Bank Center",
+          "attendance": "5,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($195\u2013$295/nt)"
+        },
+        {
+          "name": "Coastal Bend SHRM HR Conference 2027 Software, Cloud & AI \u2022 Human Resources & Workforce Management",
+          "dates": "Sep 16\u201316, 2027",
+          "venue": "Hilliard Convention Center",
+          "attendance": "525+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($175\u2013$235/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Corpus Christi, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/austin-proper-hotel.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Corpus Christi, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Corpus Christi",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/jw-marriott-austin.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Corpus Christi.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Corpus Christi",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/marriott-marquis-houston.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Corpus Christi.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Corpus Christi, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/corpus-christi-republic-of-texas-bar-grill.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Corpus Christi, TX Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Republic of Texas Bar & Grill",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/corpus-christi-u-i-steak-and-seafood-restaurant.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Corpus Christi executiv",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "U & I Steak and Seafood Restaurant",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/corpus-christi-prime-steakhouse-whiskey-bar.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Corpus Christi executive ",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -7149,6 +7584,95 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/plano",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Plano",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Plano + $30/nt Master Block Rebate. Standard municipal hall license rates in Plano averag",
+        "hotelInventorySummary": "404+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Plano Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Texas Payroll Conference 2027 Finance, FinTech & Banking \u2022 Payroll and Human Resources",
+          "dates": "Sep 15\u201318, 2027",
+          "venue": "Dallas/Plano Marriott at Legacy Town Ctr",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($310\u2013$380/nt)"
+        },
+        {
+          "name": "Neath the Wreath Holiday Gift Market Food, Beverage & Hospitality",
+          "dates": "2026-11-12 \u2013 2026-11-15",
+          "venue": "Plano Event Center",
+          "attendance": "13,000+ Trade Attendees",
+          "hotelSurge": "1.7\u00d7 Corridor Surge ($350\u2013$395/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Plano, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-dallas-hotel.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Plano, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Omni Dallas Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/aloft-dallas-downtown.webp",
+          "corridorSpec": "Connected directly to KBHCCD via enclosed skybridge with 9 on-site restaurants on Lamar St.",
+          "typicalRate": "$319/nt",
+          "summary": "Flagship convention headquarters hotel serving Plano.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Aloft Dallas Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/adolphus-hotel-dallas.webp",
+          "corridorSpec": "Steps from KBHCCD C/D lobbies\u2014top GSA per-diem & exhibitor crew value in Downtown Dallas.",
+          "typicalRate": "$209/nt",
+          "summary": "Flagship convention headquarters hotel serving Plano.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Adolphus, Autograph Collection",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-dallas-hotel.webp",
+          "corridorSpec": "Historic luxury boutique headquarters for executive deal suites and VIP dinners.",
+          "typicalRate": "$339/nt",
+          "summary": "Flagship convention headquarters hotel serving Plano.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Plano, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/bobs-steak-chop-omni-dallas.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Plano, TX Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Bob's Steak & Chop House (Omni Dallas)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/town-hearth-dallas.webp",
+          "cuisineAndProximity": "Best For: 16\u2013130 Guests (Private Rooms) ($4,500 \u2013 $24,000+) \u2014 Flagship Texas prime beef right on the KBHCCD skybridge\u2014ze",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Town Hearth (Design District)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/nick-and-sams-dallas.webp",
+          "cuisineAndProximity": "Best For: 20\u2013250 Guests (Chandelier Dining Room) ($6,500 \u2013 $38,000+) \u2014 64 crystal chandeliers, vintage Ducati & submarin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -7782,6 +8306,79 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/lubbock",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Lubbock",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Lubbock + $30/nt Master Block Rebate. Standard municipal hall license rates in Lubbock av",
+        "hotelTaxSummary": "13.5% Combined Lubbock Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Southwest Farm & Ranch Classic 2027 Manufacturing & Supply Chain \u2022 Agricultural Equipment & Technology",
+          "dates": "Feb 10\u201311, 2027",
+          "venue": "Lubbock Memorial Civic Center",
+          "attendance": "5,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($200\u2013$270/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Lubbock, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-palazzo.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Lubbock, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Lubbock",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-broadmoor.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Lubbock.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Lubbock",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-birmingham-hotel.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Lubbock.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Lubbock, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/lubbock-las-brisas.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Lubbock, TX Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Las Brisas",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/lubbock-the-west-table-kitchen-and-bar.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Lubbock executive dinin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "The West Table Kitchen and Bar",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/lubbock-corralito-steak-house-lubbock.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Lubbock executive dining ",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -8985,6 +9582,137 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/irving",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "6+ Major Convention & Resort Campuses in Irving",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Irving + $30/nt Master Block Rebate. Standard municipal hall license rates in Irving aver",
+        "hotelInventorySummary": "2,010+ Verified Convention Hotel Keys across 5 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Irving Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "ACI North Texas Annual Concrete Conference 2027 Construction & Trades \u2022 Civil Engineering & Materials",
+          "dates": "Feb 10\u201311, 2027",
+          "venue": "The Westin Dallas Fort Worth Airport",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($315\u2013$415/nt)"
+        },
+        {
+          "name": "TAHFM Interlink Conference 2027 Healthcare & Medical \u2022 Facility Management & Engineering",
+          "dates": "Mar 21\u201324, 2027",
+          "venue": "Westin Irving Convention Center Hotel",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($285\u2013$345/nt)"
+        },
+        {
+          "name": "TEXPERS Annual Conference 2027 Finance, FinTech & Banking \u2022 Pension Fund Management",
+          "dates": "Apr 4\u20137, 2027",
+          "venue": "The Ritz-Carlton Dallas, Las Colinas",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($290\u2013$350/nt)"
+        },
+        {
+          "name": "Texas Health Benefits Conference 2027 Healthcare & Medical \u2022 Insurance & Benefits",
+          "dates": "Apr 19\u201321, 2027",
+          "venue": "Omni Las Colinas Hotel",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($290\u2013$350/nt)"
+        },
+        {
+          "name": "Texas Bankers Association Annual Convention 2027 Finance, FinTech & Banking \u2022 Commercial Banking",
+          "dates": "May 12\u201314, 2027",
+          "venue": "The Ritz-Carlton Dallas, Las Colinas",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($300\u2013$370/nt)"
+        },
+        {
+          "name": "Dallas Card Show 2027 Manufacturing & Supply Chain \u2022 Collectibles & Retail",
+          "dates": "May 13\u201316, 2027",
+          "venue": "Irving Convention Center",
+          "attendance": "3,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($280\u2013$340/nt)"
+        },
+        {
+          "name": "Digimarcon South 2027 Software, Cloud & AI \u2022 Digital Marketing & AdTech",
+          "dates": "May 20\u201321, 2027",
+          "venue": "Convention Plaza",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($315\u2013$385/nt)"
+        },
+        {
+          "name": "Southwest Fuel & Convenience Expo 2027 Food, Beverage & Hospitality \u2022 Retail Fuel & Convenience Store Operatio",
+          "dates": "Jun 9\u201311, 2027",
+          "venue": "Convention Plaza",
+          "attendance": "3,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($270\u2013$350/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Irving, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-dallas-hotel.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Irving, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Omni Dallas Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/aloft-dallas-downtown.webp",
+          "corridorSpec": "Connected directly to KBHCCD via enclosed skybridge with 9 on-site restaurants on Lamar St.",
+          "typicalRate": "$319/nt",
+          "summary": "Flagship convention headquarters hotel serving Irving.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Aloft Dallas Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/adolphus-hotel-dallas.webp",
+          "corridorSpec": "Steps from KBHCCD C/D lobbies\u2014top GSA per-diem & exhibitor crew value in Downtown Dallas.",
+          "typicalRate": "$209/nt",
+          "summary": "Flagship convention headquarters hotel serving Irving.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Adolphus, Autograph Collection",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-dallas-hotel.webp",
+          "corridorSpec": "Historic luxury boutique headquarters for executive deal suites and VIP dinners.",
+          "typicalRate": "$339/nt",
+          "summary": "Flagship convention headquarters hotel serving Irving.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Irving, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/bobs-steak-chop-omni-dallas.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Irving, TX Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Bob's Steak & Chop House (Omni Dallas)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/town-hearth-dallas.webp",
+          "cuisineAndProximity": "Best For: 16\u2013130 Guests (Private Rooms) ($4,500 \u2013 $24,000+) \u2014 Flagship Texas prime beef right on the KBHCCD skybridge\u2014ze",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Town Hearth (Design District)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/nick-and-sams-dallas.webp",
+          "cuisineAndProximity": "Best For: 20\u2013250 Guests (Chandelier Dining Room) ($6,500 \u2013 $38,000+) \u2014 64 crystal chandeliers, vintage Ducati & submarin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -9621,6 +10349,53 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/garland",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Garland",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Garland + $30/nt Master Block Rebate. Standard municipal hall license rates in Garland av",
+        "hotelTaxSummary": "13.5% Combined Garland Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Garland Chamber Business Expo 2027 Manufacturing & Supply Chain \u2022 Industrial and Small Business Development",
+          "dates": "May 12\u201312, 2027",
+          "venue": "Garland Convention & Reception Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($265\u2013$345/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Garland, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/la-quinta-resort-and-club.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Garland, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Garland",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kalahari-resorts-conventions-round-rock-round-rock-tx.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Garland.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Garland",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/arizona-biltmore-lxr-hotels-and-resorts.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Garland.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -10189,6 +10964,102 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/frisco",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Frisco",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Frisco + $30/nt Master Block Rebate. Standard municipal hall license rates in Frisco aver",
+        "hotelInventorySummary": "510+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Frisco Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "110th PGA Annual Meeting 2026 Food, Beverage & Hospitality \u2022 Sports & Golf Management",
+          "dates": "Nov 4\u20137, 2026",
+          "venue": "Omni PGA Resort Frisco Resort & Spa",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($265\u2013$315/nt)"
+        },
+        {
+          "name": "IIAT Joe Vincent Management Seminar 2027 Finance, FinTech & Banking \u2022 Insurance & Risk Management",
+          "dates": "Jan 24\u201326, 2027",
+          "venue": "Omni PGA Resort Frisco Resort & Spa",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($270\u2013$320/nt)"
+        },
+        {
+          "name": "GameStop Managers Conference 2027 Software, Cloud & AI \u2022 Retail Operations & Consumer Electronics",
+          "dates": "Aug 23\u201326, 2027",
+          "venue": "Ford Center at the Star",
+          "attendance": "3,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($295\u2013$385/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Frisco, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-dallas-hotel.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Frisco, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Omni Dallas Hotel",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/aloft-dallas-downtown.webp",
+          "corridorSpec": "Connected directly to KBHCCD via enclosed skybridge with 9 on-site restaurants on Lamar St.",
+          "typicalRate": "$319/nt",
+          "summary": "Flagship convention headquarters hotel serving Frisco.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Aloft Dallas Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/adolphus-hotel-dallas.webp",
+          "corridorSpec": "Steps from KBHCCD C/D lobbies\u2014top GSA per-diem & exhibitor crew value in Downtown Dallas.",
+          "typicalRate": "$209/nt",
+          "summary": "Flagship convention headquarters hotel serving Frisco.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Adolphus, Autograph Collection",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-dallas-hotel.webp",
+          "corridorSpec": "Historic luxury boutique headquarters for executive deal suites and VIP dinners.",
+          "typicalRate": "$339/nt",
+          "summary": "Flagship convention headquarters hotel serving Frisco.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Frisco, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/bobs-steak-chop-omni-dallas.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Frisco, TX Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Bob's Steak & Chop House (Omni Dallas)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/town-hearth-dallas.webp",
+          "cuisineAndProximity": "Best For: 16\u2013130 Guests (Private Rooms) ($4,500 \u2013 $24,000+) \u2014 Flagship Texas prime beef right on the KBHCCD skybridge\u2014ze",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Town Hearth (Design District)",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/nick-and-sams-dallas.webp",
+          "cuisineAndProximity": "Best For: 20\u2013250 Guests (Chandelier Dining Room) ($6,500 \u2013 $38,000+) \u2014 64 crystal chandeliers, vintage Ducati & submarin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -11366,6 +12237,53 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/amarillo",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Amarillo",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Amarillo + $30/nt Master Block Rebate. Standard municipal hall license rates in Amarillo",
+        "hotelTaxSummary": "13.5% Combined Amarillo Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Amarillo Farm & Ranch Show 2026 Construction & Trades \u2022 Agricultural Machinery & Technology",
+          "dates": "Dec 1\u20133, 2026",
+          "venue": "Amarillo National Center/Tri-State Expo Center",
+          "attendance": "5,000+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($175\u2013$225/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Amarillo, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/jw-marriott-nashville.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Amarillo, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Amarillo",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/ritz-carlton-south-beach.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Amarillo.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Amarillo",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/w-south-beach-miami.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Amarillo.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -12010,6 +12928,67 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/grand-prairie",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Grand Prairie",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Grand Prairie + $30/nt Master Block Rebate. Standard municipal hall license rates in Gran",
+        "hotelTaxSummary": "13.5% Combined Grand Prairie Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Grand Prairie ISD Education Foundation Grand Gala 2027 Finance, FinTech & Banking \u2022 Educational Philanthropy",
+          "dates": "Mar 27\u201327, 2027",
+          "venue": "Grand Praire Events & Convention Center",
+          "attendance": "700+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($280\u2013$360/nt)"
+        },
+        {
+          "name": "Texas Association of Municipal Information Officers Annual Conference 2027 Software, Cloud & AI \u2022 Government C",
+          "dates": "Jun 9\u201311, 2027",
+          "venue": "Grand Praire Events & Convention Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($305\u2013$375/nt)"
+        },
+        {
+          "name": "Taste of Grand Prairie & Business Expo 2027 Manufacturing & Supply Chain \u2022 Regional Business Development",
+          "dates": "Oct 13\u201313, 2027",
+          "venue": "Grand Praire Events & Convention Center",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($280\u2013$370/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Grand Prairie, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/okana-resort-indoor-waterpark.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Grand Prairie, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Grand Prairie",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-grand-chicago-riverwalk.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Grand Prairie.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Grand Prairie",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hard-rock-hotel-and-casino.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Grand Prairie.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -13212,6 +14191,53 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/killeen",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Killeen",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Killeen + $30/nt Master Block Rebate. Standard municipal hall license rates in Killeen av",
+        "hotelTaxSummary": "13.5% Combined Killeen Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Fort Hood Area Military & Business Expo 2027 Manufacturing & Supply Chain \u2022 Defense Contracting & Procurement",
+          "dates": "Oct 20\u201320, 2027",
+          "venue": "Killeen Civic and Conference Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($285\u2013$375/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Killeen, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/gaylord-opryland-resort-and-convention-ctr.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Killeen, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Killeen",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/gaylord-pacific-resort-and-convention-ctr.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Killeen.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Killeen",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/renaissance-resort-at-world-golf-village.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Killeen.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -13801,6 +14827,60 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/denton",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Denton",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Denton + $30/nt Master Block Rebate. Standard municipal hall license rates in Denton aver",
+        "hotelTaxSummary": "13.5% Combined Denton Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "UNT All-Majors Career Fair 2027 Software, Cloud & AI \u2022 Professional Recruitment & Technology",
+          "dates": "Feb 24\u201324, 2027",
+          "venue": "UNT Coliseum/Gateway Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($260\u2013$340/nt)"
+        },
+        {
+          "name": "UNT Engineering & Technology Career Fair 2027 Manufacturing & Supply Chain \u2022 Aerospace & Defense Engineering",
+          "dates": "Sep 15\u201315, 2027",
+          "venue": "UNT Coliseum/Gateway Center",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($280\u2013$360/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Denton, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/jw-marriott-desert-springs-resort-and-spa.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Denton, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Denton",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-westin-bonaventure-hotel-and-suites.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Denton.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Denton",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/disneyland-hotel.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Denton.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -14350,6 +15430,67 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/mesquite",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "3+ Major Convention & Resort Campuses in Mesquite",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Mesquite + $30/nt Master Block Rebate. Standard municipal hall license rates in Mesquite",
+        "hotelInventorySummary": "1,169+ Verified Convention Hotel Keys across 2 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Mesquite Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Mesquite Motor Mania 2027 Automotive & Mobility \u2022 Classic Cars & Aftermarket",
+          "dates": "Jan 15\u201317, 2027",
+          "venue": "CasaBlanca Hotel, Casino, Golf & Spa",
+          "attendance": "5,000+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($265\u2013$345/nt)"
+        },
+        {
+          "name": "Nevada Rural Water Association Annual Conference 2027 Manufacturing & Supply Chain \u2022 Utilities & Infrastructur",
+          "dates": "Mar 9\u201311, 2027",
+          "venue": "CasaBlanca Hotel, Casino, Golf & Spa",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($305\u2013$375/nt)"
+        },
+        {
+          "name": "Reptilian Nation Expo 2027 Manufacturing & Supply Chain \u2022 Exotic Pets and Supplies",
+          "dates": "Mar 20\u201321, 2027",
+          "venue": "Mesquite Convention Center",
+          "attendance": "2,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($305\u2013$375/nt)"
+        },
+        {
+          "name": "Mesquite Amateur 2027 Food, Beverage & Hospitality \u2022 Sports & Leisure",
+          "dates": "May 31 \u2013 Jun 4, 2027",
+          "venue": "Virgin River Casino and Lodge",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($285\u2013$345/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Mesquite, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/casablanca-hotel-casino-golf-and-spa.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Mesquite, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "CasaBlanca Hotel, Casino, Golf & Spa",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/excalibur-tram.webp",
+          "corridorSpec": "Features 189,970 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 57",
+          "typicalRate": "$358/nt",
+          "summary": "Flagship convention headquarters hotel serving Mesquite.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -14932,6 +16073,71 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/pasadena",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Pasadena",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Pasadena + $30/nt Master Block Rebate. Standard municipal hall license rates in Pasadena",
+        "hotelInventorySummary": "377+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Pasadena Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "California Association of Realtors Spring Business Meetings 2027 Finance, FinTech & Banking \u2022 Real Estate & Br",
+          "dates": "Apr 26\u201330, 2027",
+          "venue": "The Langham Huntington Pasadena",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($270\u2013$350/nt)"
+        },
+        {
+          "name": "California Society of Plastic Surgeons Annual Meeting 2027 Healthcare & Medical \u2022 Surgical Specialties",
+          "dates": "May 21\u201324, 2027",
+          "venue": "The Langham Huntington Pasadena",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($310\u2013$380/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Pasadena, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/jw-marriott-nashville.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Pasadena, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Pasadena, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/pasadena-the-royce-wood-fired-steakhouse.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Pasadena, TX Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "The Royce Wood Fired Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/pasadena-arroyo-chop-house.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Pasadena executive dini",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Arroyo Chop House",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/pasadena-alexander-s-steakhouse-pasadena.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Pasadena executive dining",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -15543,6 +16749,67 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/mcallen",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in McAllen",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in McAllen + $30/nt Master Block Rebate. Standard municipal hall license rates in McAllen av",
+        "hotelTaxSummary": "13.5% Combined McAllen Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "All Star Card Show McAllen 2026 Manufacturing & Supply Chain \u2022 Collectibles & Memorabilia",
+          "dates": "Nov 14\u201315, 2026",
+          "venue": "McAllen Convention Center",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($180\u2013$240/nt)"
+        },
+        {
+          "name": "McAllen International Car Show 2027 Automotive & Mobility \u2022 Consumer Vehicles & Aftermarket",
+          "dates": "Jan 22\u201324, 2027",
+          "venue": "McAllen Convention Center",
+          "attendance": "12,000+ B2B Attendees",
+          "hotelSurge": "1.8\u00d7 Campus Ring ($245\u2013$345/nt)"
+        },
+        {
+          "name": "South Texas Home Expo 2027 Construction & Trades \u2022 Residential Construction & Renovation",
+          "dates": "Mar 12\u201314, 2027",
+          "venue": "McAllen Convention Center",
+          "attendance": "4,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($175\u2013$235/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "McAllen, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/embassy-suites-denver-downtown-ccc.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "McAllen, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott McAllen",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-denver-ccc.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving McAllen.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton McAllen",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/le-meridien-ac-denver-downtown.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving McAllen.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -16148,6 +17415,60 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/waco",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Waco",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Waco + $30/nt Master Block Rebate. Standard municipal hall license rates in Waco average",
+        "hotelTaxSummary": "13.5% Combined Waco Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Texas Ground Water Association Annual Convention 2027 Construction & Trades \u2022 Water Well & Groundwater Contrac",
+          "dates": "Jan 19\u201322, 2027",
+          "venue": "Extraco Events Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($195\u2013$255/nt)"
+        },
+        {
+          "name": "Texas Cotton Ginners' Association Annual Meeting and Cotton Trade Show 2027 Manufacturing & Supply Chain \u2022 Agr",
+          "dates": "Mar 25\u201326, 2027",
+          "venue": "Extraco Events Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($175\u2013$255/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Waco, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/caesars-palace-las-vegas-hotel-and-casino.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Waco, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Waco",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/gaylord-opryland-resort-and-convention-ctr.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Waco.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Waco",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/gaylord-pacific-resort-and-convention-ctr.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Waco.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -16699,6 +18020,60 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/midland",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Midland",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Midland + $30/nt Master Block Rebate. Standard municipal hall license rates in Midland av",
+        "hotelTaxSummary": "14.2% Combined Midland Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Executive Oil Conference 2026 Manufacturing & Supply Chain \u2022 Oil & Gas Exploration & Production",
+          "dates": "Nov 11\u201312, 2026",
+          "venue": "Bush Convention Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($290\u2013$350/nt)"
+        },
+        {
+          "name": "Permian Basin Petroleum Association Annual Meeting 2027 Manufacturing & Supply Chain \u2022 Energy Policy & Industr",
+          "dates": "Oct 6\u20137, 2027",
+          "venue": "Bush Convention Center",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($290\u2013$350/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Midland, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-westin-peachtree-plaza-atlanta.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Midland, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Midland",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/palmer-house-a-hilton-hotel.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Midland.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Midland",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-pga-resort-frisco-resort-and-spa.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Midland.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -17797,6 +19172,53 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/carrollton",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Carrollton",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Carrollton + $30/nt Master Block Rebate. Standard municipal hall license rates in Carroll",
+        "hotelTaxSummary": "13.5% Combined Carrollton Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "UWG All-Majors Career Fair 2027 Education & Careers \u2022 Recruitment & Staffing",
+          "dates": "Sep 22\u201322, 2027",
+          "venue": "UWG Coliseum",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($295\u2013$355/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Carrollton, GA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-san-diego-resort.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Carrollton, GA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Carrollton",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-centre-toronto-hotel.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Flagship convention headquarters hotel serving Carrollton.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Carrollton",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/intercontinental-miami.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Flagship convention headquarters hotel serving Carrollton.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -18393,6 +19815,52 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/round-rock",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "3+ Major Convention & Resort Campuses in Round Rock",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Round Rock + $30/nt Master Block Rebate. Standard municipal hall license rates in Round R",
+        "hotelInventorySummary": "975+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Round Rock Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Texas EMS Conference 2026 Healthcare & Medical \u2022 Emergency Medical Services & Public Safety",
+          "dates": "Nov 22\u201325, 2026",
+          "venue": "Kalahari Convention Center",
+          "attendance": "3,000+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($300\u2013$370/nt)"
+        },
+        {
+          "name": "TASBO Annual Conference 2027 Finance, FinTech & Banking \u2022 Educational Administration and Finance",
+          "dates": "Feb 15\u201319, 2027",
+          "venue": "Kalahari Resorts & Conventions Round Rock",
+          "attendance": "3,000+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($310\u2013$380/nt)"
+        },
+        {
+          "name": "TASSP Summer Workshop 2027 Software, Cloud & AI \u2022 Education Technology & Administration",
+          "dates": "Jun 9\u201311, 2027",
+          "venue": "Kalahari Resorts Convention Center",
+          "attendance": "2,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($295\u2013$355/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Round Rock, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/kalahari-resorts-conventions-round-rock-round-rock-tx.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Round Rock, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -18981,6 +20449,53 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/abilene",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Abilene",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Abilene + $30/nt Master Block Rebate. Standard municipal hall license rates in Abilene av",
+        "hotelTaxSummary": "13.5% Combined Abilene Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Abilene Business Expo 2027 Finance, FinTech & Banking \u2022 B2B Networking and Professional Services",
+          "dates": "Mar 24\u201324, 2027",
+          "venue": "Taylor County Expo Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($205\u2013$305/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Abilene, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/aloft-dallas-downtown.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Abilene, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Abilene",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-anaheim.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Abilene.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Abilene",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-dallas-hotel.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Abilene.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -20069,6 +21584,59 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/college-station",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in College Station",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in College Station + $30/nt Master Block Rebate. Standard municipal hall license rates in Co",
+        "hotelInventorySummary": "301+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined College Station Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Texas Water Utilities Association Central Texas Regional School 2027 Manufacturing & Supply Chain \u2022 Water & Wa",
+          "dates": "Feb 22\u201325, 2027",
+          "venue": "Hilton College Station & Conference Ctr",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($175\u2013$235/nt)"
+        },
+        {
+          "name": "Texas A&M Energy Conference 2027 Manufacturing & Supply Chain \u2022 Energy & Power Generation",
+          "dates": "Mar 23\u201325, 2027",
+          "venue": "Annenberg Presidential Conference Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($195\u2013$265/nt)"
+        },
+        {
+          "name": "Texas A&M Transportation Technology Conference 2027 Automotive & Mobility \u2022 Smart Infrastructure & Autonomous ",
+          "dates": "May 11\u201313, 2027",
+          "venue": "Annenberg Presidential Conference Center",
+          "attendance": "500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($185\u2013$245/nt)"
+        },
+        {
+          "name": "Texas Association of County Auditors Fall Conference 2027 Finance, FinTech & Banking \u2022 Government Accounting &",
+          "dates": "Oct 12\u201315, 2027",
+          "venue": "Hilton College Station & Conference Ctr",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($175\u2013$235/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "College Station, TX \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-minneapolis.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "College Station, TX Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {

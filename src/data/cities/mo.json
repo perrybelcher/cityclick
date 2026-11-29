@@ -659,6 +659,137 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/kansas-city",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "8+ Major Convention & Resort Campuses in Kansas City",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Kansas City + $30/nt Master Block Rebate. Standard municipal hall license rates in Kansas",
+        "hotelInventorySummary": "3,227+ Verified Convention Hotel Keys across 4 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Kansas City Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Meeple-A-Thon 2026 Software, Cloud & AI \u2022 Gaming & Interactive Entertainment",
+          "dates": "Nov 6\u20138, 2026",
+          "venue": "Bartle Hall Convention Center",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($225\u2013$285/nt)"
+        },
+        {
+          "name": "Grassroots Connect Show 2026 Retail, Apparel & Wholesale Merchandise \u2022 Outdoor Retail & Apparel",
+          "dates": "Nov 9\u201312, 2026",
+          "venue": "Bartle Hall Convention Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($235\u2013$295/nt)"
+        },
+        {
+          "name": "Missouri State Teachers Association Convention 2026 Education & Sports \u2022 K-12 Education",
+          "dates": "Nov 12\u201313, 2026",
+          "venue": "Sheraton Kansas City at Crown Center",
+          "attendance": "1,800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($220\u2013$270/nt)"
+        },
+        {
+          "name": "The Syndicate Trade Show 2026 Consumer Goods & Retail \u2022 Fashion & Footwear",
+          "dates": "Nov 14\u201315, 2026",
+          "venue": "K.C.I. Expo Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($240\u2013$330/nt)"
+        },
+        {
+          "name": "American Grappling Federation Kansas City Championship 2026 Sports & Fitness \u2022 Martial Arts",
+          "dates": "Dec 5\u20135, 2026",
+          "venue": "K.C.I. Expo Center",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($215\u2013$275/nt)"
+        },
+        {
+          "name": "The Western Nursery & Landscape Show 2027 Construction & Trades \u2022 Landscaping & Horticulture",
+          "dates": "Jan 6\u20138, 2027",
+          "venue": "Convention Hall",
+          "attendance": "1,800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($220\u2013$300/nt)"
+        },
+        {
+          "name": "The Western 2027 Construction & Trades \u2022 Horticulture & Landscape Management",
+          "dates": "Jan 13\u201315, 2027",
+          "venue": "Kansas City Convention Center",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($210\u2013$290/nt)"
+        },
+        {
+          "name": "MDA Connect: Missouri Dental Association Annual Convention 2027 Dental & Orthodontics \u2022 General Dentistry",
+          "dates": "Mar 4\u20136, 2027",
+          "venue": "Loews Kansas City Hotel",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($255\u2013$355/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Kansas City, MO \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-kansas-city-at-crown-center.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Kansas City, MO Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Sheraton Kansas City at Crown Center",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/fontainebleau.webp",
+          "corridorSpec": "Features 113,737 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 57",
+          "typicalRate": "$299/nt",
+          "summary": "Flagship convention headquarters hotel serving Kansas City.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Westin Kansas City at Crown Center",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/resorts-world.webp",
+          "corridorSpec": "Features 72,798 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$271/nt",
+          "summary": "Flagship convention headquarters hotel serving Kansas City.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Kansas City Marriott Downtown",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/wynn-encore.webp",
+          "corridorSpec": "Features 67,817 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$251/nt",
+          "summary": "Flagship convention headquarters hotel serving Kansas City.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Kansas City, MO \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/kansas-city-1587-prime.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Kansas City, MO Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "1587 Prime",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/kansas-city-the-majestic.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Kansas City executive d",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "The Majestic",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/kansas-city-stock-hill.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Kansas City executive din",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1318,7 +1449,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 3.1,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
@@ -1335,10 +1466,10 @@
         },
         {
           "parkCode": "stge",
-          "fullName": "Ste. Geneviève National Historical Park",
+          "fullName": "Ste. Genevi\u00e8ve National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 46.7,
-          "description": "Established by 1750, Ste. Geneviève was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
+          "description": "Established by 1750, Ste. Genevi\u00e8ve was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
           "url": "https://www.nps.gov/stge/index.htm",
           "lat": 37.979217,
           "lng": -90.043216
@@ -1347,6 +1478,137 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/st-louis",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "6+ Major Convention & Resort Campuses in St. Louis",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in St. Louis + $30/nt Master Block Rebate. Standard municipal hall license rates in St. Loui",
+        "hotelInventorySummary": "3,856+ Verified Convention Hotel Keys across 6 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined St. Louis Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Current Concepts in Ophthalmology 2026 Healthcare & Medical \u2022 Ophthalmology & Vision Science",
+          "dates": "Dec 4\u20135, 2026",
+          "venue": "The Royal Sonesta Chase Park Plaza",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($200\u2013$250/nt)"
+        },
+        {
+          "name": "Missouri Bankers Association Technology Conference 2027 Finance, FinTech & Banking \u2022 Banking Technology & Oper",
+          "dates": "Feb 9\u201311, 2027",
+          "venue": "St Louis Union Station Hotel Curio",
+          "attendance": "525+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($230\u2013$290/nt)"
+        },
+        {
+          "name": "TransWorld's Halloween & Attractions Show 2027 Food, Beverage & Hospitality \u2022 Amusement & Theme Parks",
+          "dates": "Mar 4\u20137, 2027",
+          "venue": "America's Center",
+          "attendance": "12,000+ B2B Attendees",
+          "hotelSurge": "1.8\u00d7 Campus Ring ($280\u2013$350/nt)"
+        },
+        {
+          "name": "Missouri Dental Association Connect 2027 Dental & Orthodontics \u2022 General Dentistry",
+          "dates": "Mar 5\u20136, 2027",
+          "venue": "St Louis Union Station Hotel Curio",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($205\u2013$255/nt)"
+        },
+        {
+          "name": "Missouri State Association of Licensed Practical Nurses Annual Convention 2027 Healthcare & Medical \u2022 Nursing ",
+          "dates": "May 3\u20135, 2027",
+          "venue": "Renaissance St Louis Hotel Airport",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($225\u2013$315/nt)"
+        },
+        {
+          "name": "Missouri Society of CPAs Annual Convention 2027 Finance, FinTech & Banking \u2022 Accounting & Tax Services",
+          "dates": "Jun 14\u201316, 2027",
+          "venue": "Marriott St. Louis Grand",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($250\u2013$350/nt)"
+        },
+        {
+          "name": "Missouri Public Health Association Annual Conference 2027 Healthcare & Medical \u2022 Public Health",
+          "dates": "Sep 21\u201323, 2027",
+          "venue": "St Louis Union Station Hotel Curio",
+          "attendance": "500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($245\u2013$315/nt)"
+        },
+        {
+          "name": "Missouri Bar Annual Meeting 2027 Finance, FinTech & Banking \u2022 Legal Services & Professional Associations",
+          "dates": "Sep 22\u201324, 2027",
+          "venue": "The Royal Sonesta Chase Park Plaza",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($200\u2013$250/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "St. Louis, MO \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/m-resort-henderson.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "St. Louis, MO Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott St. Louis",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/mandalay-bay-resort-hq.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$299/nt",
+          "summary": "Flagship convention headquarters hotel serving St. Louis.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton St. Louis",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/w-las-vegas-mandalay.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$277/nt",
+          "summary": "Flagship convention headquarters hotel serving St. Louis.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Holiday Inn Express & Suites St. Louis",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-hawaiian-village-waikiki-beach-resort-honolulu-hi.webp",
+          "corridorSpec": "Features 2,400 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$253/nt",
+          "summary": "Flagship convention headquarters hotel serving St. Louis.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "St. Louis, MO \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/st-louis-hamilton-s-urban-steakhouse-.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "St. Louis, MO Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Hamilton's Urban Steakhouse & Bourbon Bar",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/st-louis-carmine-s-steak-house.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified St. Louis executive din",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Carmine's Steak House",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/st-louis-the-capital-grille.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified St. Louis executive dinin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1975,6 +2237,88 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/springfield",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "4+ Major Convention & Resort Campuses in Springfield",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Springfield + $30/nt Master Block Rebate. Standard municipal hall license rates in Spring",
+        "hotelInventorySummary": "694+ Verified Convention Hotel Keys across 2 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Springfield Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Western Massachusetts Business Expo 2026 Finance, FinTech & Banking \u2022 Regional Commerce and Economic Developme",
+          "dates": "Nov 4\u20134, 2026",
+          "venue": "Sheraton Springfield Monarch Place Hotel",
+          "attendance": "900+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($185\u2013$275/nt)"
+        },
+        {
+          "name": "Missouri State Teachers Association Annual Convention 2026 Education \u2022 K-12 Education",
+          "dates": "Nov 12\u201313, 2026",
+          "venue": "Springfield Expo Center/University Plaza Convention Center",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($190\u2013$280/nt)"
+        },
+        {
+          "name": "Missouri Veterinary Medical Association Annual Convention 2027 Healthcare & Medical \u2022 Veterinary Medicine",
+          "dates": "Jan 21\u201324, 2027",
+          "venue": "Springfield Expo Center/University Plaza Convention Center",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($160\u2013$210/nt)"
+        },
+        {
+          "name": "ILACP Annual Training Conference 2027 Software, Cloud & AI \u2022 Public Safety & Law Enforcement Technology",
+          "dates": "Apr 21\u201323, 2027",
+          "venue": "Wyndham Springfield City Centre",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($185\u2013$245/nt)"
+        },
+        {
+          "name": "Northeast Security & Systems Contractors Expo 2027 Manufacturing & Supply Chain \u2022 Security Systems and Infrast",
+          "dates": "May 18\u201319, 2027",
+          "venue": "Sheraton Springfield Monarch Place Hotel",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($175\u2013$235/nt)"
+        },
+        {
+          "name": "IHCA Annual Convention & Expo 2027 Healthcare & Medical \u2022 Long-Term Care & Senior Living",
+          "dates": "Sep 13\u201316, 2027",
+          "venue": "Wyndham Springfield City Centre",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($195\u2013$255/nt)"
+        },
+        {
+          "name": "MCOA Annual Conference 2027 Healthcare & Medical \u2022 Geriatrics and Senior Services",
+          "dates": "Oct 13\u201315, 2027",
+          "venue": "Sheraton Springfield Monarch Place Hotel",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($205\u2013$275/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Springfield, MO \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/westin-boston-seaport-district.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Springfield, MO Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Wyndham Springfield City Centre",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/marriott-tulsa-hotel-southern-hills.webp",
+          "corridorSpec": "Features 50,000 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$275/nt",
+          "summary": "Flagship convention headquarters hotel serving Springfield.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {
@@ -4288,7 +4632,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 30.7,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
@@ -4873,7 +5217,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 21.1,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
@@ -6546,7 +6890,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 24.8,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
@@ -7761,7 +8105,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 14.1,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
@@ -8346,7 +8690,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 21.0,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
@@ -8920,7 +9264,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 39.0,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
@@ -10053,10 +10397,10 @@
       "parks": [
         {
           "parkCode": "stge",
-          "fullName": "Ste. Geneviève National Historical Park",
+          "fullName": "Ste. Genevi\u00e8ve National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 53.3,
-          "description": "Established by 1750, Ste. Geneviève was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
+          "description": "Established by 1750, Ste. Genevi\u00e8ve was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
           "url": "https://www.nps.gov/stge/index.htm",
           "lat": 37.979217,
           "lng": -90.043216
@@ -10426,17 +10770,17 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 26.1,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
         },
         {
           "parkCode": "stge",
-          "fullName": "Ste. Geneviève National Historical Park",
+          "fullName": "Ste. Genevi\u00e8ve National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 53.4,
-          "description": "Established by 1750, Ste. Geneviève was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
+          "description": "Established by 1750, Ste. Genevi\u00e8ve was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
           "url": "https://www.nps.gov/stge/index.htm",
           "lat": 37.979217,
           "lng": -90.043216
@@ -10995,17 +11339,17 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 8.2,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
         },
         {
           "parkCode": "stge",
-          "fullName": "Ste. Geneviève National Historical Park",
+          "fullName": "Ste. Genevi\u00e8ve National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 49.9,
-          "description": "Established by 1750, Ste. Geneviève was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
+          "description": "Established by 1750, Ste. Genevi\u00e8ve was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
           "url": "https://www.nps.gov/stge/index.htm",
           "lat": 37.979217,
           "lng": -90.043216
@@ -12119,17 +12463,17 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 19.6,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
         },
         {
           "parkCode": "stge",
-          "fullName": "Ste. Geneviève National Historical Park",
+          "fullName": "Ste. Genevi\u00e8ve National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 50.7,
-          "description": "Established by 1750, Ste. Geneviève was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
+          "description": "Established by 1750, Ste. Genevi\u00e8ve was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
           "url": "https://www.nps.gov/stge/index.htm",
           "lat": 37.979217,
           "lng": -90.043216
@@ -12696,17 +13040,17 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 12.9,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251
         },
         {
           "parkCode": "stge",
-          "fullName": "Ste. Geneviève National Historical Park",
+          "fullName": "Ste. Genevi\u00e8ve National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 46.2,
-          "description": "Established by 1750, Ste. Geneviève was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
+          "description": "Established by 1750, Ste. Genevi\u00e8ve was the first permanent European settlement in Missouri. Early French Canadian settlers were drawn here by the rich agricultural land known as Le Grand Champ (the Big Field). After the flood of 1785...",
           "url": "https://www.nps.gov/stge/index.htm",
           "lat": 37.979217,
           "lng": -90.043216
@@ -13740,7 +14084,7 @@
           "fullName": "Gateway Arch National Park",
           "designation": "National Park",
           "distanceMiles": 16.5,
-          "description": "Gateway Arch National Park commemorates President Jefferson’s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis’ role in westward expansion, and Dred and Harriet Scott, who sued...",
+          "description": "Gateway Arch National Park commemorates President Jefferson\u2019s vision of a continental nation, the individuals and cultural groups who helped shape its history, St. Louis\u2019 role in westward expansion, and Dred and Harriet Scott, who sued...",
           "url": "https://www.nps.gov/jeff/index.htm",
           "lat": 38.625807,
           "lng": -90.189251

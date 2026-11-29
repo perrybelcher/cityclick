@@ -648,6 +648,137 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/indianapolis",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "8+ Major Convention & Resort Campuses in Indianapolis",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Indianapolis + $30/nt Master Block Rebate. Standard municipal hall license rates in India",
+        "hotelInventorySummary": "3,830+ Verified Convention Hotel Keys across 7 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Indianapolis Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Midwest Healthcare Engineering Conference & Trade Show 2026 Healthcare & Medical \u2022 Facility Management & Engin",
+          "dates": "Nov 11\u201313, 2026",
+          "venue": "Indiana Convention Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($210\u2013$290/nt)"
+        },
+        {
+          "name": "Indiana Library Federation Annual Conference 2026 Software, Cloud & AI \u2022 Library Science & Information Tech",
+          "dates": "Nov 16\u201318, 2026",
+          "venue": "Indianapolis Marriott East",
+          "attendance": "950+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($235\u2013$295/nt)"
+        },
+        {
+          "name": "Indiana Association of School Principals Fall Professionals Conference 2026 Software, Cloud & AI \u2022 Educational",
+          "dates": "Nov 22\u201324, 2026",
+          "venue": "Sheraton Indianapolis Keystone Crossing",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($220\u2013$310/nt)"
+        },
+        {
+          "name": "Performance Racing Industry Show 2026 Automotive & Mobility \u2022 Motorsports and Performance Engineering",
+          "dates": "Dec 10\u201312, 2026",
+          "venue": "Indiana Convention Center",
+          "attendance": "70,000+ B2B Attendees",
+          "hotelSurge": "2.5\u00d7 Citywide Peak ($400\u2013$480/nt)"
+        },
+        {
+          "name": "IMEA Professional Development Conference 2027 Education \u2022 Music Education",
+          "dates": "Jan 14\u201316, 2027",
+          "venue": "The Westin Indianapolis",
+          "attendance": "1,800+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($220\u2013$310/nt)"
+        },
+        {
+          "name": "Indiana ASBO Annual Meeting 2027 Finance, FinTech & Banking \u2022 Education Finance & Administration",
+          "dates": "May 5\u20137, 2027",
+          "venue": "JW Marriott Indianapolis",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($220\u2013$300/nt)"
+        },
+        {
+          "name": "Indiana Bankers Association Mega Conference 2027 Finance, FinTech & Banking \u2022 Commercial & Retail Banking",
+          "dates": "May 10\u201312, 2027",
+          "venue": "Indianapolis Marriott Downtown",
+          "attendance": "950+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($235\u2013$335/nt)"
+        },
+        {
+          "name": "Indiana Dental Association Annual Session 2027 Dental & Orthodontics \u2022 Clinical Dentistry",
+          "dates": "May 13\u201315, 2027",
+          "venue": "Hyatt Regency Indianapolis",
+          "attendance": "2,200+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($255\u2013$355/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Indianapolis, IN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-cosmopolitan-of-las-vegas.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Indianapolis, IN Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency Indianapolis",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/jw-marriott-indianapolis.webp",
+          "corridorSpec": "Features 35,000 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$303/nt",
+          "summary": "Flagship convention headquarters hotel serving Indianapolis.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "JW Marriott Indianapolis",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/doubletree-miami-airport-convention-ctr.webp",
+          "corridorSpec": "Features 102,755 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 57",
+          "typicalRate": "$275/nt",
+          "summary": "Flagship convention headquarters hotel serving Indianapolis.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Westin Indianapolis",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/rosen-centre-hotel.webp",
+          "corridorSpec": "Features 48,309 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$247/nt",
+          "summary": "Flagship convention headquarters hotel serving Indianapolis.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Indianapolis, IN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/indianapolis-tony-s-of-indianapolis.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Indianapolis, IN Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Tony's of Indianapolis",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/indianapolis-the-fountain-room.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Indianapolis executive ",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "The Fountain Room",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/indianapolis-hyde-park-prime-steakhouse.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Indianapolis executive di",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1281,6 +1412,74 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/fort-wayne",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Fort Wayne",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Fort Wayne + $30/nt Master Block Rebate. Standard municipal hall license rates in Fort Wa",
+        "hotelTaxSummary": "13.5% Combined Fort Wayne Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "HBA Remodeling Expo 2026 Construction & Trades \u2022 Home Improvement & Remodeling",
+          "dates": "Nov 7\u20138, 2026",
+          "venue": "Allen County War Memorial Coliseum",
+          "attendance": "4,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($170\u2013$250/nt)"
+        },
+        {
+          "name": "iSleep Northeastern Indiana Sleep Conference 2026 Healthcare & Medical \u2022 Sleep Medicine & Respiratory Care",
+          "dates": "Nov 19\u201319, 2026",
+          "venue": "Grand Wayne Convention Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($195\u2013$255/nt)"
+        },
+        {
+          "name": "Fort Wayne Hamfest & Computer Expo 2026 Software, Cloud & AI \u2022 Electronics & Communications",
+          "dates": "Nov 21\u201322, 2026",
+          "venue": "Allen County War Memorial Coliseum",
+          "attendance": "3,000+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($165\u2013$245/nt)"
+        },
+        {
+          "name": "Northern Indiana Overland & Outdoor Show 2026 Automotive & Mobility \u2022 Off-Road & Outdoor Recreation",
+          "dates": "Nov 21\u201321, 2026",
+          "venue": "Allen County War Memorial Coliseum",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($175\u2013$235/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Fort Wayne, IN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/tru-hilton-occc.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Fort Wayne, IN Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Fort Wayne",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/doubletree-seaworld-occc.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Fort Wayne.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Fort Wayne",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/south-point-on-site.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Fort Wayne.",
+          "gsaPerDiemCap": "-->"
+        }
+      ]
     }
   },
   {

@@ -673,6 +673,137 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/seattle",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "7+ Major Convention & Resort Campuses in Seattle",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Seattle + $30/nt Master Block Rebate. Standard municipal hall license rates in Seattle av",
+        "hotelInventorySummary": "4,237+ Verified Convention Hotel Keys across 4 HQ Properties",
+        "hotelTaxSummary": "15.7% Combined Seattle Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Jurisdiction (IATSE Local 15 / Teamsters 117))\"],\"hqAnchorHotel"
+      },
+      "shows": [
+        {
+          "name": "Port of Seattle Maritime Industry Economic Forecast 2026 Finance, FinTech & Banking \u2022 Logistics & Supply Chain",
+          "dates": "Nov 5\u20135, 2026",
+          "venue": "Nordby Conference Center",
+          "attendance": "500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($340\u2013$430/nt)"
+        },
+        {
+          "name": "SC26: The International Conference for High Performance Computing, Networking, Storage, and Analysis 2026 Soft",
+          "dates": "Nov 15\u201320, 2026",
+          "venue": "Seattle Convention Center",
+          "attendance": "13,500+ B2B Attendees",
+          "hotelSurge": "1.8\u00d7 Campus Ring ($425\u2013$495/nt)"
+        },
+        {
+          "name": "Washington State Association of Counties Annual Conference 2026 Construction & Trades \u2022 Public Administration ",
+          "dates": "Nov 17\u201320, 2026",
+          "venue": "DoubleTree by Hilton Seattle Airport",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($325\u2013$415/nt)"
+        },
+        {
+          "name": "SSWR 2027 Annual Conference 2027 Healthcare & Medical \u2022 Social Work Research & Education",
+          "dates": "Jan 13\u201317, 2027",
+          "venue": "Sheraton Grand Seattle",
+          "attendance": "2,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($300\u2013$350/nt)"
+        },
+        {
+          "name": "NPFVOA Maritime Safety Expo 2027 Automotive & Mobility \u2022 Commercial Maritime & Industrial Safety",
+          "dates": "Jan 13\u201314, 2027",
+          "venue": "Nordby Conference Center",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($355\u2013$455/nt)"
+        },
+        {
+          "name": "AAS 2027 Annual Conference 2027 Software, Cloud & AI \u2022 Academic Research & Digital Archives",
+          "dates": "Mar 25\u201328, 2027",
+          "venue": "Sheraton Grand Seattle",
+          "attendance": "3,300+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($305\u2013$385/nt)"
+        },
+        {
+          "name": "Society of Interventional Radiology Annual Scientific Meeting 2027 Healthcare & Medical \u2022 Radiology",
+          "dates": "Mar 27\u2013Apr 1, 2027",
+          "venue": "Hyatt Regency Seattle",
+          "attendance": "5,000+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($355\u2013$425/nt)"
+        },
+        {
+          "name": "Life Science Innovation Northwest 2027 Healthcare & Medical \u2022 Biotechnology & Life Sciences",
+          "dates": "Apr 21\u201322, 2027",
+          "venue": "Bell Harbor International Conference Center",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($295\u2013$375/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Seattle, WA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-seattle.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$268/nt",
+          "summary": "Seattle, WA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency Seattle",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/grand-hyatt-san-antonio.webp",
+          "corridorSpec": "Features 103,000 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 57",
+          "typicalRate": "$377/nt",
+          "summary": "Flagship convention headquarters hotel serving Seattle.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Sheraton Grand Seattle",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-kansas-city-at-crown-center.webp",
+          "corridorSpec": "Features 56,331 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$351/nt",
+          "summary": "Flagship convention headquarters hotel serving Seattle.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Westin Seattle",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/signia-by-hilton-la-cantera-resort-and-spa.webp",
+          "corridorSpec": "Features 47,541 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$327/nt",
+          "summary": "Flagship convention headquarters hotel serving Seattle.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Seattle, WA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/seattle-aerlume-seattle.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Seattle, WA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Aerlume Seattle",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/seattle-el-gaucho-seattle.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Seattle executive dinin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "El Gaucho Seattle",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/seattle-metropolitan-grill.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Seattle executive dining ",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1311,6 +1442,78 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/spokane",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Spokane",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Spokane + $30/nt Master Block Rebate. Standard municipal hall license rates in Spokane av",
+        "hotelInventorySummary": "716+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Spokane Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Washington State Association of Counties Annual Conference 2026 Construction & Trades \u2022 Municipal Infrastructu",
+          "dates": "Nov 17\u201319, 2026",
+          "venue": "The Davenport Grand-Autograph Collection",
+          "attendance": "800+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($210\u2013$290/nt)"
+        },
+        {
+          "name": "WSSDA Annual Conference 2026 Finance, FinTech & Banking \u2022 Educational Governance and Administration",
+          "dates": "Nov 19\u201322, 2026",
+          "venue": "Spokane Convention Center",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($235\u2013$305/nt)"
+        },
+        {
+          "name": "PNCWA Annual Conference 2027 Construction & Trades \u2022 Water and Wastewater Management",
+          "dates": "Sep 12\u201315, 2027",
+          "venue": "Spokane Convention Center",
+          "attendance": "900+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($230\u2013$290/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Spokane, WA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/grand-hyatt-indian-wells-resort-and-villas.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Spokane, WA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Spokane, WA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/spokane-churchill-s-steakhouse.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Spokane, WA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Churchill's Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/spokane-lor-n.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Spokane executive dinin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Lor\u00e8n",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/spokane-wild-sage-bistro.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Spokane executive dining ",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1963,6 +2166,113 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/tacoma",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "5+ Major Convention & Resort Campuses in Tacoma",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Tacoma + $30/nt Master Block Rebate. Standard municipal hall license rates in Tacoma aver",
+        "hotelInventorySummary": "319+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Tacoma Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Washington Digital Government Summit 2026 Software, Cloud & AI \u2022 Government Technology & Public Sector IT",
+          "dates": "Nov 11\u201312, 2026",
+          "venue": "Greater Tacoma Convention and Trade Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($285\u2013$375/nt)"
+        },
+        {
+          "name": "Tacoma Business Leadership Conference 2026 Real Estate & PropTech \u2022 Corporate Strategy & Urban Development",
+          "dates": "Nov 12\u201312, 2026",
+          "venue": "Landmark Convention Center",
+          "attendance": "700+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($300\u2013$370/nt)"
+        },
+        {
+          "name": "Washington State Association of Counties County Leaders Conference 2026 Finance, FinTech & Banking \u2022 Public Ad",
+          "dates": "Nov 16\u201319, 2026",
+          "venue": "Greater Tacoma Convention and Trade Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($270\u2013$320/nt)"
+        },
+        {
+          "name": "Washington State Association of Counties Annual Conference 2026 Finance, FinTech & Banking \u2022 Government Financ",
+          "dates": "Nov 17\u201320, 2026",
+          "venue": "Hotel Murano",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($315\u2013$415/nt)"
+        },
+        {
+          "name": "JBLM Small Business Symposium 2027 Construction & Trades \u2022 Government Contracting & Procurement",
+          "dates": "May 11\u201312, 2027",
+          "venue": "American Lake Conference Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($315\u2013$385/nt)"
+        },
+        {
+          "name": "Washington State Municipal Officers Training 2027 Finance, FinTech & Banking \u2022 Public Sector Administration",
+          "dates": "Jun 14\u201316, 2027",
+          "venue": "Landmark Convention Center",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($280\u2013$360/nt)"
+        },
+        {
+          "name": "AFCEA Pacific Northwest Defense Innovation Summit 2027 Software, Cloud & AI \u2022 Defense Technology & Cybersecuri",
+          "dates": "Oct 19\u201320, 2027",
+          "venue": "American Lake Conference Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($310\u2013$410/nt)"
+        },
+        {
+          "name": "WSCPA Washington State Tax Conference 2027 Finance, FinTech & Banking \u2022 Accounting & Tax Law",
+          "dates": "Oct 25\u201326, 2027",
+          "venue": "Hotel Murano",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($260\u2013$340/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Tacoma, WA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/el-conquistador-tucson-a-hilton-resort-tucson-az.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Tacoma, WA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Tacoma, WA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/tacoma-el-gaucho-tacoma.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Tacoma, WA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "El Gaucho Tacoma",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/tacoma-ms-jane-s-fine-dining.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Tacoma executive dining",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Ms. Jane's Fine Dining",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/tacoma-stanley-seafort-s.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Tacoma executive dining &",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -2555,6 +2865,137 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/vancouver",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "11+ Major Convention & Resort Campuses in Vancouver",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Vancouver + $30/nt Master Block Rebate. Standard municipal hall license rates in Vancouve",
+        "hotelInventorySummary": "3,292+ Verified Convention Hotel Keys across 6 HQ Properties",
+        "hotelTaxSummary": "17.5% Combined Vancouver Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Jurisdiction (IATSE Local 118))\"],\"hqAnchorHotelsLabel\":[0"
+      },
+      "shows": [
+        {
+          "name": "International Mechanical Engineering Congress & Exposition 2026 Manufacturing & Supply Chain \u2022 Mechanical Engi",
+          "dates": "Nov 8\u201312, 2026",
+          "venue": "Vancouver Convention Centre",
+          "attendance": "2,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($315\u2013$375/nt)"
+        },
+        {
+          "name": "St. Paul's Hospital CME Conference for Primary Care Physicians 2026 Healthcare & Medical \u2022 Primary Care & Fami",
+          "dates": "Nov 17\u201320, 2026",
+          "venue": "Pan Pacific Vancouver",
+          "attendance": "850+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($280\u2013$330/nt)"
+        },
+        {
+          "name": "Diabetes Canada/CSEM Professional Conference 2026 Healthcare & Medical \u2022 Endocrinology and Diabetes Research",
+          "dates": "Nov 18\u201321, 2026",
+          "venue": "Vancouver Convention Center",
+          "attendance": "1,800+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($310\u2013$400/nt)"
+        },
+        {
+          "name": "FPBC Annual Conference 2027 Manufacturing & Supply Chain \u2022 Forestry & Natural Resources",
+          "dates": "Feb 3\u20135, 2027",
+          "venue": "Hyatt Regency Vancouver",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($295\u2013$355/nt)"
+        },
+        {
+          "name": "Forest Professionals BC Annual Conference 2027 Manufacturing & Supply Chain \u2022 Forestry & Natural Resources",
+          "dates": "Feb 10\u201312, 2027",
+          "venue": "Sheraton Vancouver Wall Centre",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($300\u2013$390/nt)"
+        },
+        {
+          "name": "Vancouver International Privacy & Security Summit 2027 Software, Cloud & AI \u2022 Cybersecurity & Data Privacy",
+          "dates": "Feb 23\u201325, 2027",
+          "venue": "JW Marriott Parq Vancouver",
+          "attendance": "1,000+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($285\u2013$365/nt)"
+        },
+        {
+          "name": "BC Tourism Industry Conference 2027 Food, Beverage & Hospitality \u2022 Tourism & Destination Management",
+          "dates": "Mar 3\u20135, 2027",
+          "venue": "The Westin Bayshore, Vancouver",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($285\u2013$335/nt)"
+        },
+        {
+          "name": "Pacific Dental Conference Lab Expo 2027 Dental & Orthodontics \u2022 Dental Laboratory Technology",
+          "dates": "Mar 4\u20136, 2027",
+          "venue": "Hyatt Regency Vancouver",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($310\u2013$370/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Vancouver, BC \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-orlando-resort-at-championsgate.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$252/nt",
+          "summary": "Vancouver, BC Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency Vancouver",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-new-orleans.webp",
+          "corridorSpec": "Features 50,000 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$374/nt",
+          "summary": "Flagship convention headquarters hotel serving Vancouver.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Fairmont Hotel Vancouver",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/bellagio-las-vegas.webp",
+          "corridorSpec": "Features 50,000 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$331/nt",
+          "summary": "Flagship convention headquarters hotel serving Vancouver.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "The Westin Bayshore, Vancouver",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/casablanca-hotel-casino-golf-and-spa.webp",
+          "corridorSpec": "Features 42,765 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$309/nt",
+          "summary": "Flagship convention headquarters hotel serving Vancouver.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Vancouver, BC \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/vancouver-black-blue-vancouver.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Vancouver, BC Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Black+Blue Vancouver",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/vancouver-elisa.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Vancouver executive din",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Elisa",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/vancouver-gotham-steakhouse-cocktail-b.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Vancouver executive dinin",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -3191,6 +3632,129 @@
       "sourceName": "Ticketmaster Discovery API v2",
       "sourceUrl": "https://developer.ticketmaster.com/",
       "retrieved": "2026-11-19"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/bellevue",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "4+ Major Convention & Resort Campuses in Bellevue",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Bellevue + $30/nt Master Block Rebate. Standard municipal hall license rates in Bellevue",
+        "hotelInventorySummary": "1,407+ Verified Convention Hotel Keys across 3 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Bellevue Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "SecureWorld Seattle 2026 Software, Cloud & AI \u2022 Cybersecurity",
+          "dates": "Nov 4\u20135, 2026",
+          "venue": "Meydenbauer Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($310\u2013$410/nt)"
+        },
+        {
+          "name": "WSCPA Washington State Tax Conference 2026 Finance, FinTech & Banking \u2022 Accounting & Tax Services",
+          "dates": "Nov 16\u201317, 2026",
+          "venue": "Hilton Bellevue",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($315\u2013$415/nt)"
+        },
+        {
+          "name": "WSCPA Not-For-Profit Conference 2026 Finance, FinTech & Banking \u2022 Accounting & Audit",
+          "dates": "Nov 18\u201319, 2026",
+          "venue": "Meydenbauer Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($270\u2013$350/nt)"
+        },
+        {
+          "name": "WSSDA Annual Conference 2026 Construction & Trades \u2022 School Facilities and Infrastructure",
+          "dates": "Nov 19\u201322, 2026",
+          "venue": "Hyatt Regency Bellevue",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($285\u2013$375/nt)"
+        },
+        {
+          "name": "Cascadia IT Conference 2027 Software, Cloud & AI \u2022 IT Infrastructure & Systems Administration",
+          "dates": "Mar 9\u201311, 2027",
+          "venue": "The Westin Bellevue",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($275\u2013$325/nt)"
+        },
+        {
+          "name": "WSAJ Spring Conference 2027 Finance, FinTech & Banking \u2022 Legal Services",
+          "dates": "Mar 25\u201326, 2027",
+          "venue": "Hilton Bellevue",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($280\u2013$340/nt)"
+        },
+        {
+          "name": "WSNA Convention 2027 Healthcare & Medical \u2022 Nursing and Hospital Administration",
+          "dates": "May 12\u201314, 2027",
+          "venue": "Hyatt Regency Bellevue",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($265\u2013$315/nt)"
+        },
+        {
+          "name": "PNW HR Management Association Regional Summit 2027 Software, Cloud & AI \u2022 Human Resources Technology",
+          "dates": "Oct 13\u201315, 2027",
+          "venue": "The Westin Bellevue",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($310\u2013$380/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Bellevue, WA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-new-orleans.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Bellevue, WA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hyatt Regency Bellevue",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/bellagio-las-vegas.webp",
+          "corridorSpec": "Features 70,000 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$358/nt",
+          "summary": "Flagship convention headquarters hotel serving Bellevue.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hilton Bellevue",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/casablanca-hotel-casino-golf-and-spa.webp",
+          "corridorSpec": "Features 60,719 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576",
+          "typicalRate": "$322/nt",
+          "summary": "Flagship convention headquarters hotel serving Bellevue.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Bellevue, WA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/bellevue-el-gaucho-bellevue.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Bellevue, WA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "El Gaucho Bellevue",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/bellevue-ascend-prime-steak-sushi.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Bellevue executive dini",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Ascend Prime Steak & Sushi",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/bellevue-john-howie-steak.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Bellevue executive dining",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {

@@ -1,0 +1,213 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getAllRankingHubs, type RankingHubDefinition } from '../../lib/rankings';
+
+export function getStaticPaths() {
+  return getAllRankingHubs().map((hub) => ({
+    params: { slug: hub.slug },
+    props: { hub },
+  }));
+}
+
+interface Props {
+  hub: RankingHubDefinition;
+}
+
+const { hub } = Astro.props;
+const allHubs = getAllRankingHubs();
+const relatedHubs = allHubs.filter((h) => h.slug !== hub.slug).slice(0, 8);
+const top3 = hub.rows.slice(0, 3);
+const canonicalUrl = `https://cityclick.com/rankings/${hub.slug}/`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ItemList',
+      name: hub.title,
+      url: canonicalUrl,
+      numberOfItems: hub.rows.length,
+      itemListElement: hub.rows.slice(0, 25).map((r) => ({
+        '@type': 'ListItem',
+        position: r.rank,
+        name: `${r.city.name}, ${r.city.stateCode.toUpperCase()} — ${r.primaryMetricValue}`,
+        url: `https://cityclick.com/${r.city.slug}/`,
+      })),
+    },
+    {
+      '@type': 'Dataset',
+      name: hub.title,
+      description: hub.metaDescription,
+      url: canonicalUrl,
+      creator: {
+        '@type': 'Organization',
+        name: 'CityClick',
+        url: 'https://cityclick.com/',
+      },
+      dateModified: '2026-11-28',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: `Which US city ranks #1 for ${hub.shortTitle.toLowerCase()}?`,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: hub.directAnswer,
+          },
+        },
+        {
+          '@type': 'Question',
+          name: `What data sources power the ${hub.shortTitle} ranking?`,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: `${hub.sourceNote} Every figure is compiled directly from official public records with zero subjective polling.`,
+          },
+        },
+      ],
+    },
+  ],
+};
+---
+
+<Layout
+  title={`${hub.shortTitle} [2027 Verified Data]`.slice(0, 58)}
+  description={hub.metaDescription.slice(0, 158)}
+  canonical={canonicalUrl}
+>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <!-- Obsidian Header -->
+  <section class="bg-[#05070B] text-white border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+      <nav class="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">
+        <a href="/" class="hover:text-white transition">Cities</a>
+        <span>/</span>
+        <a href="/rankings/" class="hover:text-white transition">Rankings</a>
+        <span>/</span>
+        <span class="text-white">{hub.shortTitle}</span>
+      </nav>
+      <div class="max-w-4xl space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#0066FF]/20 text-blue-300 border border-[#0066FF]/40">
+            {hub.category}
+          </span>
+          <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/10 text-slate-200 border border-white/15">
+            {hub.rows.length} Verified Cities · Nov 2026 Update
+          </span>
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white">
+          {hub.title}
+        </h1>
+        <!-- AEO Direct Answer Box -->
+        <div class="p-5 rounded-2xl bg-white/[0.06] border border-white/15 text-sm sm:text-base text-slate-200 leading-relaxed">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-400 mb-1.5">
+            Direct Data Answer
+          </div>
+          {hub.directAnswer}
+        </div>
+      </div>
+
+      <!-- Top 3 Podium Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8">
+        {top3.map((r) => (
+          <a
+            href={`/${r.city.slug}/`}
+            class="p-5 rounded-2xl bg-white/[0.05] hover:bg-white/[0.10] border border-white/15 transition flex flex-col justify-between gap-2"
+          >
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-black text-blue-400 uppercase tracking-wider">Rank #{r.rank}</span>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 tabular-nums">
+                Score {r.scores.composite} ({r.scores.grade})
+              </span>
+            </div>
+            <div class="text-lg font-black text-white">
+              {r.city.name}, {r.city.stateCode.toUpperCase()}
+            </div>
+            <div class="flex items-baseline justify-between text-xs text-slate-300 pt-1">
+              <span class="font-extrabold text-white text-base tabular-nums">{r.primaryMetricValue}</span>
+              <span class="tabular-nums">{r.secondaryMetricValue}</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Ranked Table -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
+    <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+      <div class="p-6 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-black text-[#152438]">Complete {hub.rows.length}-City Verified Leaderboard</h2>
+          <p class="text-xs text-slate-500 mt-1">{hub.sourceNote}</p>
+        </div>
+        <a
+          href="/rankings/"
+          class="inline-flex items-center px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold text-[#152438] transition shrink-0"
+        >
+          ← All {allHubs.length} Rankings
+        </a>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-[#F5F5F7] text-[11px] font-extrabold uppercase tracking-wider text-slate-500 border-b border-slate-200">
+              <th class="py-3.5 px-4">Rank</th>
+              <th class="py-3.5 px-4">City</th>
+              <th class="py-3.5 px-4">{hub.metricHeader}</th>
+              <th class="py-3.5 px-4">{hub.secondaryHeader}</th>
+              <th class="py-3.5 px-4">Population</th>
+              <th class="py-3.5 px-4">Median Income</th>
+              <th class="py-3.5 px-4">CityClick Score</th>
+              <th class="py-3.5 px-4 text-right">Dossier</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100 text-sm">
+            {hub.rows.map((r) => (
+              <tr class="hover:bg-blue-50/40 transition">
+                <td class="py-3.5 px-4 font-black text-slate-400 tabular-nums">#{r.rank}</td>
+                <td class="py-3.5 px-4">
+                  <a href={`/${r.city.slug}/`} class="font-extrabold text-[#152438] hover:text-[#0066FF] transition">
+                    {r.city.name}, {r.city.stateCode.toUpperCase()}
+                  </a>
+                  <div class="text-[11px] text-slate-400">{r.city.countyName}</div>
+                </td>
+                <td class="py-3.5 px-4 font-extrabold text-[#0066FF] tabular-nums">{r.primaryMetricValue}</td>
+                <td class="py-3.5 px-4 text-slate-700 font-semibold tabular-nums">{r.secondaryMetricValue}</td>
+                <td class="py-3.5 px-4 text-slate-600 tabular-nums">{r.city.demographics.population.toLocaleString('en-US')}</td>
+                <td class="py-3.5 px-4 text-slate-600 tabular-nums">${r.city.demographics.medianHouseholdIncome.toLocaleString('en-US')}</td>
+                <td class="py-3.5 px-4">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-emerald-50 text-emerald-700 border border-emerald-200 tabular-nums">
+                    {r.scores.composite}/100 · {r.scores.grade}
+                  </span>
+                </td>
+                <td class="py-3.5 px-4 text-right">
+                  <a href={`/${r.city.slug}/`} class="text-xs font-bold text-[#0066FF] hover:underline">
+                    Full Guide →
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Related Ranking Hubs Mesh -->
+    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 space-y-4">
+      <h2 class="text-lg font-black text-[#152438]">More 2027 Verified US City Rankings</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        {relatedHubs.map((rh) => (
+          <a
+            href={`/rankings/${rh.slug}/`}
+            class="p-4 rounded-2xl bg-[#F5F5F7] hover:bg-blue-50 border border-slate-200/80 hover:border-[#0066FF] transition text-xs font-bold text-[#152438] hover:text-[#0066FF]"
+          >
+            {rh.shortTitle} →
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

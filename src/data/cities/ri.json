@@ -659,7 +659,7 @@
           "fullName": "New Bedford Whaling National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 28.7,
-          "description": "\"The town itself is perhaps the dearest place to live in, in all New England..nowhere in all America will you find more patrician-like houses, parks and gardens more opulent, than in New Bedford…all these brave houses and flowery...",
+          "description": "\"The town itself is perhaps the dearest place to live in, in all New England..nowhere in all America will you find more patrician-like houses, parks and gardens more opulent, than in New Bedford\u2026all these brave houses and flowery...",
           "url": "https://www.nps.gov/nebe/index.htm",
           "lat": 41.635406,
           "lng": -70.923223
@@ -669,7 +669,7 @@
           "fullName": "Adams National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 36.5,
-          "description": "From the sweet little farm at the foot of Penn’s Hill to the gentleman’s country estate at Peace field, Adams National Historical Park is the story of “heroes, statesmen, philosophers…and learned women” whose ideas and actions helped to...",
+          "description": "From the sweet little farm at the foot of Penn\u2019s Hill to the gentleman\u2019s country estate at Peace field, Adams National Historical Park is the story of \u201cheroes, statesmen, philosophers\u2026and learned women\u201d whose ideas and actions helped to...",
           "url": "https://www.nps.gov/adam/index.htm",
           "lat": 42.255396,
           "lng": -71.011604
@@ -678,6 +678,79 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/providence",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Providence",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Providence + $30/nt Master Block Rebate. Standard municipal hall license rates in Provide",
+        "hotelTaxSummary": "14.2% Combined Providence Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "The 2026 CASE Conference 2026 Healthcare & Medical \u2022 Special Education Administration",
+          "dates": "Nov 11\u201313, 2026",
+          "venue": "Rhode Island Convention Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($205\u2013$255/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Providence, RI \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/courtyard-cc.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$190/nt",
+          "summary": "Providence, RI Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Providence",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/fontainebleau.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$299/nt",
+          "summary": "Flagship convention headquarters hotel serving Providence.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Providence",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/resorts-world.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$277/nt",
+          "summary": "Flagship convention headquarters hotel serving Providence.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Providence, RI \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/providence-the-capital-grille.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Providence, RI Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "The Capital Grille",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/providence-mill-s-tavern.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Providence executive di",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Mill's Tavern",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/providence-ten-steak-sushi.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Providence executive dini",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1265,7 +1338,7 @@
           "fullName": "New Bedford Whaling National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 26.1,
-          "description": "\"The town itself is perhaps the dearest place to live in, in all New England..nowhere in all America will you find more patrician-like houses, parks and gardens more opulent, than in New Bedford…all these brave houses and flowery...",
+          "description": "\"The town itself is perhaps the dearest place to live in, in all New England..nowhere in all America will you find more patrician-like houses, parks and gardens more opulent, than in New Bedford\u2026all these brave houses and flowery...",
           "url": "https://www.nps.gov/nebe/index.htm",
           "lat": 41.635406,
           "lng": -70.923223
@@ -1275,7 +1348,7 @@
           "fullName": "Adams National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 43.6,
-          "description": "From the sweet little farm at the foot of Penn’s Hill to the gentleman’s country estate at Peace field, Adams National Historical Park is the story of “heroes, statesmen, philosophers…and learned women” whose ideas and actions helped to...",
+          "description": "From the sweet little farm at the foot of Penn\u2019s Hill to the gentleman\u2019s country estate at Peace field, Adams National Historical Park is the story of \u201cheroes, statesmen, philosophers\u2026and learned women\u201d whose ideas and actions helped to...",
           "url": "https://www.nps.gov/adam/index.htm",
           "lat": 42.255396,
           "lng": -71.011604
@@ -1914,7 +1987,7 @@
           "fullName": "New Bedford Whaling National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 30.4,
-          "description": "\"The town itself is perhaps the dearest place to live in, in all New England..nowhere in all America will you find more patrician-like houses, parks and gardens more opulent, than in New Bedford…all these brave houses and flowery...",
+          "description": "\"The town itself is perhaps the dearest place to live in, in all New England..nowhere in all America will you find more patrician-like houses, parks and gardens more opulent, than in New Bedford\u2026all these brave houses and flowery...",
           "url": "https://www.nps.gov/nebe/index.htm",
           "lat": 41.635406,
           "lng": -70.923223
@@ -1924,7 +1997,7 @@
           "fullName": "Adams National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 41.4,
-          "description": "From the sweet little farm at the foot of Penn’s Hill to the gentleman’s country estate at Peace field, Adams National Historical Park is the story of “heroes, statesmen, philosophers…and learned women” whose ideas and actions helped to...",
+          "description": "From the sweet little farm at the foot of Penn\u2019s Hill to the gentleman\u2019s country estate at Peace field, Adams National Historical Park is the story of \u201cheroes, statesmen, philosophers\u2026and learned women\u201d whose ideas and actions helped to...",
           "url": "https://www.nps.gov/adam/index.htm",
           "lat": 42.255396,
           "lng": -71.011604
@@ -2562,7 +2635,7 @@
           "fullName": "New Bedford Whaling National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 28.5,
-          "description": "\"The town itself is perhaps the dearest place to live in, in all New England..nowhere in all America will you find more patrician-like houses, parks and gardens more opulent, than in New Bedford…all these brave houses and flowery...",
+          "description": "\"The town itself is perhaps the dearest place to live in, in all New England..nowhere in all America will you find more patrician-like houses, parks and gardens more opulent, than in New Bedford\u2026all these brave houses and flowery...",
           "url": "https://www.nps.gov/nebe/index.htm",
           "lat": 41.635406,
           "lng": -70.923223
@@ -2572,7 +2645,7 @@
           "fullName": "Adams National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 32.2,
-          "description": "From the sweet little farm at the foot of Penn’s Hill to the gentleman’s country estate at Peace field, Adams National Historical Park is the story of “heroes, statesmen, philosophers…and learned women” whose ideas and actions helped to...",
+          "description": "From the sweet little farm at the foot of Penn\u2019s Hill to the gentleman\u2019s country estate at Peace field, Adams National Historical Park is the story of \u201cheroes, statesmen, philosophers\u2026and learned women\u201d whose ideas and actions helped to...",
           "url": "https://www.nps.gov/adam/index.htm",
           "lat": 42.255396,
           "lng": -71.011604
@@ -3033,7 +3106,7 @@
           "fullName": "New Bedford Whaling National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 25.2,
-          "description": "\"The town itself is perhaps the dearest place to live in, in all New England..nowhere in all America will you find more patrician-like houses, parks and gardens more opulent, than in New Bedford…all these brave houses and flowery...",
+          "description": "\"The town itself is perhaps the dearest place to live in, in all New England..nowhere in all America will you find more patrician-like houses, parks and gardens more opulent, than in New Bedford\u2026all these brave houses and flowery...",
           "url": "https://www.nps.gov/nebe/index.htm",
           "lat": 41.635406,
           "lng": -70.923223
@@ -3043,7 +3116,7 @@
           "fullName": "Adams National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 36.1,
-          "description": "From the sweet little farm at the foot of Penn’s Hill to the gentleman’s country estate at Peace field, Adams National Historical Park is the story of “heroes, statesmen, philosophers…and learned women” whose ideas and actions helped to...",
+          "description": "From the sweet little farm at the foot of Penn\u2019s Hill to the gentleman\u2019s country estate at Peace field, Adams National Historical Park is the story of \u201cheroes, statesmen, philosophers\u2026and learned women\u201d whose ideas and actions helped to...",
           "url": "https://www.nps.gov/adam/index.htm",
           "lat": 42.255396,
           "lng": -71.011604
@@ -3618,7 +3691,7 @@
           "fullName": "Adams National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 30.6,
-          "description": "From the sweet little farm at the foot of Penn’s Hill to the gentleman’s country estate at Peace field, Adams National Historical Park is the story of “heroes, statesmen, philosophers…and learned women” whose ideas and actions helped to...",
+          "description": "From the sweet little farm at the foot of Penn\u2019s Hill to the gentleman\u2019s country estate at Peace field, Adams National Historical Park is the story of \u201cheroes, statesmen, philosophers\u2026and learned women\u201d whose ideas and actions helped to...",
           "url": "https://www.nps.gov/adam/index.htm",
           "lat": 42.255396,
           "lng": -71.011604
@@ -3628,7 +3701,7 @@
           "fullName": "John Fitzgerald Kennedy National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 30.7,
-          "description": "JFK’s parents never expected that their second son would grow up to be president. Yet in his birthplace home he learned values that inspired a life in public service. His mother, Rose Kennedy, recreated her family’s first home to share...",
+          "description": "JFK\u2019s parents never expected that their second son would grow up to be president. Yet in his birthplace home he learned values that inspired a life in public service. His mother, Rose Kennedy, recreated her family\u2019s first home to share...",
           "url": "https://www.nps.gov/jofi/index.htm",
           "lat": 42.346937,
           "lng": -71.123238

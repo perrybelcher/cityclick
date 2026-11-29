@@ -6,7 +6,11 @@ import type { CityRecord } from '../../lib/schema';
 import { ALL_CITIES } from '../../data/catalog';
 import { generateSeoGraph } from '../../lib/seo';
 import { buildFacts } from '../../lib/facts';
+import { computeCityIndex } from '../../lib/city-index';
 import austinDispatches from '../../data/dispatches/tx-austin.json';
+import editorialMap from '../../data/editorial/city-editorial.json';
+const heroGlob = import.meta.glob<{ default: Record<string, string> }>('../../data/enrichment/hero-images.json', { eager: true });
+const KIE_HERO_IMAGES: Record<string, string> = Object.values(heroGlob)[0]?.default ?? {};
 
 export function getStaticPaths() {
   return ALL_CITIES.map((c) => {
@@ -73,7 +77,9 @@ const VERIFIED_VIDEOS: Record<string, CityVideo> = {
 
 const featuredVideo = VERIFIED_VIDEOS[city.slug] ?? null;
 
-const heroImage = HERO_IMAGES_BY_SLUG[city.slug] ?? null;
+const heroImage = KIE_HERO_IMAGES[city.slug] ?? HERO_IMAGES_BY_SLUG[city.slug] ?? null;
+const cityScores = computeCityIndex(city);
+const cityEditorial = (editorialMap as Record<string, { directAnswer?: string; visitTakeaway?: string; liveTakeaway?: string; businessTakeaway?: string }>)[city.slug] ?? null;
 
 const VERIFIED_GALLERIES: Record<string, Array<{ img: string; title: string }>> = {
   'tx/austin': [
@@ -431,35 +437,40 @@ const pageDescription = isLockedAnnArbor
       </div>
 
       <!-- Skyline / Scenic Hero Card -->
-      <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-800 mb-4 sm:mb-6 min-h-[220px] sm:min-h-[330px] flex flex-col justify-between p-5 sm:p-10 text-white">
+      <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-800 bg-[#05070B] mb-4 sm:mb-6 min-h-[210px] sm:min-h-[320px] flex flex-col justify-between p-5 sm:p-10 text-white">
         {heroImage && (
           <img
             src={heroImage}
             alt={`${city.name}, ${city.stateName} Panoramic View`}
             fetchpriority="high"
             decoding="async"
-            class="absolute inset-0 w-full h-full object-cover object-center filter brightness-[0.38] contrast-[1.15] scale-105 transition duration-1000"
+            width="1280"
+            height="720"
+            class="absolute inset-0 w-full h-full object-cover object-center opacity-55"
           />
         )}
         {!heroImage && (
-          <div class="absolute inset-0 bg-gradient-to-br from-[#0F172A] via-[#1E293B] to-[#0B1120]"></div>
+          <div class="absolute inset-0 bg-gradient-to-br from-[#05070B] via-[#0F172A] to-[#0B1120]"></div>
           <div class="absolute inset-0 bg-[radial-gradient(#38BDF8_1px,transparent_1px)] [background-size:28px_28px] opacity-15"></div>
         )}
         <!-- Deep Radial Vignette Overlay -->
-        <div class="absolute inset-0 bg-gradient-to-t from-[#0B1120] via-[#0B1120]/75 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-[#05070B]/70 to-black/25"></div>
 
         <!-- Hero Content -->
         <div class="relative z-10 flex flex-col lg:flex-row lg:items-end justify-between gap-4 sm:gap-6">
           <div class="space-y-2.5 sm:space-y-3 max-w-2xl">
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-white/20 text-white border border-white/30 backdrop-blur-md">
+              <span class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-black/65 text-white border border-white/20">
                 {city.stateName} · USA
               </span>
-              <span class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-blue-500/30 text-blue-200 border border-blue-400/40 backdrop-blur-md">
+              <span class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-blue-950/80 text-blue-200 border border-blue-400/40 tabular-nums">
                 {(city.demographics.population / 1000).toFixed(0)}K Residents
               </span>
+              <span class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-emerald-950/80 text-emerald-200 border border-emerald-400/40 tabular-nums">
+                CityClick Score {cityScores.composite}/100 ({cityScores.grade})
+              </span>
               {city.climateNormals?.peakSummerHighF != null && (
-                <span class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-emerald-500/30 text-emerald-200 border border-emerald-400/40 backdrop-blur-md flex items-center gap-1.5">
+                <span class="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-black/65 text-slate-200 border border-white/20 flex items-center gap-1.5 tabular-nums">
                   <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
                   Avg July High {city.climateNormals.peakSummerHighF}°F
                 </span>
@@ -478,9 +489,9 @@ const pageDescription = isLockedAnnArbor
           <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
             <a
               href={compareHref}
-              class="min-h-[40px] px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl bg-slate-900/80 hover:bg-slate-800 border border-white/20 text-white font-bold text-xs transition backdrop-blur-md flex items-center gap-2 shadow-lg"
+              class="min-h-[40px] px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl bg-[#0066FF] hover:bg-[#0052CC] border border-blue-400/40 text-white font-bold text-xs transition flex items-center gap-2 shadow-lg"
             >
-              <svg class="w-4 h-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
               Compare
             </a>
             <button
@@ -708,15 +719,25 @@ const pageDescription = isLockedAnnArbor
         </div>
       )}
 
-      <!-- THE SHORT ANSWER: Cross-Pillar At-a-Glance Summary (Unhides Housing, Income, Tax & Climate for Fast Skimmers) -->
-      <div class="bg-[#F8FAFC] border border-slate-200/90 rounded-2xl p-4 sm:p-5">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+      <!-- THE SHORT ANSWER: Cross-Pillar At-a-Glance Summary + Kimi K3 Executive Verdict + CityClick Scores -->
+      <div class="bg-[#F5F5F7] border border-slate-200/90 rounded-2xl p-4 sm:p-5 space-y-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
           <div class="flex items-center gap-2">
-            <span class="px-2 py-0.5 rounded-md bg-blue-100 text-[#1D68F2] font-black text-[10px] uppercase tracking-wider">The Short Answer</span>
-            <h2 class="text-xs sm:text-sm font-black text-[#152438]">{city.name}, {city.stateCode.toUpperCase()} Key Takeaways at a Glance</h2>
+            <span class="px-2 py-0.5 rounded-md bg-blue-100 text-[#0066FF] font-black text-[10px] uppercase tracking-wider">The Short Answer</span>
+            <h2 class="text-xs sm:text-sm font-black text-[#152438]">{city.name}, {city.stateCode.toUpperCase()} Executive Summary &amp; CityClick Index</h2>
           </div>
-          <span class="text-[11px] text-slate-400 font-medium">Primary Federal &amp; State Records</span>
+          <div class="flex flex-wrap items-center gap-2 text-[11px] font-bold tabular-nums">
+            <span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800">Composite {cityScores.composite}/100 ({cityScores.grade})</span>
+            <span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700">Affordability {cityScores.affordability}</span>
+            <span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700">Business {cityScores.businessHeadroom}</span>
+            <span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700">Infrastructure {cityScores.infrastructure}</span>
+          </div>
         </div>
+        {cityEditorial?.directAnswer && (
+          <p class="text-xs sm:text-sm text-slate-800 leading-relaxed bg-white rounded-xl p-3.5 border border-slate-200/80">
+            {cityEditorial.directAnswer}
+          </p>
+        )}
         <ul class="grid grid-cols-1 md:grid-cols-3 gap-2.5 sm:gap-4 text-xs text-slate-700 list-disc pl-4">
           <li class="leading-relaxed">
             <strong>Population &amp; income:</strong> {city.demographics.population.toLocaleString('en-US')} residents{city.demographics.popChange2020to2023Pct != null ? ` (${city.demographics.popChange2020to2023Pct > 0 ? '+' : ''}${city.demographics.popChange2020to2023Pct}% since 2020)` : ''} with a ${city.demographics.medianHouseholdIncome.toLocaleString('en-US')} median household income.
@@ -746,6 +767,18 @@ const pageDescription = isLockedAnnArbor
             </li>
           )}
         </ul>
+        <!-- Where This City Ranks & Direct Head-to-Head Links (1-Hop Internal Mesh) -->
+        <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-200/80 text-[11px] font-bold">
+          <span class="text-slate-400 uppercase tracking-wider text-[10px]">Benchmarks:</span>
+          <a href="/rankings/lowest-property-tax-major-cities/" class="px-2.5 py-1 rounded-lg bg-white hover:bg-blue-50 border border-slate-200 text-slate-700 hover:text-[#0066FF] transition">Lowest Property Tax</a>
+          <a href="/rankings/best-cities-for-100k-salary/" class="px-2.5 py-1 rounded-lg bg-white hover:bg-blue-50 border border-slate-200 text-slate-700 hover:text-[#0066FF] transition">$100k Salary Stretch</a>
+          <a href="/rankings/best-overall-cities-to-live-and-build/" class="px-2.5 py-1 rounded-lg bg-white hover:bg-blue-50 border border-slate-200 text-slate-700 hover:text-[#0066FF] transition">CityClick Composite</a>
+          {sidebarCompareOptions.slice(0, 3).map((opt) => (
+            <a href={`/compare/${city.slug.replace('/', '-')}-vs-${opt.slugDash}/`} class="px-2.5 py-1 rounded-lg bg-blue-50/70 hover:bg-blue-100 border border-blue-200/70 text-[#0066FF] transition">
+              vs. {opt.label} →
+            </a>
+          ))}
+        </div>
       </div>
 
       {hasVerifiedDispatches && dispatches && (
@@ -2126,10 +2159,7 @@ const pageDescription = isLockedAnnArbor
     </div>
   </div>
 
-  <!-- Interactive Scripts (Pillars, Multi-Layer Map, Trade Switcher, Local Shortlist) -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" is:inline></script>
-
+  <!-- Interactive Scripts (Pillars, Lazy-Loaded Multi-Layer Map, Trade Switcher, Local Shortlist) -->
   <script is:inline>
     function initCityClick() {
       // 1. The 3 Primary Pillar Switchers
@@ -2224,133 +2254,182 @@ const pageDescription = isLockedAnnArbor
         });
       }
 
-      // 2. Multi-Audience Leaflet Map Initialization
+      // 2. Lazy-Loaded Multi-Audience Leaflet Map Initialization (Zero Pre-LCP Blocking)
       const mapEl = document.getElementById('city-leaflet-map');
-      if (window.L && mapEl) {
-        const centerLat = parseFloat(mapEl.getAttribute('data-lat') || '0');
-        const centerLng = parseFloat(mapEl.getAttribute('data-lng') || '0');
-        const zoom = parseInt(mapEl.getAttribute('data-zoom') || '11', 10);
+      if (mapEl) {
+        let mapBooted = false;
+        let pendingLayer = 'all';
 
-        const map = L.map('city-leaflet-map', {
-          center: [centerLat, centerLng],
-          zoom: zoom,
-          zoomControl: false,
-          scrollWheelZoom: false,
-        });
-        window.cityClickMap = map;
+        function bootLeafletMap() {
+          if (mapBooted) return;
+          mapBooted = true;
 
-        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-          attribution: '&copy; OpenStreetMap contributors',
-          maxZoom: 19,
-        }).addTo(map);
-
-        L.control.zoom({ position: 'topright' }).addTo(map);
-
-        const markerLayer = L.layerGroup().addTo(map);
-        const cityData = JSON.parse(mapEl.getAttribute('data-map-pins') || '{"visiting":[],"living":[],"business":[]}');
-
-        function switchMapLayer(layer) {
-          const btnAll = document.getElementById('map-layer-all');
-          const btnVisiting = document.getElementById('map-layer-visiting');
-          const btnLiving = document.getElementById('map-layer-living');
-          const btnBusiness = document.getElementById('map-layer-business');
-          const statusEl = document.getElementById('map-pin-status');
-          const legendDot = document.getElementById('map-layer-legend-dot');
-          const legendText = document.getElementById('map-layer-legend-text');
-          const pingIndicator = document.getElementById('map-ping-indicator');
-
-          [btnAll, btnVisiting, btnLiving, btnBusiness].forEach((btn) => {
-            if (btn) {
-              btn.className = 'map-layer-btn px-3 py-1.5 rounded-xl transition cursor-pointer text-slate-600 hover:text-slate-900';
-            }
-          });
-
-          markerLayer.clearLayers();
-
-          const places = cityData[layer] || [];
-          let color = '#1D68F2';
-          let label = 'Airport, National Parks & municipal center';
-
-          if (layer === 'all') {
-            color = '#1D68F2';
-            label = 'Airport, National Parks, CMS ER Hospitals, Universities & EV Hubs';
-            if (btnAll) btnAll.className = 'map-layer-btn px-3 py-1.5 rounded-xl transition cursor-pointer bg-[#1D68F2] text-white shadow-xs';
-          } else if (layer === 'living') {
-            color = '#059669';
-            label = 'CMS emergency hospitals & colleges';
-            if (btnLiving) btnLiving.className = 'map-layer-btn px-3 py-1.5 rounded-xl transition cursor-pointer bg-emerald-600 text-white shadow-xs';
-          } else if (layer === 'business') {
-            color = '#7C3AED';
-            label = 'Public EV charging hubs & campus anchors';
-            if (btnBusiness) btnBusiness.className = 'map-layer-btn px-3 py-1.5 rounded-xl transition cursor-pointer bg-purple-600 text-white shadow-xs';
-          } else {
-            if (btnVisiting) btnVisiting.className = 'map-layer-btn px-3 py-1.5 rounded-xl transition cursor-pointer bg-[#1D68F2] text-white shadow-xs';
+          if (!document.querySelector('link[data-leaflet-css]')) {
+            const css = document.createElement('link');
+            css.rel = 'stylesheet';
+            css.setAttribute('data-leaflet-css', '1');
+            css.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+            document.head.appendChild(css);
           }
 
-          if (legendDot) legendDot.style.backgroundColor = color;
-          if (pingIndicator) pingIndicator.style.backgroundColor = color;
-          if (legendText) legendText.innerText = label;
-          if (statusEl) {
-            statusEl.innerText =
-              places.length === 1
-                ? '1 verified place mapped · Click pin'
-                : places.length + ' verified places mapped · Click any pin';
+          function mountMap() {
+            if (!window.L) return;
+            const centerLat = parseFloat(mapEl.getAttribute('data-lat') || '0');
+            const centerLng = parseFloat(mapEl.getAttribute('data-lng') || '0');
+            const zoom = parseInt(mapEl.getAttribute('data-zoom') || '11', 10);
+
+            const map = L.map('city-leaflet-map', {
+              center: [centerLat, centerLng],
+              zoom: zoom,
+              zoomControl: false,
+              scrollWheelZoom: false,
+            });
+            window.cityClickMap = map;
+
+            L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+              attribution: '&copy; OpenStreetMap contributors',
+              maxZoom: 19,
+            }).addTo(map);
+
+            L.control.zoom({ position: 'topright' }).addTo(map);
+
+            const markerLayer = L.layerGroup().addTo(map);
+            const cityData = JSON.parse(mapEl.getAttribute('data-map-pins') || '{"visiting":[],"living":[],"business":[]}');
+
+            function switchMapLayer(layer) {
+              const btnAll = document.getElementById('map-layer-all');
+              const btnVisiting = document.getElementById('map-layer-visiting');
+              const btnLiving = document.getElementById('map-layer-living');
+              const btnBusiness = document.getElementById('map-layer-business');
+              const statusEl = document.getElementById('map-pin-status');
+              const legendDot = document.getElementById('map-layer-legend-dot');
+              const legendText = document.getElementById('map-layer-legend-text');
+              const pingIndicator = document.getElementById('map-ping-indicator');
+
+              [btnAll, btnVisiting, btnLiving, btnBusiness].forEach((btn) => {
+                if (btn) {
+                  btn.className = 'map-layer-btn px-3 py-1.5 rounded-xl transition cursor-pointer text-slate-600 hover:text-slate-900';
+                }
+              });
+
+              markerLayer.clearLayers();
+
+              const places = cityData[layer] || [];
+              let color = '#1D68F2';
+              let label = 'Airport, National Parks & municipal center';
+
+              if (layer === 'all') {
+                color = '#1D68F2';
+                label = 'Airport, National Parks, CMS ER Hospitals, Universities & EV Hubs';
+                if (btnAll) btnAll.className = 'map-layer-btn px-3 py-1.5 rounded-xl transition cursor-pointer bg-[#1D68F2] text-white shadow-xs';
+              } else if (layer === 'living') {
+                color = '#059669';
+                label = 'CMS emergency hospitals & colleges';
+                if (btnLiving) btnLiving.className = 'map-layer-btn px-3 py-1.5 rounded-xl transition cursor-pointer bg-emerald-600 text-white shadow-xs';
+              } else if (layer === 'business') {
+                color = '#7C3AED';
+                label = 'Public EV charging hubs & campus anchors';
+                if (btnBusiness) btnBusiness.className = 'map-layer-btn px-3 py-1.5 rounded-xl transition cursor-pointer bg-purple-600 text-white shadow-xs';
+              } else {
+                if (btnVisiting) btnVisiting.className = 'map-layer-btn px-3 py-1.5 rounded-xl transition cursor-pointer bg-[#1D68F2] text-white shadow-xs';
+              }
+
+              if (legendDot) legendDot.style.backgroundColor = color;
+              if (pingIndicator) pingIndicator.style.backgroundColor = color;
+              if (legendText) legendText.innerText = label;
+              if (statusEl) {
+                statusEl.innerText =
+                  places.length === 1
+                    ? '1 verified place mapped · Click pin'
+                    : places.length + ' verified places mapped · Click any pin';
+              }
+
+              const pinHtml =
+                '<div style="background-color: ' +
+                color +
+                '; width: 14px; height: 14px; border-radius: 50%; border: 3px solid #FFFFFF; box-shadow: 0 0 10px ' +
+                color +
+                'B3;"></div>';
+              const customIcon = L.divIcon({
+                className: 'custom-pin-icon',
+                html: pinHtml,
+                iconSize: [14, 14],
+                iconAnchor: [7, 7],
+              });
+
+              const latLngs = [];
+              places.forEach((place) => {
+                if (typeof place.lat === 'number' && typeof place.lng === 'number') {
+                  latLngs.push([place.lat, place.lng]);
+                  L.marker([place.lat, place.lng], { icon: customIcon })
+                    .bindPopup(
+                      '<div style="font-family: inherit; padding: 4px; min-width: 180px;">' +
+                        '<div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: ' +
+                        color +
+                        ';">' +
+                        place.category +
+                        '</div>' +
+                        '<div style="font-weight: 800; font-size: 13px; color: #152438; margin-top: 2px;">' +
+                        place.name +
+                        '</div>' +
+                        (place.address
+                          ? '<div style="font-size: 11px; color: #64748B; margin-top: 2px;">' + place.address + '</div>'
+                          : '') +
+                      '</div>'
+                    )
+                    .addTo(markerLayer);
+                }
+              });
+
+              if (latLngs.length > 1) {
+                map.fitBounds(latLngs, { padding: [36, 36], maxZoom: 12 });
+              } else if (latLngs.length === 1) {
+                map.setView(latLngs[0], 11);
+              } else {
+                map.setView([centerLat, centerLng], zoom);
+              }
+            }
+
+            switchMapLayer(pendingLayer);
+            window.switchCityMapLayer = switchMapLayer;
           }
 
-          const pinHtml =
-            '<div style="background-color: ' +
-            color +
-            '; width: 14px; height: 14px; border-radius: 50%; border: 3px solid #FFFFFF; box-shadow: 0 0 10px ' +
-            color +
-            'B3;"></div>';
-          const customIcon = L.divIcon({
-            className: 'custom-pin-icon',
-            html: pinHtml,
-            iconSize: [14, 14],
-            iconAnchor: [7, 7],
-          });
-
-          const latLngs = [];
-          places.forEach((place) => {
-            if (typeof place.lat === 'number' && typeof place.lng === 'number') {
-              latLngs.push([place.lat, place.lng]);
-              L.marker([place.lat, place.lng], { icon: customIcon })
-                .bindPopup(
-                  '<div style="font-family: inherit; padding: 4px; min-width: 180px;">' +
-                    '<div style="font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: ' +
-                    color +
-                    ';">' +
-                    place.category +
-                    '</div>' +
-                    '<div style="font-weight: 800; font-size: 13px; color: #152438; margin-top: 2px;">' +
-                    place.name +
-                    '</div>' +
-                    (place.address
-                      ? '<div style="font-size: 11px; color: #64748B; margin-top: 2px;">' + place.address + '</div>'
-                      : '') +
-                  '</div>'
-                )
-                .addTo(markerLayer);
-            }
-          });
-
-          if (latLngs.length > 1) {
-            map.fitBounds(latLngs, { padding: [36, 36], maxZoom: 12 });
-          } else if (latLngs.length === 1) {
-            map.setView(latLngs[0], 11);
+          if (window.L) {
+            mountMap();
           } else {
-            map.setView([centerLat, centerLng], zoom);
+            const sc = document.createElement('script');
+            sc.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+            sc.async = true;
+            sc.onload = mountMap;
+            document.body.appendChild(sc);
           }
         }
 
-        switchMapLayer('all');
+        function requestLayer(layer) {
+          pendingLayer = layer;
+          if (window.switchCityMapLayer) {
+            window.switchCityMapLayer(layer);
+          } else {
+            bootLeafletMap();
+          }
+        }
 
-        document.getElementById('map-layer-all')?.addEventListener('click', () => switchMapLayer('all'));
-        document.getElementById('map-layer-visiting')?.addEventListener('click', () => switchMapLayer('visiting'));
-        document.getElementById('map-layer-living')?.addEventListener('click', () => switchMapLayer('living'));
-        document.getElementById('map-layer-business')?.addEventListener('click', () => switchMapLayer('business'));
+        document.getElementById('map-layer-all')?.addEventListener('click', () => requestLayer('all'));
+        document.getElementById('map-layer-visiting')?.addEventListener('click', () => requestLayer('visiting'));
+        document.getElementById('map-layer-living')?.addEventListener('click', () => requestLayer('living'));
+        document.getElementById('map-layer-business')?.addEventListener('click', () => requestLayer('business'));
 
-        window.switchCityMapLayer = switchMapLayer;
+        if ('IntersectionObserver' in window) {
+          const obs = new IntersectionObserver((entries) => {
+            if (entries.some((e) => e.isIntersecting)) {
+              obs.disconnect();
+              bootLeafletMap();
+            }
+          }, { rootMargin: '450px' });
+          obs.observe(mapEl);
+        } else {
+          window.addEventListener('load', bootLeafletMap, { once: true });
+        }
       }
 
       // 2b. Interactive Salary, Rent & Mortgage Purchasing Power Calculator

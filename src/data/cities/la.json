@@ -648,7 +648,7 @@
           "fullName": "Jean Lafitte National Historical Park and Preserve",
           "designation": "National Historical Park and Preserve",
           "distanceMiles": 20.4,
-          "description": "In Jean Lafitte's day, silver and gold filled a pirate's treasure chest, but today's treasures are people, places, and memories. Discover New Orleans’ rich cultural mix. Learn Cajun traditions from people who live them. Watch an...",
+          "description": "In Jean Lafitte's day, silver and gold filled a pirate's treasure chest, but today's treasures are people, places, and memories. Discover New Orleans\u2019 rich cultural mix. Learn Cajun traditions from people who live them. Watch an...",
           "url": "https://www.nps.gov/jela/index.htm",
           "lat": 29.817399,
           "lng": -90.140224
@@ -657,6 +657,137 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/new-orleans",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "11+ Major Convention & Resort Campuses in New Orleans",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in New Orleans + $30/nt Master Block Rebate. Standard municipal hall license rates in New Or",
+        "hotelInventorySummary": "7,268+ Verified Convention Hotel Keys across 7 HQ Properties",
+        "hotelTaxSummary": "16.2% Combined New Orleans Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work (IATSE Local 39 Stage/Rigging))\"],\"hqAnchorHotelsLabel&"
+      },
+      "shows": [
+        {
+          "name": "NAR NXT, The REALTOR\u00ae Experience 2026 Finance, FinTech & Banking \u2022 Real Estate & Brokerage",
+          "dates": "Nov 2\u201311, 2026",
+          "venue": "Ernest N. Morial Convention Center",
+          "attendance": "15,000+ B2B Attendees",
+          "hotelSurge": "1.9\u00d7 Campus Ring ($330\u2013$380/nt)"
+        },
+        {
+          "name": "75th Annual Tulane Tax Institute 2026 Finance, FinTech & Banking \u2022 Tax Law & Accounting",
+          "dates": "Nov 11\u201313, 2026",
+          "venue": "The Ritz-Carlton, New Orleans",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($260\u2013$320/nt)"
+        },
+        {
+          "name": "The International Workboat Show 2026 Manufacturing & Supply Chain \u2022 Maritime & Commercial Marine",
+          "dates": "Dec 2\u20134, 2026",
+          "venue": "Ernest N. Morial Convention Center",
+          "attendance": "12,000+ B2B Attendees",
+          "hotelSurge": "1.8\u00d7 Campus Ring ($330\u2013$430/nt)"
+        },
+        {
+          "name": "International WorkBoat Show 2026 Automotive, Trucking & Marine",
+          "dates": "December 2\u20134, 2026",
+          "venue": "Ernest N. Morial Convention Center (Halls B\u2013F)",
+          "attendance": "15,000+ Attendees",
+          "hotelSurge": "2.2\u00d7 Campus Ring ($395\u2013$495/nt)"
+        },
+        {
+          "name": "SACSCOC Annual Meeting 2026 Software, Cloud & AI \u2022 Higher Education Accreditation & EdTech",
+          "dates": "Dec 5\u20138, 2026",
+          "venue": "Hyatt Regency New Orleans",
+          "attendance": "4,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($255\u2013$345/nt)"
+        },
+        {
+          "name": "ASH Annual Meeting and Exposition 2026 Healthcare & Medical \u2022 Hematology & Oncology",
+          "dates": "Dec 12\u201314, 2026",
+          "venue": "Ernest N. Morial Convention Center",
+          "attendance": "25,000+ B2B Attendees",
+          "hotelSurge": "2.1\u00d7 Citywide Peak ($370\u2013$420/nt)"
+        },
+        {
+          "name": "Louisiana State Bar Association Midyear Meeting 2027 Finance, FinTech & Banking \u2022 Legal Services & Professiona",
+          "dates": "Jan 14\u201316, 2027",
+          "venue": "Astor Crowne Plaza - French Quarter",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($245\u2013$325/nt)"
+        },
+        {
+          "name": "POWERGEN International 2027 Energy, Solar & Utilities",
+          "dates": "January 2027",
+          "venue": "Ernest N. Morial Convention Center",
+          "attendance": "12,000+ Attendees",
+          "hotelSurge": "1.7\u00d7 Campus Ring ($315\u2013$375/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "New Orleans, LA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-new-orleans-riverside.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$211/nt",
+          "summary": "New Orleans, LA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hilton New Orleans Riverside",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-riverfront-new-orleans.webp",
+          "corridorSpec": "Anchor convention headquarters adjacent to Hall A & the Great Hall.",
+          "typicalRate": "$289/nt",
+          "summary": "Flagship convention headquarters hotel serving New Orleans.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Omni Riverfront Hotel New Orleans",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/marriott-warehouse-arts-nola.webp",
+          "corridorSpec": "Boutique luxury across the boulevard from Halls B\u2013D\u201460-second morning commute.",
+          "typicalRate": "$279/nt",
+          "summary": "Flagship convention headquarters hotel serving New Orleans.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "New Orleans Marriott Warehouse Arts District",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/loews-new-orleans-hotel.webp",
+          "corridorSpec": "Directly faces the mid-campus Morial lobbies\u2014saves 15+ mins walking vs. Canal St hotels.",
+          "typicalRate": "$285/nt",
+          "summary": "Flagship convention headquarters hotel serving New Orleans.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "New Orleans, LA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/emerils-new-orleans.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "New Orleans, LA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Emeril's",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/cochon-new-orleans.webp",
+          "cuisineAndProximity": "Best For: 14\u2013120 Guests (Wine Room & Salon) ($5,500 \u2013 $28,000+) \u2014 E.J. Lagasse's revitalized Warehouse District flagship",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Cochon & Calcasieu Private Events",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/dickie-brennans-steakhouse-nola.webp",
+          "cuisineAndProximity": "Best For: 20\u2013180 Guests (Dedicated Calcasieu Lofts) ($4,000 \u2013 $22,000+) \u2014 Donald Link's dedicated upstairs exposed-brick",
+          "priceTier": "$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1284,6 +1415,86 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/baton-rouge",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Baton Rouge",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Baton Rouge + $30/nt Master Block Rebate. Standard municipal hall license rates in Baton",
+        "hotelTaxSummary": "13.5% Combined Baton Rouge Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Animeverse Fest 2026 Software, Cloud & AI \u2022 Media, Gaming & Digital Entertainment",
+          "dates": "Nov 21\u201322, 2026",
+          "venue": "Raising Cane's River Center",
+          "attendance": "2,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($195\u2013$255/nt)"
+        },
+        {
+          "name": "Louisiana IT Symposium 2027 Software, Cloud & AI \u2022 IT Infrastructure & Cybersecurity",
+          "dates": "Oct 14\u201314, 2027",
+          "venue": "Raising Cane's River Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($180\u2013$260/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Baton Rouge, LA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/nugget-casino-resort.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Baton Rouge, LA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Courtyard by Marriott Baton Rouge",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-miami.webp",
+          "corridorSpec": "Features 6,500 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Flagship convention headquarters hotel serving Baton Rouge.",
+          "gsaPerDiemCap": "-->"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Baton Rouge",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-la-costa-resort-and-spa-carlsbad.webp",
+          "corridorSpec": "Features 3,200 sq. ft. of meeting space; resort/destination fees waived via Conventions.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Flagship convention headquarters hotel serving Baton Rouge.",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Baton Rouge, LA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/baton-rouge-supper-club-br.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Baton Rouge, LA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Supper Club BR",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/baton-rouge-stab-s-steak-and-seafood-central.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Baton Rouge executive d",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Stab's Steak and Seafood Central",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/baton-rouge-fleming-s-prime-steakhouse-wine-bar.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Baton Rouge executive din",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -1905,6 +2116,78 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Conventions.com Municipal CVB & U.S. GSA FY2027 Per Diem Intelligence",
+      "sourceUrl": "https://conventions.com/cities/shreveport",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "2+ Major Convention & Resort Campuses in Shreveport",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Shreveport + $30/nt Master Block Rebate. Standard municipal hall license rates in Shrevep",
+        "hotelInventorySummary": "311+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "13.5% Combined Shreveport Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Louisiana Municipal Association Annual Convention 2027 Finance, FinTech & Banking \u2022 Government & Public Sector",
+          "dates": "Jul 29\u201331, 2027",
+          "venue": "Hilton Shreveport",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($195\u2013$255/nt)"
+        },
+        {
+          "name": "Gulf South Compression Conference 2027 Manufacturing & Supply Chain \u2022 Natural Gas Compression",
+          "dates": "Aug 3\u20135, 2027",
+          "venue": "Shreveport Convention Center",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($160\u2013$210/nt)"
+        },
+        {
+          "name": "Gulf South Gas Measurement Society Annual School 2027 Manufacturing & Supply Chain \u2022 Oil & Gas Measurement and",
+          "dates": "Sep 13\u201316, 2027",
+          "venue": "Hilton Shreveport",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($180\u2013$270/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Shreveport, LA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hilton-austin-downtown.webp",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$157/nt",
+          "summary": "Shreveport, LA Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Shreveport, LA \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/shreveport-the-prime-rib.webp",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Shreveport, LA Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "The Prime Rib",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/shreveport-superior-s-steakhouse.webp",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $24,000+ F&B Min) \u2014 Verified Shreveport executive di",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        },
+        {
+          "name": "Superior's Steakhouse",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/shreveport-the-mabry-house.webp",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $30,000+ F&B Min) \u2014 Verified Shreveport executive dini",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group buyout rooms available.",
+          "reservationTip": "Book 30\u201360 days pre-show for group rooms"
+        }
+      ]
     }
   },
   {
@@ -3605,7 +3888,7 @@
           "fullName": "Jean Lafitte National Historical Park and Preserve",
           "designation": "National Historical Park and Preserve",
           "distanceMiles": 15.0,
-          "description": "In Jean Lafitte's day, silver and gold filled a pirate's treasure chest, but today's treasures are people, places, and memories. Discover New Orleans’ rich cultural mix. Learn Cajun traditions from people who live them. Watch an...",
+          "description": "In Jean Lafitte's day, silver and gold filled a pirate's treasure chest, but today's treasures are people, places, and memories. Discover New Orleans\u2019 rich cultural mix. Learn Cajun traditions from people who live them. Watch an...",
           "url": "https://www.nps.gov/jela/index.htm",
           "lat": 29.817399,
           "lng": -90.140224
@@ -5906,7 +6189,7 @@
           "fullName": "Jean Lafitte National Historical Park and Preserve",
           "designation": "National Historical Park and Preserve",
           "distanceMiles": 37.9,
-          "description": "In Jean Lafitte's day, silver and gold filled a pirate's treasure chest, but today's treasures are people, places, and memories. Discover New Orleans’ rich cultural mix. Learn Cajun traditions from people who live them. Watch an...",
+          "description": "In Jean Lafitte's day, silver and gold filled a pirate's treasure chest, but today's treasures are people, places, and memories. Discover New Orleans\u2019 rich cultural mix. Learn Cajun traditions from people who live them. Watch an...",
           "url": "https://www.nps.gov/jela/index.htm",
           "lat": 29.817399,
           "lng": -90.140224
@@ -6958,7 +7241,7 @@
           "fullName": "Jean Lafitte National Historical Park and Preserve",
           "designation": "National Historical Park and Preserve",
           "distanceMiles": 39.0,
-          "description": "In Jean Lafitte's day, silver and gold filled a pirate's treasure chest, but today's treasures are people, places, and memories. Discover New Orleans’ rich cultural mix. Learn Cajun traditions from people who live them. Watch an...",
+          "description": "In Jean Lafitte's day, silver and gold filled a pirate's treasure chest, but today's treasures are people, places, and memories. Discover New Orleans\u2019 rich cultural mix. Learn Cajun traditions from people who live them. Watch an...",
           "url": "https://www.nps.gov/jela/index.htm",
           "lat": 29.817399,
           "lng": -90.140224
