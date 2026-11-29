@@ -1,0 +1,50 @@
+{
+  "slug": "cityclick",
+  "updated_at": "2026-11-29T00:00:50-06:00",
+  "rival_1": "mapquest.com",
+  "rivals": [
+    "mapquest.com",
+    "bestplaces.net",
+    "city-data.com"
+  ],
+  "rival_gap_score": 100.0,
+  "teardown": {
+    "rival_domain": "mapquest.com",
+    "why_rival_wins_today": [
+      "Legacy 25+ year navigational brand moat with automated GeoCoordinates/City entity schema pulling default map pack attention.",
+      "High default transactional intent capture for directions, yielding Rank 24 on 'san francisco in california' (1,000,000 search volume)."
+    ],
+    "how_we_make_them_obsolete": [
+      "Exploit MapQuest's total lack of tabular comparison (0 tables) and absent FAQ blocks by deploying structured AEO neighborhood & transit summary matrices above the fold.",
+      "Provide an instant interactive cost-of-living and transit commute matrix that solves multi-intent research beyond static point-to-point driving directions."
+    ],
+    "estimated_usefulness_score_us": 62,
+    "estimated_usefulness_score_rival": 74
+  },
+  "history": [
+    {
+      "date": "2026-11-27",
+      "rival_1": "mapquest.com",
+      "rival_gap_score": 100.0,
+      "us_usefulness": 62,
+      "rival_usefulness": 80,
+      "fleet_rank": 17
+    },
+    {
+      "date": "2026-11-28",
+      "rival_1": "mapquest.com",
+      "rival_gap_score": 100.0,
+      "us_usefulness": 62,
+      "rival_usefulness": 78,
+      "fleet_rank": 17
+    },
+    {
+      "date": "2026-11-29",
+      "rival_1": "mapquest.com",
+      "rival_gap_score": 100.0,
+      "us_usefulness": 62,
+      "rival_usefulness": 74,
+      "fleet_rank": 16
+    }
+  ]
+}

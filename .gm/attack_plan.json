@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-29",
+  "slug": "cityclick",
+  "generated_at": "2026-11-29T00:00:50-06:00",
+  "mode": "gemini_flash",
+  "fleet_rank": 16,
+  "status_tier": "CHALLENGER",
+  "strikes": [
+    {
+      "url": "https://cityclick.com/ca/san-francisco",
+      "element": "sf_overview_matrix_and_aeo_faq",
+      "specialist": "seo-aeo-expert",
+      "rival_gap_closed": "MapQuest has 0 tables and has_faq_block: false on /san-francisco-ca-282039201; we provide instant tabular utility and direct LLM-extractable answers.",
+      "action_summary": "Inject an above-the-fold San Francisco Snapshot comparison table (districts, median rent, transit scores, top attractions) alongside a 4-question direct-answer FAQ block with valid schema.org/FAQPage markup.",
+      "hypothesis": "Keyword 'san francisco in california' will jump from Pos 64 to Top 35 within 14 days due to improved query intent resolution and featured snippet capture.",
+      "rollback_plan": "git revert commit_sf_overview_matrix && restore prior /ca/san-francisco template",
+      "tier": 1,
+      "lock_status": "UNLOCKED"
+    },
+    {
+      "url": "https://cityclick.com/ca/san-francisco",
+      "element": "sf_neighborhood_transit_calculator",
+      "specialist": "synthetic-ux-tester",
+      "rival_gap_closed": "MapQuest offers only 1 generic routing interactive input; we offer a lightweight, zero-login SF neighborhood commute and cost estimator.",
+      "action_summary": "Add a client-side JavaScript commute & neighborhood vibe matcher widget directly beneath the H1, letting searchers filter SF zones by commute time and lifestyle preference.",
+      "hypothesis": "Dwell time on /ca/san-francisco will increase by +35% and reduce bounce rate by 18% over 14 days, improving secondary search rankings.",
+      "rollback_plan": "git revert commit_sf_transit_widget",
+      "tier": 1,
+      "lock_status": "UNLOCKED"
+    }
+  ],
+  "growth_lesson_to_share": "When challenging legacy navigation giants like MapQuest, do not fight them on turn-by-turn routing\u2014beat them on comprehensive tabular neighborhood data and structured AEO answers that their map templates physically cannot render."
+}

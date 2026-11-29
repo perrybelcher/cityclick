@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-28",
+  "slug": "cityclick",
+  "executed_at": "2026-11-28T01:17:04-06:00",
+  "dry_run": false,
+  "shipped_count": 0,
+  "dispatch_ready_count": 2,
+  "items": [
+    {
+      "schema": "pm.dispatch.v1",
+      "url": "https://cityclick.com/ca/san-francisco",
+      "element": "sf_aeo_summary_and_transit_matrix",
+      "specialist": "seo-aeo-expert",
+      "http": 308,
+      "money_changes_allowed": false,
+      "action_summary": "Inject a 50-word direct-answer definition block ('San Francisco in California is...') alongside a 5-column transit/neighborhood data comparison table and FAQPage JSON-LD schema.",
+      "hypothesis": "SERP position moves from 64 to Top 30 within 14 days by capturing featured snippet / AI Overview citations for 'san francisco in california'.",
+      "rival_gap_closed": "MapQuest rank 24 vs our rank 64 on 'san francisco in california'; closes schema depth and zero-table gap.",
+      "rollback_plan": "git revert commit_sf_aeo_summary_and_transit_matrix; restore previous static layout.",
+      "result": "LOCK_VERIFIED_DISPATCH_READY"
+    },
+    {
+      "schema": "pm.dispatch.v1",
+      "url": "https://cityclick.com/ca/san-francisco",
+      "element": "sf_commute_cost_estimator",
+      "specialist": "landing-page-larry",
+      "http": 308,
+      "money_changes_allowed": false,
+      "action_summary": "Add a client-side JavaScript commute & neighborhood affordability calculator above the fold with zero layout shift and instant outputs.",
+      "hypothesis": "Increases average page session duration by +35% and drops bounce rate by 15% over a 14-day tracking window.",
+      "rival_gap_closed": "MapQuest's static route widget vs our interactive local cost & commute decision engine.",
+      "rollback_plan": "git revert commit_sf_commute_cost_estimator; remove DOM mount point.",
+      "result": "LOCK_VERIFIED_DISPATCH_READY"
+    }
+  ]
+}
