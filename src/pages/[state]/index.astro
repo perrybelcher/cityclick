@@ -115,9 +115,14 @@ const stateJsonLd = {
               : `Ranked deterministically from U.S. Census ACS, ZBP, OurAirports, CMS, and NREL data.`}
           </p>
         </div>
-        <a href="/rankings/" class="inline-flex items-center px-4 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-xs font-bold text-[#0066FF] transition shrink-0">
-          Explore National Rankings →
-        </a>
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <a href={`/${stateCode}/cost-of-living/`} class="inline-flex items-center px-4 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-xs font-bold text-emerald-800 border border-emerald-200 transition">
+            {stateName} Cost of Living &amp; Taxes →
+          </a>
+          <a href="/rankings/" class="inline-flex items-center px-4 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-xs font-bold text-[#0066FF] transition">
+            Explore National Rankings →
+          </a>
+        </div>
       </div>
       <div class="overflow-x-auto">
         <table class="w-full text-left border-collapse">

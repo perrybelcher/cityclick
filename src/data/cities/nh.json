@@ -598,7 +598,7 @@
           "fullName": "Lowell National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 24.3,
-          "description": "Lowell’s water-powered textile mills catapulted the nation - including immigrant families and early female factory workers - into an uncertain new industrial era. Nearly 200 years later, the changes that began here still reverberate in...",
+          "description": "Lowell\u2019s water-powered textile mills catapulted the nation - including immigrant families and early female factory workers - into an uncertain new industrial era. Nearly 200 years later, the changes that began here still reverberate in...",
           "url": "https://www.nps.gov/lowe/index.htm",
           "lat": 42.645537,
           "lng": -71.315887
@@ -638,7 +638,7 @@
           "fullName": "Longfellow House Washington's Headquarters National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 45.0,
-          "description": "Longfellow House-Washington's Headquarters National Historic Site preserves a remarkable Georgian house whose occupants shaped our nation. It was a site of colonial enslavement and community activism, George Washington’s first long-term...",
+          "description": "Longfellow House-Washington's Headquarters National Historic Site preserves a remarkable Georgian house whose occupants shaped our nation. It was a site of colonial enslavement and community activism, George Washington\u2019s first long-term...",
           "url": "https://www.nps.gov/long/index.htm",
           "lat": 42.376989,
           "lng": -71.12637
@@ -647,6 +647,53 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/manchester",
+      "retrieved": "2026-11-29",
+      "spec": {
+        "campusesSummary": "Manchester hosts 1+ major convention and resort campus serving large-scale events.",
+        "hallLicenseRate": "Municipal Standard hall licensing runs $0.34\u2013$0.52 per net sq. ft.; qualifying promoters may apply our 100%",
+        "subventionRule": "With 1,500+ peak room nights in Manchester, hall license support can reach 50%\u2013100%, plus a $30/nt master-block rebate; standard municipal hall license rates in Manches",
+        "hotelTaxSummary": "Manchester lodging carries a 14.2% combined hotel occupancy and tourism assessment, and con",
+        "laborSummary": "GSC floor labor is $118\u2013$177/hr versus the $31.40/hr BLS wage, equal to a 3.8\u00d7 markup; union jurisdiction applies with signed decorator and rigging rules"
+      },
+      "shows": [
+        {
+          "name": "New Hampshire Municipal Association Annual Conference 2026 Construction & Trades \u2022 Public Sector Management",
+          "dates": "Nov 18\u201319, 2026",
+          "venue": "Doubletree by Hilton Expo Center",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($180\u2013$270/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Manchester, NH \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "CityClick.com planning hub for Trade Shows, Venues, Cities, Hotels, Industries, Calculators, AI Planner and Event Management; +$30/Nt Saved; Sign in; List",
+          "typicalRate": "$157/nt",
+          "summary": "Flagship convention campus and exhibition corridor profile for Manchester, NH.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/caesars-windsor-hotel-and-casino.webp"
+        },
+        {
+          "name": "Courtyard by Marriott Manchester",
+          "corridorSpec": "Offers 6,500 sq. ft. of meeting space; resort/destination fees waived through the CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Primary host property for Manchester events.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-shoreham-hotel-washington-d-c.webp"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Manchester",
+          "corridorSpec": "Includes 3,200 sq. ft. of meeting space; resort/destination fees waived through the CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Primary host property for Manchester events.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-wigwam.webp"
+        }
+      ]
     }
   },
   {
@@ -1229,7 +1276,7 @@
           "fullName": "Lowell National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 11.4,
-          "description": "Lowell’s water-powered textile mills catapulted the nation - including immigrant families and early female factory workers - into an uncertain new industrial era. Nearly 200 years later, the changes that began here still reverberate in...",
+          "description": "Lowell\u2019s water-powered textile mills catapulted the nation - including immigrant families and early female factory workers - into an uncertain new industrial era. Nearly 200 years later, the changes that began here still reverberate in...",
           "url": "https://www.nps.gov/lowe/index.htm",
           "lat": 42.645537,
           "lng": -71.315887
@@ -1259,7 +1306,7 @@
           "fullName": "Longfellow House Washington's Headquarters National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 31.7,
-          "description": "Longfellow House-Washington's Headquarters National Historic Site preserves a remarkable Georgian house whose occupants shaped our nation. It was a site of colonial enslavement and community activism, George Washington’s first long-term...",
+          "description": "Longfellow House-Washington's Headquarters National Historic Site preserves a remarkable Georgian house whose occupants shaped our nation. It was a site of colonial enslavement and community activism, George Washington\u2019s first long-term...",
           "url": "https://www.nps.gov/long/index.htm",
           "lat": 42.376989,
           "lng": -71.12637
@@ -1269,7 +1316,7 @@
           "fullName": "John Fitzgerald Kennedy National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 33.5,
-          "description": "JFK’s parents never expected that their second son would grow up to be president. Yet in his birthplace home he learned values that inspired a life in public service. His mother, Rose Kennedy, recreated her family’s first home to share...",
+          "description": "JFK\u2019s parents never expected that their second son would grow up to be president. Yet in his birthplace home he learned values that inspired a life in public service. His mother, Rose Kennedy, recreated her family\u2019s first home to share...",
           "url": "https://www.nps.gov/jofi/index.htm",
           "lat": 42.346937,
           "lng": -71.123238
@@ -1278,6 +1325,60 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/nashua",
+      "retrieved": "2026-11-29",
+      "spec": {
+        "campusesSummary": "Nashua is home to 1+ leading convention and resort campus destination",
+        "hallLicenseRate": "Municipal Standard hall licensing runs $0.34\u2013$0.52 per net sq. ft.; organizers booking through our 100%",
+        "subventionRule": "Qualifying programs with 1,500+ peak room nights in Nashua may receive 50%\u2013100% hall license relief plus a $30/nt master block rebate; typical municipal hall license pricing in Nashua aver",
+        "hotelTaxSummary": "Nashua applies a 14.2% combined hotel occupancy and tourism assessment, and con",
+        "laborSummary": "GSC floor labor is billed at $118\u2013$177/hr compared with the $31.40/hr BLS wage, a 3.8\u00d7 markup, under union jurisdiction with signed decorator and rigging rules in effect"
+      },
+      "shows": [
+        {
+          "name": "New Hampshire Society of Association Executives Annual Conference 2027 Finance, FinTech & Banking \u2022 Associatio",
+          "dates": "Jan 21\u201321, 2027",
+          "venue": "Apex Conference Center",
+          "attendance": "500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($245\u2013$315/nt)"
+        },
+        {
+          "name": "New Hampshire Tech Alliance Innovation Summit 2027 Software, Cloud & AI \u2022 Regional Tech Ecosystem & Entreprene",
+          "dates": "Jun 9\u201310, 2027",
+          "venue": "Apex Conference Center",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($230\u2013$290/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Nashua, US \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "CityClick.com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List",
+          "typicalRate": "$190/nt",
+          "summary": "Nashua, US flagship convention campus and exhibition corridor",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-palazzo.webp"
+        },
+        {
+          "name": "Courtyard by Marriott Nashua",
+          "corridorSpec": "Offers 6,500 sq. ft. of meeting space; resort/destination fees waived through the CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$299/nt",
+          "summary": "Primary host property for the Nashua market.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-broadmoor.webp"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Nashua",
+          "corridorSpec": "Offers 3,200 sq. ft. of meeting space; resort/destination fees waived through the CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$277/nt",
+          "summary": "Primary host property for the Nashua market.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-birmingham-hotel.webp"
+        }
+      ]
     }
   },
   {
@@ -1824,7 +1925,7 @@
           "fullName": "Lowell National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 42.4,
-          "description": "Lowell’s water-powered textile mills catapulted the nation - including immigrant families and early female factory workers - into an uncertain new industrial era. Nearly 200 years later, the changes that began here still reverberate in...",
+          "description": "Lowell\u2019s water-powered textile mills catapulted the nation - including immigrant families and early female factory workers - into an uncertain new industrial era. Nearly 200 years later, the changes that began here still reverberate in...",
           "url": "https://www.nps.gov/lowe/index.htm",
           "lat": 42.645537,
           "lng": -71.315887
@@ -2344,7 +2445,7 @@
           "fullName": "Lowell National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 48.3,
-          "description": "Lowell’s water-powered textile mills catapulted the nation - including immigrant families and early female factory workers - into an uncertain new industrial era. Nearly 200 years later, the changes that began here still reverberate in...",
+          "description": "Lowell\u2019s water-powered textile mills catapulted the nation - including immigrant families and early female factory workers - into an uncertain new industrial era. Nearly 200 years later, the changes that began here still reverberate in...",
           "url": "https://www.nps.gov/lowe/index.htm",
           "lat": 42.645537,
           "lng": -71.315887
@@ -2862,7 +2963,7 @@
           "fullName": "Lowell National Historical Park",
           "designation": "National Historical Park",
           "distanceMiles": 43.3,
-          "description": "Lowell’s water-powered textile mills catapulted the nation - including immigrant families and early female factory workers - into an uncertain new industrial era. Nearly 200 years later, the changes that began here still reverberate in...",
+          "description": "Lowell\u2019s water-powered textile mills catapulted the nation - including immigrant families and early female factory workers - into an uncertain new industrial era. Nearly 200 years later, the changes that began here still reverberate in...",
           "url": "https://www.nps.gov/lowe/index.htm",
           "lat": 42.645537,
           "lng": -71.315887

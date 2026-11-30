@@ -3022,6 +3022,74 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/kearney",
+      "retrieved": "2026-11-29",
+      "spec": {
+        "campusesSummary": "Kearney offers 2+ major convention and resort campuses",
+        "hallLicenseRate": "Municipal Standard hall licensing runs $0.34\u2013$0.52 per net sq. ft.; promoters using our 100%",
+        "subventionRule": "With 1,500+ peak room nights in Kearney, hall license subvention reaches 50%\u2013100%, plus a $30/nt master block rebate; standard municipal hall license rates in Kearney av",
+        "hotelTaxSummary": "Kearney\u2019s combined hotel occupancy and tourism assessment totals 13.5%, and con",
+        "laborSummary": "GSC floor labor is $118\u2013$177/hr compared with the $31.40/hr BLS wage, a 3.8\u00d7 markup, in a Right-to-Work State with exhibitor-friendly self-install; hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Nebraska Cattlemen's Classic Fall Classic 2026 Manufacturing & Supply Chain \u2022 Livestock & Animal Health",
+          "dates": "Nov 7\u20138, 2026",
+          "venue": "Buffalo County Exposition Center/Ag Pavilion/Exhibit Building",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($165\u2013$215/nt)"
+        },
+        {
+          "name": "Gateway Farm Expo 2026 Manufacturing & Supply Chain \u2022 Agriculture & Farming Equipment",
+          "dates": "Nov 18\u201319, 2026",
+          "venue": "Buffalo County Exposition Center/Ag Pavilion/Exhibit Building",
+          "attendance": "4,500+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($195\u2013$255/nt)"
+        },
+        {
+          "name": "NASB/NCSA Joint Conference 2026 Education & Government \u2022 K-12 Administration",
+          "dates": "Nov 18\u201320, 2026",
+          "venue": "Younes Convention Center",
+          "attendance": "1,100+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($195\u2013$255/nt)"
+        },
+        {
+          "name": "NSEA Delegate Assembly 2027 Education & Government \u2022 Teacher Union & Advocacy",
+          "dates": "Apr 23\u201324, 2027",
+          "venue": "Younes Convention Center",
+          "attendance": "650+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($195\u2013$295/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Kearney, NE \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "CityClick.com covers trade shows, venues, cities, hotels, industries, calculators, AI planner and event management; +$30/Nt saved, 0 sign-in list",
+          "typicalRate": "$157/nt",
+          "summary": "Flagship convention campus and exhibition corridor for Kearney, NE",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/austin-proper-hotel.webp"
+        },
+        {
+          "name": "Courtyard by Marriott Kearney",
+          "corridorSpec": "Offers 6,500 sq. ft. of meeting space, with resort/destination fees waived through the CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Primary headquarters hotel for Kearney events",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/jw-marriott-austin.webp"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Kearney",
+          "corridorSpec": "Includes 3,200 sq. ft. of meeting space, with resort/destination fees waived through the CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Primary headquarters hotel for Kearney events",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/marriott-marquis-houston.webp"
+        }
+      ]
     }
   },
   {

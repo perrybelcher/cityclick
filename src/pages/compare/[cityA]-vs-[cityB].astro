@@ -7,6 +7,8 @@ import { CERTIFIED_FLAGSHIP_SET, CERTIFIED_FLAGSHIP_SLUGS } from '../../config/f
 import { TOP_COMPARE_PAIR_SET } from '../../config/compare-pairs';
 import { getCityBySlug } from '../../data/catalog';
 import { computeCityIndex } from '../../lib/city-index';
+const compareEdGlob = import.meta.glob<{ default: Record<string, string> }>('../../data/editorial/compare-editorial.json', { eager: true });
+const COMPARE_VERDICTS: Record<string, string> = Object.values(compareEdGlob)[0]?.default ?? {};
 
 Astro.response.headers.set('Cache-Control', 'public, s-maxage=86400, stale-while-revalidate=604800');
 
@@ -231,6 +233,12 @@ const compareJsonLd = {
         <h1 class="text-3xl sm:text-4xl font-black text-[#152438] tracking-tight">
           {recordA.name}, {recordA.stateCode.toUpperCase()} vs {recordB.name}, {recordB.stateCode.toUpperCase()}
         </h1>
+        {(COMPARE_VERDICTS[pairKey] || COMPARE_VERDICTS[`${recordB.slug.replace('/', '-')}-vs-${recordA.slug.replace('/', '-')}`]) && (
+          <div class="mt-4 p-4 sm:p-5 rounded-2xl bg-white border border-blue-200/90 shadow-2xs text-sm text-slate-800 leading-relaxed">
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#0066FF] mb-1">2027 Direct Comparison Verdict</div>
+            {COMPARE_VERDICTS[pairKey] || COMPARE_VERDICTS[`${recordB.slug.replace('/', '-')}-vs-${recordA.slug.replace('/', '-')}`]}
+          </div>
+        )}
         <p class="text-sm text-slate-600 mt-2">
           Side-by-side comparison of primary-sourced Census demographics, housing costs, and local sales-tax rates. Only metrics verified on both city records are compared.
         </p>

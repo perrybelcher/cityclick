@@ -1,0 +1,181 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { ALL_CITIES } from '../../data/catalog';
+import { computeCityIndex } from '../../lib/city-index';
+
+export async function getStaticPaths() {
+  const statesMap: Record<string, { stateCode: string; stateName: string; cities: typeof ALL_CITIES }> = {};
+  for (const city of ALL_CITIES) {
+    const code = city.stateCode.toLowerCase();
+    if (!statesMap[code]) {
+      statesMap[code] = { stateCode: code, stateName: city.stateName, cities: [] };
+    }
+    statesMap[code].cities.push(city);
+  }
+  return Object.values(statesMap).map((st) => ({
+    params: { state: st.stateCode },
+    props: st,
+  }));
+}
+
+const { stateCode, stateName, cities } = Astro.props;
+const scored = cities.map((c) => ({ city: c, scores: computeCityIndex(c) }));
+
+const byLowestHome = [...scored]
+  .filter((x) => x.city.housingAndTaxes?.medianHomeValue != null)
+  .sort((a, b) => a.city.housingAndTaxes!.medianHomeValue! - b.city.housingAndTaxes!.medianHomeValue!);
+
+const byLowestTax = [...scored]
+  .filter((x) => x.city.housingAndTaxes?.effectivePropertyTaxRatePct != null && x.city.housingAndTaxes.effectivePropertyTaxRatePct > 0)
+  .sort((a, b) => a.city.housingAndTaxes!.effectivePropertyTaxRatePct! - b.city.housingAndTaxes!.effectivePropertyTaxRatePct!);
+
+const byAffordability = [...scored].sort((a, b) => b.scores.affordability - a.scores.affordability);
+
+const cheapestCity = byLowestHome[0];
+const lowestTaxCity = byLowestTax[0];
+const avgHome = byLowestHome.length
+  ? Math.round(byLowestHome.reduce((acc, x) => acc + (x.city.housingAndTaxes?.medianHomeValue ?? 0), 0) / byLowestHome.length)
+  : null;
+const avgRent = scored.filter((x) => x.city.housingAndTaxes?.medianGrossRent != null).length
+  ? Math.round(
+      scored.reduce((acc, x) => acc + (x.city.housingAndTaxes?.medianGrossRent ?? 0), 0) /
+        scored.filter((x) => x.city.housingAndTaxes?.medianGrossRent != null).length
+    )
+  : null;
+
+const canonicalUrl = `https://cityclick.com/${stateCode}/cost-of-living/`;
+const pageTitle = `${stateName} Cost of Living & Property Taxes [2027 Data]`.slice(0, 58);
+const pageDesc = cheapestCity
+  ? `Compare 2027 cost of living across ${cities.length} ${stateName} cities. Most affordable median home: ${cheapestCity.city.name} ($${cheapestCity.city.housingAndTaxes?.medianHomeValue?.toLocaleString('en-US')}).`
+  : `Compare verified 2027 Census housing values, gross rents, and effective property tax rates across ${cities.length} ${stateName} cities.`;
+
+const directAnswer = cheapestCity && lowestTaxCity
+  ? `Across ${cities.length} verified municipalities in ${stateName}, ${cheapestCity.city.name} posts the lowest median home value at $${cheapestCity.city.housingAndTaxes?.medianHomeValue?.toLocaleString('en-US')}, while ${lowestTaxCity.city.name} records the lowest effective property tax rate at ${lowestTaxCity.city.housingAndTaxes?.effectivePropertyTaxRatePct}%. State catalog averages sit at ${avgHome ? `$${avgHome.toLocaleString('en-US')}` : 'N/A'} for homes and ${avgRent ? `$${avgRent.toLocaleString('en-US')}/mo` : 'N/A'} for rent.`
+  : `Verified 2027 U.S. Census ACS housing, rent, income, and effective property tax benchmarks across ${cities.length} ${stateName} cities.`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ItemList',
+      name: `${stateName} Cost of Living & Most Affordable Cities (2027)`,
+      url: canonicalUrl,
+      numberOfItems: byAffordability.length,
+      itemListElement: byAffordability.slice(0, 20).map((x, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        name: `${x.city.name}, ${stateCode.toUpperCase()} — Affordability Score ${x.scores.affordability}/100`,
+        url: `https://cityclick.com/${x.city.slug}/`,
+      })),
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: `What is the cheapest city to buy a home in ${stateName}?`,
+          acceptedAnswer: { '@type': 'Answer', text: directAnswer },
+        },
+        {
+          '@type': 'Question',
+          name: `Which ${stateName} city has the lowest effective property tax rate?`,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: lowestTaxCity
+              ? `${lowestTaxCity.city.name} has the lowest verified effective property tax rate in our ${stateName} Census ACS dataset at ${lowestTaxCity.city.housingAndTaxes?.effectivePropertyTaxRatePct}%.`
+              : `Effective property tax rates are computed from U.S. Census ACS tables B25103 and B25077.`,
+          },
+        },
+      ],
+    },
+  ],
+};
+---
+
+<Layout title={pageTitle} description={pageDesc.slice(0, 158)} canonical={canonicalUrl}>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <section class="bg-[#05070B] text-white border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+      <nav class="flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-400 uppercase tracking-wider mb-4">
+        <a href="/" class="hover:text-white transition">Cities</a>
+        <span>/</span>
+        <a href={`/${stateCode}/`} class="hover:text-white transition">{stateName}</a>
+        <span>/</span>
+        <span class="text-white">Cost of Living &amp; Property Taxes</span>
+      </nav>
+      <div class="max-w-4xl space-y-4">
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#0066FF]/20 text-blue-300 border border-[#0066FF]/40">
+          {cities.length} Verified {stateName} Cities · 2027 Census ACS
+        </span>
+        <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white">
+          {stateName} Cost of Living, Housing &amp; Property Tax Guide (2027)
+        </h1>
+        <div class="p-5 rounded-2xl bg-white/[0.06] border border-white/15 text-sm sm:text-base text-slate-200 leading-relaxed">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-400 mb-1.5">Direct State Data Answer</div>
+          {directAnswer}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
+    <div class="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+      <div class="p-6 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-black text-[#152438]">Most Affordable Cities in {stateName} (Ranked by Housing &amp; Tax Score)</h2>
+          <p class="text-xs text-slate-500 mt-1">Source: U.S. Census ACS 5-Year Tables B25077 (Home Value), B25064 (Gross Rent), B25103 (Real Estate Taxes), and B19013 (Median Income).</p>
+        </div>
+        <a href={`/${stateCode}/`} class="inline-flex items-center px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold text-[#152438] transition shrink-0">
+          ← All {stateName} Cities
+        </a>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-[#F5F5F7] text-[11px] font-extrabold uppercase tracking-wider text-slate-500 border-b border-slate-200">
+              <th class="py-3.5 px-4">Rank</th>
+              <th class="py-3.5 px-4">City</th>
+              <th class="py-3.5 px-4">Affordability Score</th>
+              <th class="py-3.5 px-4">Median Home</th>
+              <th class="py-3.5 px-4">Median Rent</th>
+              <th class="py-3.5 px-4">Eff. Prop Tax</th>
+              <th class="py-3.5 px-4">Median Income</th>
+              <th class="py-3.5 px-4 text-right">Dossier</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100 text-sm">
+            {byAffordability.slice(0, 50).map((x, idx) => (
+              <tr class="hover:bg-blue-50/40 transition">
+                <td class="py-3 px-4 font-black text-slate-400 tabular-nums">#{idx + 1}</td>
+                <td class="py-3 px-4 font-extrabold text-[#152438]">
+                  <a href={`/${x.city.slug}/`} class="hover:text-[#0066FF] transition">{x.city.name}</a>
+                </td>
+                <td class="py-3 px-4">
+                  <span class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-emerald-50 text-emerald-700 border border-emerald-200 tabular-nums">
+                    {x.scores.affordability}/100
+                  </span>
+                </td>
+                <td class="py-3 px-4 font-bold text-slate-800 tabular-nums">
+                  {x.city.housingAndTaxes?.medianHomeValue ? `$${x.city.housingAndTaxes.medianHomeValue.toLocaleString('en-US')}` : '—'}
+                </td>
+                <td class="py-3 px-4 text-slate-700 tabular-nums">
+                  {x.city.housingAndTaxes?.medianGrossRent ? `$${x.city.housingAndTaxes.medianGrossRent.toLocaleString('en-US')}/mo` : '—'}
+                </td>
+                <td class="py-3 px-4 font-semibold text-amber-800 tabular-nums">
+                  {x.city.housingAndTaxes?.effectivePropertyTaxRatePct != null ? `${x.city.housingAndTaxes.effectivePropertyTaxRatePct}%` : '—'}
+                </td>
+                <td class="py-3 px-4 text-slate-700 tabular-nums">
+                  ${x.city.demographics.medianHouseholdIncome.toLocaleString('en-US')}
+                </td>
+                <td class="py-3 px-4 text-right">
+                  <a href={`/${x.city.slug}/`} class="text-xs font-bold text-[#0066FF] hover:underline">Full Guide →</a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</Layout>

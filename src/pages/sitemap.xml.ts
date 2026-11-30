@@ -11,12 +11,20 @@ export const GET: APIRoute = async () => {
 
   const stateCodes = Array.from(new Set(manifest.map((c: any) => String(c.stateCode).toLowerCase()))).sort();
 
-  const stateHubRoutes = stateCodes.map((st) => ({
-    loc: `https://cityclick.com/${st}/`,
-    priority: '0.85',
-    changefreq: 'weekly',
-    lastmod: today,
-  }));
+  const stateHubRoutes = stateCodes.flatMap((st) => [
+    {
+      loc: `https://cityclick.com/${st}/`,
+      priority: '0.85',
+      changefreq: 'weekly',
+      lastmod: today,
+    },
+    {
+      loc: `https://cityclick.com/${st}/cost-of-living/`,
+      priority: '0.85',
+      changefreq: 'weekly',
+      lastmod: today,
+    },
+  ]);
 
   const rankingRoutes = [
     { loc: 'https://cityclick.com/rankings/', priority: '0.95', changefreq: 'weekly', lastmod: today },

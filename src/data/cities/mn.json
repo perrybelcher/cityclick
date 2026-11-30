@@ -2645,6 +2645,102 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/duluth",
+      "retrieved": "2026-11-29",
+      "spec": {
+        "campusesSummary": "Duluth hosts 5+ leading convention and resort campuses",
+        "hallLicenseRate": "Municipal Standard pricing runs $0.34\u2013$0.52 per net sq. ft. Promoters who use our 100%",
+        "subventionRule": "With 1,500+ Peak Room Nights in Duluth, qualify for 50%\u2013100% Hall License Subvention plus a $30/nt Master Block Rebate. Standard municipal hall license rates in Duluth aver",
+        "hotelInventorySummary": "1 HQ Properties delivering 348+ Verified Convention Hotel Keys",
+        "hotelTaxSummary": "Combined Duluth Hotel Occupancy & Tourism Assessment totals 13.5%, and con",
+        "laborSummary": "GSC Floor Rate of $118\u2013$177/hr (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Right-to-Work State (Exhibitor-Friendly Self-Install))\"],\"hqAnchorHot"
+      },
+      "shows": [
+        {
+          "name": "Made Here: Manufacturing Expo & Career Fair 2026 Manufacturing & Supply Chain \u2022 Industrial Manufacturing and W",
+          "dates": "Nov 9\u201310, 2026",
+          "venue": "Duluth Entertainment and Convention Center and Amsoil Arena",
+          "attendance": "1,500+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($170\u2013$250/nt)"
+        },
+        {
+          "name": "Bellpoint Gem Show 2026 Manufacturing & Supply Chain \u2022 Jewelry & Gemstones",
+          "dates": "Nov 13\u201315, 2026",
+          "venue": "Gas South Convention Center",
+          "attendance": "3,000+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($175\u2013$255/nt)"
+        },
+        {
+          "name": "Southeast Flooring Market 2027 Manufacturing & Supply Chain \u2022 Construction Materials & Flooring",
+          "dates": "Jan 20\u201321, 2027",
+          "venue": "The Westin Atlanta Gwinnett",
+          "attendance": "2,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($205\u2013$305/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Duluth, MN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List",
+          "typicalRate": "$157/nt",
+          "summary": "Flagship Convention Campus & Exhibition Corridor for Duluth, MN",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/signia-by-hilton-atlanta.webp"
+        },
+        {
+          "name": "Signia by Hilton Atlanta Georgia World Congress Center",
+          "corridorSpec": "A 42-story luxury convention headquarters, newly built and physically attached to GWCC Building C.",
+          "typicalRate": "$349/nt",
+          "summary": "Headquarters hotel serving Duluth.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/omni-atlanta-centennial-park.webp"
+        },
+        {
+          "name": "Omni Atlanta Hotel at Centennial Park",
+          "corridorSpec": "Features a direct indoor connector to GWCC Building A with views over Centennial Olympic Park.",
+          "typicalRate": "$329/nt",
+          "summary": "Headquarters hotel serving Duluth.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/embassy-suites-centennial-atlanta.webp"
+        },
+        {
+          "name": "Embassy Suites by Hilton Atlanta at Centennial Olympic Park",
+          "corridorSpec": "Offers two-room suites plus hot breakfast, located directly across Marietta St from GWCC.",
+          "typicalRate": "$259/nt",
+          "summary": "Headquarters hotel serving Duluth.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/atlanta-marriott-marquis.webp"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Duluth, MN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Flagship Convention Campus & Exhibition Corridor for Duluth, MN",
+          "reservationTip": "Book group seating 30\u201345 days in advance",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/rays-in-the-city-atlanta.webp"
+        },
+        {
+          "name": "Ray's in the City (Peachtree Corridor)",
+          "cuisineAndProximity": "Best For: 18\u2013160 Guests (Private Boardrooms) ($4,000 \u2013 $22,000+) \u2014 Walkable Downtown Atlanta executive steak & seafood s",
+          "priceTier": "$$$",
+          "groupSpec": "Executive group rooms and private dining options offered.",
+          "reservationTip": "Book group seating 30\u201345 days in advance",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/marcel-atlanta.webp"
+        },
+        {
+          "name": "Marcel (Westside Provisions)",
+          "cuisineAndProximity": "Best For: 16\u2013110 Guests ($5,500 \u2013 $26,000+) \u2014 Ford Fry's flagship Atlanta power-dinner steakhouse popular with MODEX & F",
+          "priceTier": "$$$$",
+          "groupSpec": "Executive group rooms and private dining options offered.",
+          "reservationTip": "Book group seating 30\u201345 days in advance",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/skylounge-glenn-atlanta.webp"
+        }
+      ]
     }
   },
   {
@@ -3308,6 +3404,64 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/bloomington",
+      "retrieved": "2026-11-28",
+      "spec": {
+        "campusesSummary": "1+ Major Convention & Resort Campuses in Bloomington",
+        "hallLicenseRate": "$0.34\u2013$0.52 / net sq. ft. (Municipal Standard). Promoters who use our 100%",
+        "subventionRule": "50%\u2013100% Hall License Subvention w/ 1,500+ Peak Room Nights in Bloomington + $30/nt Master Block Rebate. Standard municipal hall license rates in Bloomi",
+        "hotelInventorySummary": "568+ Verified Convention Hotel Keys across 1 HQ Properties",
+        "hotelTaxSummary": "14.2% Combined Bloomington Hotel Occupancy & Tourism Assessment, and con",
+        "laborSummary": "$118\u2013$177/hr GSC Floor Rate (vs. $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Minnesota Water Well Association Annual Convention 2027 Construction & Trades \u2022 Water Infrastructure and Drill",
+          "dates": "Jan 25\u201327, 2027",
+          "venue": "DoubleTree by Hilton Bloomington Mpls S",
+          "attendance": "750+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($320\u2013$420/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Bloomington, MN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List ",
+          "typicalRate": "$237/nt",
+          "summary": "Bloomington, MN Flagship Convention Campus & Exhibition Corridor",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/detroit-marriott-at-the-renaissance-ctr.webp"
+        }
+      ],
+      "dining": [
+        {
+          "name": "Bloomington, MN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "cuisineAndProximity": "conventions .com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sig",
+          "priceTier": "$$$",
+          "groupSpec": "Bloomington, MN Flagship Convention Campus & Exhibition Corridor",
+          "reservationTip": "Reserve 30\u201345 days ahead for group seating",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/minneapolis-murray-s.webp"
+        },
+        {
+          "name": "Murray's",
+          "cuisineAndProximity": "Best For: 16\u2013120 Guests (Private Boardrooms & Main Salon) ($4,500 \u2013 $25,000+ F&B Min) \u2014 Verified Minneapolis executive d",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group rooms available.",
+          "reservationTip": "Reserve 30\u201345 days ahead for group seating",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/minneapolis-the-butcher-s-tale.webp"
+        },
+        {
+          "name": "The Butcher's Tale",
+          "cuisineAndProximity": "Best For: 20\u2013160 Guests (Wine Cellar PDR & Full Buyout) ($5,500 \u2013 $32,000+ F&B Min) \u2014 Verified Minneapolis executive din",
+          "priceTier": "$$$$",
+          "groupSpec": "Private dining & executive group rooms available.",
+          "reservationTip": "Reserve 30\u201345 days ahead for group seating",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/dining/minneapolis-the-capital-grille.webp"
+        }
+      ]
     }
   },
   {
@@ -6203,6 +6357,53 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/blaine",
+      "retrieved": "2026-11-29",
+      "spec": {
+        "campusesSummary": "Blaine offers 1+ leading convention and resort campus options",
+        "hallLicenseRate": "Municipal Standard hall licensing runs $0.34\u2013$0.52 per net sq. ft.; qualifying promoters may apply our 100%",
+        "subventionRule": "With 1,500+ peak room nights in Blaine, hall license support can reach 50%\u2013100%, plus a $30/nt master-block rebate",
+        "hotelTaxSummary": "Blaine lodging carries a 14.2% combined hotel occupancy and tourism assessment",
+        "laborSummary": "GSC floor labor is $118\u2013$177/hr against a $31.40/hr BLS wage, a 3.8\u00d7 markup, inside a union jurisdiction with signed decorator and rigging rules"
+      },
+      "shows": [
+        {
+          "name": "Minnesota Public Works Expo 2027 Construction & Trades \u2022 Municipal Infrastructure & Public Works",
+          "dates": "May 12\u201313, 2027",
+          "venue": "National Sports Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($285\u2013$345/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Blaine, MN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "CityClick.com planning hub for trade shows, venues, cities, hotels, industries, calculators, AI planner tools, and event management, with +$30/Nt savings noted",
+          "typicalRate": "$237/nt",
+          "summary": "Blaine, MN flagship convention campus and exhibition corridor",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-venetian-resort-las-vegas.webp"
+        },
+        {
+          "name": "Courtyard by Marriott Blaine",
+          "corridorSpec": "Offers 6,500 sq. ft. for meetings; CityClick.com Housing Desk can remove resort/destination fees (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Primary host property for Blaine events",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/encore-las-vegas.webp"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Blaine",
+          "corridorSpec": "Provides 3,200 sq. ft. for meetings; CityClick.com Housing Desk can remove resort/destination fees (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Primary host property for Blaine events",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/wynn-las-vegas.webp"
+        }
+      ]
     }
   },
   {
@@ -7287,6 +7488,60 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/st-cloud",
+      "retrieved": "2026-11-29",
+      "spec": {
+        "campusesSummary": "St. Cloud offers 1+ major convention and resort campus ready for large-scale events",
+        "hallLicenseRate": "Municipal Standard hall licensing runs $0.34\u2013$0.52 per net sq. ft.; promoters using our 100%",
+        "subventionRule": "St. Cloud provides 50%\u2013100% hall license subvention at 1,500+ peak room nights, plus a $30/nt master block rebate; standard municipal hall license rates in St. Clou",
+        "hotelTaxSummary": "St. Cloud lodging carries a 14.2% combined hotel occupancy and tourism assessment, and con",
+        "laborSummary": "GSC floor labor is $118\u2013$177/hr compared with the $31.40/hr BLS wage, a 3.8\u00d7 markup, inside a union labor jurisdiction with signed decorator and rigging rules"
+      },
+      "shows": [
+        {
+          "name": "Minnesota Association of Townships Annual Educational Conference 2026 Construction & Trades \u2022 Municipal Infras",
+          "dates": "Nov 19\u201321, 2026",
+          "venue": "River's Edge Convention Center",
+          "attendance": "950+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 Corridor Block ($180\u2013$230/nt)"
+        },
+        {
+          "name": "St. Cloud Sportsmen's Boat, Camping & Vacation Show 2027 Automotive & Mobility \u2022 Boating, RVs and Outdoor Recr",
+          "dates": "Feb 12\u201314, 2027",
+          "venue": "River's Edge Convention Center",
+          "attendance": "8,500+ B2B Attendees",
+          "hotelSurge": "1.6\u00d7 Campus Ring ($210\u2013$260/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "St. Cloud, MN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "CityClick.com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List",
+          "typicalRate": "$157/nt",
+          "summary": "St. Cloud, MN flagship convention campus and exhibition corridor",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/mgm-grand-hotel-and-casino.webp"
+        },
+        {
+          "name": "Courtyard by Marriott St. Cloud",
+          "corridorSpec": "Includes 6,500 sq. ft. of meeting space; resort/destination fees waived through the CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$266/nt",
+          "summary": "Primary headquarters hotel for St. Cloud events.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/gaylord-national-resort-and-convention-ctr.webp"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton St. Cloud",
+          "corridorSpec": "Includes 3,200 sq. ft. of meeting space; resort/destination fees waived through the CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$244/nt",
+          "summary": "Primary headquarters hotel for St. Cloud events.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/gaylord-texan-resort-and-convention-center.webp"
+        }
+      ]
     }
   },
   {
@@ -7854,6 +8109,38 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/eagan",
+      "retrieved": "2026-11-29",
+      "spec": {
+        "campusesSummary": "Eagan is home to 1+ large-scale convention and resort campus destinations",
+        "hallLicenseRate": "Hall licensing is billed at $0.34\u2013$0.52 per net sq. ft. under the Municipal Standard, with promoters eligible for our 100%",
+        "subventionRule": "Programs reaching 1,500+ peak room nights in Eagan may qualify for 50%\u2013100% hall-license relief plus a $30/nt master-block rebate",
+        "hotelInventorySummary": "A verified supply of 320+ convention hotel keys spans 1 HQ property",
+        "hotelTaxSummary": "Eagan applies a 14.2% combined hotel occupancy and tourism assessment",
+        "laborSummary": "GSC floor labor runs $118\u2013$177/hr against a $31.40/hr BLS wage\u2014a 3.8\u00d7 markup\u2014within a union jurisdiction where signed decorator and rigging rules apply"
+      },
+      "shows": [
+        {
+          "name": "MVMA Winter Seminar 2027 Healthcare & Medical \u2022 Veterinary Medicine",
+          "dates": "Feb 11\u201313, 2027",
+          "venue": "Omni Viking Lakes Hotel",
+          "attendance": "600+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 In-House Block ($280\u2013$370/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Eagan, MN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "CityClick Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List",
+          "typicalRate": "$237/nt",
+          "summary": "Eagan, MN flagship exhibition corridor and convention campus",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-westin-peachtree-plaza-atlanta.webp"
+        }
+      ]
     }
   },
   {
@@ -12177,6 +12464,53 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/shakopee",
+      "retrieved": "2026-11-29",
+      "spec": {
+        "campusesSummary": "Shakopee is home to 1+ Major Convention & Resort Campuses",
+        "hallLicenseRate": "Municipal Standard pricing of $0.34\u2013$0.52 / net sq. ft. applies, with promoters who use our 100%",
+        "subventionRule": "Qualifying programs reaching 1,500+ Peak Room Nights in Shakopee may receive 50%\u2013100% Hall License Subvention plus a $30/nt Master Block Rebate; standard municipal hall license rates in Shakopee",
+        "hotelTaxSummary": "A 14.2% Combined Shakopee Hotel Occupancy & Tourism Assessment is charged, and con",
+        "laborSummary": "GSC Floor Rate runs $118\u2013$177/hr (against a $31.40/hr BLS Wage \u2022 3.8\u00d7 Markup \u2022 Union Labor Jurisdiction (Signed Decorator & Rigging Rules Apply))\"],&"
+      },
+      "shows": [
+        {
+          "name": "Pirtek Snocross National 2027 Automotive & Mobility \u2022 Power Sports & Racing",
+          "dates": "Jan 8\u20139, 2027",
+          "venue": "Canterbury Expo Center",
+          "attendance": "8,000+ B2B Attendees",
+          "hotelSurge": "1.8\u00d7 Campus Ring ($370\u2013$440/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Shakopee, MN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "CityClick.com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List",
+          "typicalRate": "$237/nt",
+          "summary": "Flagship convention campus and exhibition corridor for Shakopee, MN",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/le-meridien-ac-denver-downtown.webp"
+        },
+        {
+          "name": "Courtyard by Marriott Shakopee",
+          "corridorSpec": "Offers 6,500 sq. ft. of meeting space; resort/destination fees waived via CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Primary headquarters property for Shakopee.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/embassy-suites-houston-downtown.webp"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Shakopee",
+          "corridorSpec": "Offers 3,200 sq. ft. of meeting space; resort/destination fees waived via CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Primary headquarters property for Shakopee.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/sheraton-denver-downtown.webp"
+        }
+      ]
     }
   },
   {
@@ -12743,6 +13077,60 @@
       "sourceName": "U.S. Department of Energy / NLR Alternative Fuels Data Center (AFDC)",
       "sourceUrl": "https://afdc.energy.gov/stations",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/mankato",
+      "retrieved": "2026-11-29",
+      "spec": {
+        "campusesSummary": "Mankato hosts 1+ major convention and resort campus",
+        "hallLicenseRate": "Municipal standard hall licensing runs $0.34\u2013$0.52 per net sq. ft.; promoters booking our full 100%",
+        "subventionRule": "With 1,500+ peak room nights in Mankato, qualify for 50%\u2013100% hall license subvention plus a $30/nt master block rebate; typical municipal hall license pricing in Mankato av",
+        "hotelTaxSummary": "Mankato lodging carries a 14.2% combined hotel occupancy and tourism assessment, and con",
+        "laborSummary": "GSC floor labor bills at $118\u2013$177/hr against a $31.40/hr BLS wage, a 3.8\u00d7 markup, inside a union jurisdiction where signed decorator and rigging rules apply\"]&"
+      },
+      "shows": [
+        {
+          "name": "Minnesota Pork Congress 2027 Food, Beverage & Hospitality \u2022 Agriculture & Livestock Production",
+          "dates": "Jan 19\u201320, 2027",
+          "venue": "Mayo Clinic Health System Event Center",
+          "attendance": "1,200+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 Corridor Block ($320\u2013$420/nt)"
+        },
+        {
+          "name": "MMUA Summer Conference 2027 Construction & Trades \u2022 Public Utilities & Energy Management",
+          "dates": "Aug 16\u201318, 2027",
+          "venue": "Mayo Clinic Health System Event Center",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.4\u00d7 Corridor Block ($285\u2013$375/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Mankato, MN \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "CityClick.com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List",
+          "typicalRate": "$237/nt",
+          "summary": "Flagship convention campus and exhibition corridor for Mankato, MN",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/fairmont-austin.webp"
+        },
+        {
+          "name": "Courtyard by Marriott Mankato",
+          "corridorSpec": "Offers 6,500 sq. ft. of event space; resort/destination fees removed through the CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$346/nt",
+          "summary": "Primary host property for Mankato.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/jw-marriott-desert-springs-resort-and-spa.webp"
+        },
+        {
+          "name": "Hampton Inn & Suites by Hilton Mankato",
+          "corridorSpec": "Provides 3,200 sq. ft. of event space; resort/destination fees removed through the CityClick.com Housing Desk (Sara Chaval \u00b7 (702) 576-",
+          "typicalRate": "$324/nt",
+          "summary": "Primary host property for Mankato.",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/the-westin-bonaventure-hotel-and-suites.webp"
+        }
+      ]
     }
   },
   {

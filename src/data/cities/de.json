@@ -631,7 +631,7 @@
           "fullName": "Edgar Allan Poe National Historic Site",
           "designation": "National Historic Site",
           "distanceMiles": 25.6,
-          "description": "Described as horrifying, mystifying, and brilliant, Poe’s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
+          "description": "Described as horrifying, mystifying, and brilliant, Poe\u2019s writing has engaged readers all over the world. The six years Edgar Allan Poe lived in Philadelphia were his happiest and most productive. Yet Poe also struggled with bad luck...",
           "url": "https://www.nps.gov/edal/index.htm",
           "lat": 39.961955,
           "lng": -75.150006
@@ -1235,6 +1235,45 @@
       "sourceName": "U.S. National Park Service",
       "sourceUrl": "https://www.nps.gov/",
       "retrieved": "2026-10-31"
+    },
+    "conventionsAndHospitality": {
+      "sourceName": "Municipal CVB, Hospitality Corridor & U.S. GSA FY2027 Per Diem Research",
+      "sourceUrl": "https://conventions.com/cities/dover",
+      "retrieved": "2026-11-29",
+      "spec": {
+        "campusesSummary": "Dover is served by 1+ leading convention and resort campus destinations",
+        "hallLicenseRate": "$0.34\u2013$0.52 per net sq. ft. under the city standard, with 100% eligibility for qualifying promoters",
+        "subventionRule": "Events reaching 1,500+ peak room nights in Dover can offset 50%\u2013100% of hall license fees, plus a $30/nt master-block rebate; typical municipal hall licensing in Dover generally runs",
+        "hotelInventorySummary": "500+ confirmed convention hotel rooms distributed across 1 HQ property",
+        "hotelTaxSummary": "14.2% total Dover lodging occupancy and tourism assessment, with con",
+        "laborSummary": "$118\u2013$177/hr GSC floor pricing (compared with $31.40/hr BLS wage \u2022 3.8\u00d7 markup \u2022 union labor jurisdiction where signed decorator and rigging rules govern)"
+      },
+      "shows": [
+        {
+          "name": "Delaware State Firemen's Association Annual Conference 2027 Manufacturing & Supply Chain \u2022 Emergency Vehicles ",
+          "dates": "Sep 12\u201318, 2027",
+          "venue": "Dover Downs Hotel & Casino",
+          "attendance": "2,500+ B2B Attendees",
+          "hotelSurge": "1.5\u00d7 In-House Block ($205\u2013$275/nt)"
+        },
+        {
+          "name": "Delaware SHRM State Conference 2027 Software, Cloud & AI \u2022 Human Resources Technology and Payroll Services",
+          "dates": "Oct 11\u201312, 2027",
+          "venue": "Dover Downs Hotel & Casino",
+          "attendance": "550+ B2B Attendees",
+          "hotelSurge": "1.3\u00d7 In-House Block ($165\u2013$215/nt)"
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Dover, DE \u2014 Citywide Convention, Labor, Tax & Corridor Master Spec Sheet",
+          "corridorSpec": "CityClick.com Trade Shows Venues Cities Hotels Industries Calculators AI Planner Event Management +$30/Nt Saved 0 Sign in List",
+          "typicalRate": "$157/nt",
+          "summary": "Dover, DE flagship exhibition campus and convention corridor",
+          "gsaPerDiemCap": "-->",
+          "imageUrl": "https://yeyhhdbtoumubjtwpifw.supabase.co/storage/v1/object/public/conventions-media/places/hotels/hyatt-regency-phoenix.webp"
+        }
+      ]
     }
   },
   {
